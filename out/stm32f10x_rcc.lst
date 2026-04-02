@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 1
 
 
    1              		.cpu cortex-m3
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
   57 002a 1360     		str	r3, [r2]
   58 002c 094B     		ldr	r3, .L2
   59 002e 1B68     		ldr	r3, [r3]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 2
 
 
   60 0030 084A     		ldr	r2, .L2
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  112              	.L5:
  113 0028 144B     		ldr	r3, .L10+4
  114 002a 1B68     		ldr	r3, [r3]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 3
 
 
  115 002c 134A     		ldr	r2, .L10+4
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  171 000a 0023     		movs	r3, #0
  172 000c FB71     		strb	r3, [r7, #7]
  173 000e 0023     		movs	r3, #0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 4
 
 
  174 0010 BB71     		strb	r3, [r7, #6]
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  230 0018 0A48     		ldr	r0, .L20
  231 001a FFF7FEFF 		bl	assert_failed
  232              	.L19:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 5
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 5
 
 
  233 001e 0A4B     		ldr	r3, .L20+4
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  289              		@ sp needed
  290 002c 80BD     		pop	{r7, pc}
  291              	.L25:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 6
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 6
 
 
  292 002e 00BF     		.align	2
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  348 0064 3B68     		ldr	r3, [r7]
  349 0066 B3F5E01F 		cmp	r3, #1835008
  350 006a 20D0     		beq	.L28
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 7
 
 
  351 006c 3B68     		ldr	r3, [r7]
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  406              		.thumb
  407              		.thumb_func
  409              	RCC_PLLCmd:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 8
 
 
  410              		@ args = 0, pretend = 0, frame = 8
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  466 001e 40F23721 		movw	r1, #567
  467 0022 0A48     		ldr	r0, .L37
  468 0024 FFF7FEFF 		bl	assert_failed
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 9
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 9
 
 
  469              	.L36:
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  526              		.thumb
  527              		.thumb_func
  529              	RCC_HCLKConfig:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 10
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 10
 
 
  530              		@ args = 0, pretend = 0, frame = 16
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  584 006c BD46     		mov	sp, r7
  585              		@ sp needed
  586 006e 80BD     		pop	{r7, pc}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 11
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 11
 
 
  587              	.L46:
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  643 005c BD46     		mov	sp, r7
  644              		@ sp needed
  645 005e 80BD     		pop	{r7, pc}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 12
 
 
  646              	.L50:
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  702 005c 1037     		adds	r7, r7, #16
  703 005e BD46     		mov	sp, r7
  704              		@ sp needed
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 13
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 13
 
 
  705 0060 80BD     		pop	{r7, pc}
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  761 0052 DBB2     		uxtb	r3, r3
  762 0054 0B70     		strb	r3, [r1]
  763 0056 09E0     		b	.L61
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 14
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 14
 
 
  764              	.L59:
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  820              		.align	2
  821              	.L66:
  822 002c 00000000 		.word	.LC0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 15
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 15
 
 
  823 0030 D8004242 		.word	1111621848
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  879 005c 00100240 		.word	1073876992
  881              		.section	.text.RCC_LSEConfig,"ax",%progbits
  882              		.align	1
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 16
 
 
  883              		.global	RCC_LSEConfig
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  938 0056 00BF     		.align	2
  939              	.L78:
  940 0058 00000000 		.word	.LC0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 17
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 17
 
 
  941 005c 20100240 		.word	1073877024
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  999 0010 7B68     		ldr	r3, [r7, #4]
  1000 0012 B3F5007F 		cmp	r3, #512
  1001 0016 08D0     		beq	.L85
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 18
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 18
 
 
  1002 0018 7B68     		ldr	r3, [r7, #4]
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1058 002c 80BD     		pop	{r7, pc}
  1059              	.L91:
  1060 002e 00BF     		.align	2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 19
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 19
 
 
  1061              	.L90:
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1117 004e 5B68     		ldr	r3, [r3, #4]
  1118 0050 03F47013 		and	r3, r3, #3932160
  1119 0054 3B61     		str	r3, [r7, #16]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 20
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 20
 
 
  1120 0056 404B     		ldr	r3, .L101
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1174 00c6 BB60     		str	r3, [r7, #8]
  1175 00c8 7B68     		ldr	r3, [r7, #4]
  1176 00ca 1A68     		ldr	r2, [r3]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 21
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 21
 
 
  1177 00cc BB68     		ldr	r3, [r7, #8]
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1231 013e BB60     		str	r3, [r7, #8]
  1232 0140 7B68     		ldr	r3, [r7, #4]
  1233 0142 DA68     		ldr	r2, [r3, #12]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 22
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 22
 
 
  1234 0144 BB68     		ldr	r3, [r7, #8]
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1290 003c FFF7FEFF 		bl	assert_failed
  1291              	.L106:
  1292 0040 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 23
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 23
 
 
  1293 0042 002B     		cmp	r3, #0
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1349 0022 FFF7FEFF 		bl	assert_failed
  1350              	.L114:
  1351 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 24
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 24
 
 
  1352 0028 002B     		cmp	r3, #0
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1408 000c 7A68     		ldr	r2, [r7, #4]
  1409 000e 164B     		ldr	r3, .L128
  1410 0010 1340     		ands	r3, r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 25
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 25
 
 
  1411 0012 002B     		cmp	r3, #0
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1466              		.thumb
  1467              		.thumb_func
  1469              	RCC_APB2PeriphResetCmd:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 26
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 26
 
 
  1470              		@ args = 0, pretend = 0, frame = 8
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1524 0064 80BD     		pop	{r7, pc}
  1525              	.L138:
  1526 0066 00BF     		.align	2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 27
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 27
 
 
  1527              	.L137:
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1583 0052 1A69     		ldr	r2, [r3, #16]
  1584 0054 7B68     		ldr	r3, [r7, #4]
  1585 0056 DB43     		mvns	r3, r3
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 28
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 28
 
 
  1586 0058 0549     		ldr	r1, .L146+8
@@ -1678,7 +1678,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1643              		.global	RCC_ClockSecuritySystemCmd
  1644              		.syntax unified
  1645              		.thumb
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 29
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 29
 
 
  1646              		.thumb_func
@@ -1738,7 +1738,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1703 001a 0AD0     		beq	.L157
  1704 001c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
  1705 001e 062B     		cmp	r3, #6
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 30
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 30
 
 
  1706 0020 07D0     		beq	.L157
@@ -1798,7 +1798,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1762 0030 612B     		cmp	r3, #97
  1763 0032 16D0     		beq	.L161
  1764 0034 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 31
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 31
 
 
  1765 0036 7A2B     		cmp	r3, #122
@@ -1858,7 +1858,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1819 00a4 0123     		movs	r3, #1
  1820 00a6 FB74     		strb	r3, [r7, #19]
  1821 00a8 01E0     		b	.L166
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 32
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 32
 
 
  1822              	.L165:
@@ -1918,7 +1918,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1880 0008 FB71     		strb	r3, [r7, #7]
  1881 000a 0023     		movs	r3, #0
  1882 000c FB73     		strb	r3, [r7, #15]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 33
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 33
 
 
  1883 000e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
@@ -1978,7 +1978,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1939              		@ frame_needed = 1, uses_anonymous_args = 0
  1940 0000 80B5     		push	{r7, lr}
  1941 0002 82B0     		sub	sp, sp, #8
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 34
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 34
 
 
  1942 0004 00AF     		add	r7, sp, #0
@@ -2010,114 +2010,114 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
  1968 0034 00000000 		.word	.LC0
  1969 0038 0A100240 		.word	1073877002
  1971              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 35
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 35
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32f10x_rcc.c
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:16     .rodata.APBAHBPrescTable:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:19     .rodata.APBAHBPrescTable:00000000 APBAHBPrescTable
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:23     .rodata.ADCPrescTable:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:26     .rodata.ADCPrescTable:00000000 ADCPrescTable
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:29     .text.RCC_DeInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:35     .text.RCC_DeInit:00000000 RCC_DeInit
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:79     .text.RCC_DeInit:00000054 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:83     .rodata:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:87     .text.RCC_HSEConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:93     .text.RCC_HSEConfig:00000000 RCC_HSEConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:153    .text.RCC_HSEConfig:00000078 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:157    .text.RCC_WaitForHSEStartUp:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:163    .text.RCC_WaitForHSEStartUp:00000000 RCC_WaitForHSEStartUp
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1735   .text.RCC_GetFlagStatus:00000000 RCC_GetFlagStatus
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:210    .text.RCC_AdjustHSICalibrationValue:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:216    .text.RCC_AdjustHSICalibrationValue:00000000 RCC_AdjustHSICalibrationValue
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:255    .text.RCC_AdjustHSICalibrationValue:00000044 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:259    .text.RCC_HSICmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:265    .text.RCC_HSICmd:00000000 RCC_HSICmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:294    .text.RCC_HSICmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:298    .text.RCC_PLLConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:304    .text.RCC_PLLConfig:00000000 RCC_PLLConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:399    .text.RCC_PLLConfig:000000d8 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:403    .text.RCC_PLLCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:409    .text.RCC_PLLCmd:00000000 RCC_PLLCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:438    .text.RCC_PLLCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:442    .text.RCC_SYSCLKConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:448    .text.RCC_SYSCLKConfig:00000000 RCC_SYSCLKConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:491    .text.RCC_SYSCLKConfig:0000004c $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:495    .text.RCC_GetSYSCLKSource:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:501    .text.RCC_GetSYSCLKSource:00000000 RCC_GetSYSCLKSource
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:520    .text.RCC_GetSYSCLKSource:00000018 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:523    .text.RCC_HCLKConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:529    .text.RCC_HCLKConfig:00000000 RCC_HCLKConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:590    .text.RCC_HCLKConfig:00000070 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:594    .text.RCC_PCLK1Config:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:600    .text.RCC_PCLK1Config:00000000 RCC_PCLK1Config
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:649    .text.RCC_PCLK1Config:00000060 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:653    .text.RCC_PCLK2Config:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:659    .text.RCC_PCLK2Config:00000000 RCC_PCLK2Config
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:709    .text.RCC_PCLK2Config:00000064 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:713    .text.RCC_ITConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:719    .text.RCC_ITConfig:00000000 RCC_ITConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:784    .text.RCC_ITConfig:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:788    .text.RCC_USBCLKConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:794    .text.RCC_USBCLKConfig:00000000 RCC_USBCLKConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:822    .text.RCC_USBCLKConfig:0000002c $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:826    .text.RCC_ADCCLKConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:832    .text.RCC_ADCCLKConfig:00000000 RCC_ADCCLKConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:878    .text.RCC_ADCCLKConfig:00000058 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:882    .text.RCC_LSEConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:888    .text.RCC_LSEConfig:00000000 RCC_LSEConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:940    .text.RCC_LSEConfig:00000058 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:944    .text.RCC_LSICmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:950    .text.RCC_LSICmd:00000000 RCC_LSICmd
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 36
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:16     .rodata.APBAHBPrescTable:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:19     .rodata.APBAHBPrescTable:00000000 APBAHBPrescTable
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:23     .rodata.ADCPrescTable:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:26     .rodata.ADCPrescTable:00000000 ADCPrescTable
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:29     .text.RCC_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:35     .text.RCC_DeInit:00000000 RCC_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:79     .text.RCC_DeInit:00000054 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:83     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:87     .text.RCC_HSEConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:93     .text.RCC_HSEConfig:00000000 RCC_HSEConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:153    .text.RCC_HSEConfig:00000078 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:157    .text.RCC_WaitForHSEStartUp:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:163    .text.RCC_WaitForHSEStartUp:00000000 RCC_WaitForHSEStartUp
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1735   .text.RCC_GetFlagStatus:00000000 RCC_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:210    .text.RCC_AdjustHSICalibrationValue:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:216    .text.RCC_AdjustHSICalibrationValue:00000000 RCC_AdjustHSICalibrationValue
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:255    .text.RCC_AdjustHSICalibrationValue:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:259    .text.RCC_HSICmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:265    .text.RCC_HSICmd:00000000 RCC_HSICmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:294    .text.RCC_HSICmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:298    .text.RCC_PLLConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:304    .text.RCC_PLLConfig:00000000 RCC_PLLConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:399    .text.RCC_PLLConfig:000000d8 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:403    .text.RCC_PLLCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:409    .text.RCC_PLLCmd:00000000 RCC_PLLCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:438    .text.RCC_PLLCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:442    .text.RCC_SYSCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:448    .text.RCC_SYSCLKConfig:00000000 RCC_SYSCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:491    .text.RCC_SYSCLKConfig:0000004c $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:495    .text.RCC_GetSYSCLKSource:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:501    .text.RCC_GetSYSCLKSource:00000000 RCC_GetSYSCLKSource
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:520    .text.RCC_GetSYSCLKSource:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:523    .text.RCC_HCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:529    .text.RCC_HCLKConfig:00000000 RCC_HCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:590    .text.RCC_HCLKConfig:00000070 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:594    .text.RCC_PCLK1Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:600    .text.RCC_PCLK1Config:00000000 RCC_PCLK1Config
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:649    .text.RCC_PCLK1Config:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:653    .text.RCC_PCLK2Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:659    .text.RCC_PCLK2Config:00000000 RCC_PCLK2Config
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:709    .text.RCC_PCLK2Config:00000064 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:713    .text.RCC_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:719    .text.RCC_ITConfig:00000000 RCC_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:784    .text.RCC_ITConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:788    .text.RCC_USBCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:794    .text.RCC_USBCLKConfig:00000000 RCC_USBCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:822    .text.RCC_USBCLKConfig:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:826    .text.RCC_ADCCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:832    .text.RCC_ADCCLKConfig:00000000 RCC_ADCCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:878    .text.RCC_ADCCLKConfig:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:882    .text.RCC_LSEConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:888    .text.RCC_LSEConfig:00000000 RCC_LSEConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:940    .text.RCC_LSEConfig:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:944    .text.RCC_LSICmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:950    .text.RCC_LSICmd:00000000 RCC_LSICmd
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s 			page 36
 
 
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:979    .text.RCC_LSICmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:983    .text.RCC_RTCCLKConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:989    .text.RCC_RTCCLKConfig:00000000 RCC_RTCCLKConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1023   .text.RCC_RTCCLKConfig:00000040 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1027   .text.RCC_RTCCLKCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1033   .text.RCC_RTCCLKCmd:00000000 RCC_RTCCLKCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1062   .text.RCC_RTCCLKCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1066   .text.RCC_GetClocksFreq:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1072   .text.RCC_GetClocksFreq:00000000 RCC_GetClocksFreq
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1247   .text.RCC_GetClocksFreq:00000158 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1254   .text.RCC_AHBPeriphClockCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1260   .text.RCC_AHBPeriphClockCmd:00000000 RCC_AHBPeriphClockCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1319   .text.RCC_AHBPeriphClockCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1323   .text.RCC_APB2PeriphClockCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1329   .text.RCC_APB2PeriphClockCmd:00000000 RCC_APB2PeriphClockCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1388   .text.RCC_APB2PeriphClockCmd:00000068 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1393   .text.RCC_APB1PeriphClockCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1399   .text.RCC_APB1PeriphClockCmd:00000000 RCC_APB1PeriphClockCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1458   .text.RCC_APB1PeriphClockCmd:00000068 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1463   .text.RCC_APB2PeriphResetCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1469   .text.RCC_APB2PeriphResetCmd:00000000 RCC_APB2PeriphResetCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1528   .text.RCC_APB2PeriphResetCmd:00000068 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1533   .text.RCC_APB1PeriphResetCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1539   .text.RCC_APB1PeriphResetCmd:00000000 RCC_APB1PeriphResetCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1598   .text.RCC_APB1PeriphResetCmd:00000068 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1603   .text.RCC_BackupResetCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1609   .text.RCC_BackupResetCmd:00000000 RCC_BackupResetCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1638   .text.RCC_BackupResetCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1642   .text.RCC_ClockSecuritySystemCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1648   .text.RCC_ClockSecuritySystemCmd:00000000 RCC_ClockSecuritySystemCmd
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1677   .text.RCC_ClockSecuritySystemCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1681   .text.RCC_MCOConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1687   .text.RCC_MCOConfig:00000000 RCC_MCOConfig
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1725   .text.RCC_MCOConfig:00000040 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1729   .text.RCC_GetFlagStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1835   .text.RCC_GetFlagStatus:000000b8 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1839   .text.RCC_ClearFlag:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1845   .text.RCC_ClearFlag:00000000 RCC_ClearFlag
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1864   .text.RCC_ClearFlag:00000018 $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1867   .text.RCC_GetITStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1873   .text.RCC_GetITStatus:00000000 RCC_GetITStatus
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1927   .text.RCC_GetITStatus:0000005c $d
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1931   .text.RCC_ClearITPendingBit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1937   .text.RCC_ClearITPendingBit:00000000 RCC_ClearITPendingBit
-C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1968   .text.RCC_ClearITPendingBit:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:979    .text.RCC_LSICmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:983    .text.RCC_RTCCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:989    .text.RCC_RTCCLKConfig:00000000 RCC_RTCCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1023   .text.RCC_RTCCLKConfig:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1027   .text.RCC_RTCCLKCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1033   .text.RCC_RTCCLKCmd:00000000 RCC_RTCCLKCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1062   .text.RCC_RTCCLKCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1066   .text.RCC_GetClocksFreq:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1072   .text.RCC_GetClocksFreq:00000000 RCC_GetClocksFreq
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1247   .text.RCC_GetClocksFreq:00000158 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1254   .text.RCC_AHBPeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1260   .text.RCC_AHBPeriphClockCmd:00000000 RCC_AHBPeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1319   .text.RCC_AHBPeriphClockCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1323   .text.RCC_APB2PeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1329   .text.RCC_APB2PeriphClockCmd:00000000 RCC_APB2PeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1388   .text.RCC_APB2PeriphClockCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1393   .text.RCC_APB1PeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1399   .text.RCC_APB1PeriphClockCmd:00000000 RCC_APB1PeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1458   .text.RCC_APB1PeriphClockCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1463   .text.RCC_APB2PeriphResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1469   .text.RCC_APB2PeriphResetCmd:00000000 RCC_APB2PeriphResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1528   .text.RCC_APB2PeriphResetCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1533   .text.RCC_APB1PeriphResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1539   .text.RCC_APB1PeriphResetCmd:00000000 RCC_APB1PeriphResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1598   .text.RCC_APB1PeriphResetCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1603   .text.RCC_BackupResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1609   .text.RCC_BackupResetCmd:00000000 RCC_BackupResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1638   .text.RCC_BackupResetCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1642   .text.RCC_ClockSecuritySystemCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1648   .text.RCC_ClockSecuritySystemCmd:00000000 RCC_ClockSecuritySystemCmd
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1677   .text.RCC_ClockSecuritySystemCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1681   .text.RCC_MCOConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1687   .text.RCC_MCOConfig:00000000 RCC_MCOConfig
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1725   .text.RCC_MCOConfig:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1729   .text.RCC_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1835   .text.RCC_GetFlagStatus:000000b8 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1839   .text.RCC_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1845   .text.RCC_ClearFlag:00000000 RCC_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1864   .text.RCC_ClearFlag:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1867   .text.RCC_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1873   .text.RCC_GetITStatus:00000000 RCC_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1927   .text.RCC_GetITStatus:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1931   .text.RCC_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1937   .text.RCC_ClearITPendingBit:00000000 RCC_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccIO2pjc.s:1968   .text.RCC_ClearITPendingBit:00000034 $d
 
 UNDEFINED SYMBOLS
 assert_failed

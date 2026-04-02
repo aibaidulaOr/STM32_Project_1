@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 1
 
 
    1              		.cpu cortex-m3
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
   56 003c BD46     		mov	sp, r7
   57              		@ sp needed
   58 003e 80BC     		pop	{r7}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 2
 
 
   59 0040 7047     		bx	lr
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  111 0042 9B68     		ldr	r3, [r3, #8]
  112 0044 002B     		cmp	r3, #0
  113 0046 08D0     		beq	.L7
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 3
 
 
  114 0048 7B68     		ldr	r3, [r7, #4]
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  168 00c0 1A43     		orrs	r2, r2, r3
  169 00c2 7B68     		ldr	r3, [r7, #4]
  170 00c4 1B68     		ldr	r3, [r3]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 4
 
 
  171 00c6 1A43     		orrs	r2, r2, r3
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  227 0030 BD46     		mov	sp, r7
  228              		@ sp needed
  229 0032 80BC     		pop	{r7}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 5
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 5
 
 
  230 0034 7047     		bx	lr
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  288 000e 7B68     		ldr	r3, [r7, #4]
  289 0010 032B     		cmp	r3, #3
  290 0012 03D0     		beq	.L18
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 6
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 6
 
 
  291 0014 FD21     		movs	r1, #253
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  349 0008 0B46     		mov	r3, r1
  350 000a FB70     		strb	r3, [r7, #3]
  351 000c 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 7
 
 
  352 000e B3F1807F 		cmp	r3, #16777216
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  407              		.thumb_func
  409              	SDIO_DMACmd:
  410              		@ args = 0, pretend = 0, frame = 8
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 8
 
 
  411              		@ frame_needed = 1, uses_anonymous_args = 0
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  467 0022 002B     		cmp	r3, #0
  468 0024 0CD0     		beq	.L40
  469 0026 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 9
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 9
 
 
  470 0028 9B68     		ldr	r3, [r3, #8]
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  524 00a4 1A43     		orrs	r2, r2, r3
  525 00a6 7B68     		ldr	r3, [r7, #4]
  526 00a8 DB68     		ldr	r3, [r3, #12]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 10
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 10
 
 
  527 00aa 1A43     		orrs	r2, r2, r3
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  583 002e 7047     		bx	lr
  585              		.section	.text.SDIO_GetCommandResponse,"ax",%progbits
  586              		.align	1
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 11
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 11
 
 
  587              		.global	SDIO_GetCommandResponse
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  644 0030 054B     		ldr	r3, .L53+4
  645 0032 1344     		add	r3, r3, r2
  646 0034 FB60     		str	r3, [r7, #12]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 12
 
 
  647 0036 FB68     		ldr	r3, [r7, #12]
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  703 0046 2CD0     		beq	.L57
  704 0048 7B68     		ldr	r3, [r7, #4]
  705 004a 9B68     		ldr	r3, [r3, #8]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 13
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 13
 
 
  706 004c 502B     		cmp	r3, #80
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  760 00bc 7B68     		ldr	r3, [r7, #4]
  761 00be 1B69     		ldr	r3, [r3, #16]
  762 00c0 042B     		cmp	r3, #4
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 14
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 14
 
 
  763 00c2 08D0     		beq	.L59
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  817 0134 BD46     		mov	sp, r7
  818              		@ sp needed
  819 0136 80BD     		pop	{r7, pc}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 15
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 15
 
 
  820              	.L62:
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  878 0002 00AF     		add	r7, sp, #0
  879 0004 024B     		ldr	r3, .L66
  880 0006 1B6B     		ldr	r3, [r3, #48]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 16
 
 
  881 0008 1846     		mov	r0, r3
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  939 0018 7047     		bx	lr
  940              	.L74:
  941 001a 00BF     		.align	2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 17
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 17
 
 
  942              	.L73:
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1000 002a BD46     		mov	sp, r7
  1001              		@ sp needed
  1002 002c 80BD     		pop	{r7, pc}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 18
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 18
 
 
  1003              	.L82:
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1061 0006 7860     		str	r0, [r7, #4]
  1062 0008 7B68     		ldr	r3, [r7, #4]
  1063 000a 012B     		cmp	r3, #1
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 19
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 19
 
 
  1064 000c 07D0     		beq	.L88
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1120 002e 00BF     		.align	2
  1121              	.L93:
  1122 0030 00000000 		.word	.LC0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 20
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 20
 
 
  1123 0034 AC053042 		.word	1110443436
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1181 000e 07D0     		beq	.L100
  1182 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
  1183 0012 012B     		cmp	r3, #1
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 21
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 21
 
 
  1184 0014 04D0     		beq	.L100
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1240              	.L105:
  1241 0034 00000000 		.word	.LC0
  1242 0038 B4013042 		.word	1110442420
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 22
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 22
 
 
  1244              		.section	.text.SDIO_SendCEATACmd,"ax",%progbits
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1301 0010 59D0     		beq	.L112
  1302 0012 7B68     		ldr	r3, [r7, #4]
  1303 0014 022B     		cmp	r3, #2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 23
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 23
 
 
  1304 0016 56D0     		beq	.L112
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1358 009a 14D0     		beq	.L112
  1359 009c 7B68     		ldr	r3, [r7, #4]
  1360 009e B3F5801F 		cmp	r3, #1048576
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 24
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 24
 
 
  1361 00a2 10D0     		beq	.L112
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1417 000e 002B     		cmp	r3, #0
  1418 0010 02D1     		bne	.L119
  1419 0012 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 25
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 25
 
 
  1420 0014 002B     		cmp	r3, #0
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1476 0030 7B68     		ldr	r3, [r7, #4]
  1477 0032 402B     		cmp	r3, #64
  1478 0034 47D0     		beq	.L124
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 26
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 26
 
 
  1479 0036 7B68     		ldr	r3, [r7, #4]
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1533              	.L124:
  1534 00c6 094B     		ldr	r3, .L128+4
  1535 00c8 5A6B     		ldr	r2, [r3, #52]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 27
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 27
 
 
  1536 00ca 7B68     		ldr	r3, [r7, #4]
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1592              		@ sp needed
  1593 002e 80BD     		pop	{r7, pc}
  1594              	.L134:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 28
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 28
 
 
  1595              		.align	2
@@ -1627,102 +1627,102 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
  1598 0034 00000000 		.word	.LC0
  1599 0038 00800140 		.word	1073840128
  1601              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 29
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 29
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32f10x_sdio.c
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:16     .text.SDIO_DeInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:22     .text.SDIO_DeInit:00000000 SDIO_DeInit
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:63     .text.SDIO_DeInit:00000044 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:67     .rodata:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:71     .text.SDIO_Init:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:77     .text.SDIO_Init:00000000 SDIO_Init
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:189    .text.SDIO_Init:000000e4 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:193    .text.SDIO_StructInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:199    .text.SDIO_StructInit:00000000 SDIO_StructInit
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:233    .text.SDIO_ClockCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:239    .text.SDIO_ClockCmd:00000000 SDIO_ClockCmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:268    .text.SDIO_ClockCmd:0000002c $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:272    .text.SDIO_SetPowerState:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:278    .text.SDIO_SetPowerState:00000000 SDIO_SetPowerState
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:306    .text.SDIO_SetPowerState:0000002c $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:310    .text.SDIO_GetPowerState:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:316    .text.SDIO_GetPowerState:00000000 SDIO_GetPowerState
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:333    .text.SDIO_GetPowerState:00000014 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:336    .text.SDIO_ITConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:342    .text.SDIO_ITConfig:00000000 SDIO_ITConfig
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:399    .text.SDIO_ITConfig:00000064 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:403    .text.SDIO_DMACmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:409    .text.SDIO_DMACmd:00000000 SDIO_DMACmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:438    .text.SDIO_DMACmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:442    .text.SDIO_SendCommand:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:448    .text.SDIO_SendCommand:00000000 SDIO_SendCommand
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:545    .text.SDIO_SendCommand:000000c8 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:549    .text.SDIO_CmdStructInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:555    .text.SDIO_CmdStructInit:00000000 SDIO_CmdStructInit
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:586    .text.SDIO_GetCommandResponse:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:592    .text.SDIO_GetCommandResponse:00000000 SDIO_GetCommandResponse
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:609    .text.SDIO_GetCommandResponse:00000014 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:612    .text.SDIO_GetResponse:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:618    .text.SDIO_GetResponse:00000000 SDIO_GetResponse
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:657    .text.SDIO_GetResponse:00000044 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:661    .text.SDIO_DataConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:667    .text.SDIO_DataConfig:00000000 SDIO_DataConfig
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:823    .text.SDIO_DataConfig:00000138 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:827    .text.SDIO_DataStructInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:833    .text.SDIO_DataStructInit:00000000 SDIO_DataStructInit
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:867    .text.SDIO_GetDataCounter:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:873    .text.SDIO_GetDataCounter:00000000 SDIO_GetDataCounter
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:889    .text.SDIO_GetDataCounter:00000010 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:892    .text.SDIO_ReadData:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:898    .text.SDIO_ReadData:00000000 SDIO_ReadData
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:914    .text.SDIO_ReadData:00000014 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:917    .text.SDIO_WriteData:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:923    .text.SDIO_WriteData:00000000 SDIO_WriteData
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:943    .text.SDIO_WriteData:0000001c $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:946    .text.SDIO_GetFIFOCount:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:952    .text.SDIO_GetFIFOCount:00000000 SDIO_GetFIFOCount
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:968    .text.SDIO_GetFIFOCount:00000010 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:971    .text.SDIO_StartSDIOReadWait:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:977    .text.SDIO_StartSDIOReadWait:00000000 SDIO_StartSDIOReadWait
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1006   .text.SDIO_StartSDIOReadWait:00000030 $d
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 30
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:16     .text.SDIO_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:22     .text.SDIO_DeInit:00000000 SDIO_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:63     .text.SDIO_DeInit:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:67     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:71     .text.SDIO_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:77     .text.SDIO_Init:00000000 SDIO_Init
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:189    .text.SDIO_Init:000000e4 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:193    .text.SDIO_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:199    .text.SDIO_StructInit:00000000 SDIO_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:233    .text.SDIO_ClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:239    .text.SDIO_ClockCmd:00000000 SDIO_ClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:268    .text.SDIO_ClockCmd:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:272    .text.SDIO_SetPowerState:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:278    .text.SDIO_SetPowerState:00000000 SDIO_SetPowerState
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:306    .text.SDIO_SetPowerState:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:310    .text.SDIO_GetPowerState:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:316    .text.SDIO_GetPowerState:00000000 SDIO_GetPowerState
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:333    .text.SDIO_GetPowerState:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:336    .text.SDIO_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:342    .text.SDIO_ITConfig:00000000 SDIO_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:399    .text.SDIO_ITConfig:00000064 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:403    .text.SDIO_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:409    .text.SDIO_DMACmd:00000000 SDIO_DMACmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:438    .text.SDIO_DMACmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:442    .text.SDIO_SendCommand:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:448    .text.SDIO_SendCommand:00000000 SDIO_SendCommand
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:545    .text.SDIO_SendCommand:000000c8 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:549    .text.SDIO_CmdStructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:555    .text.SDIO_CmdStructInit:00000000 SDIO_CmdStructInit
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:586    .text.SDIO_GetCommandResponse:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:592    .text.SDIO_GetCommandResponse:00000000 SDIO_GetCommandResponse
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:609    .text.SDIO_GetCommandResponse:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:612    .text.SDIO_GetResponse:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:618    .text.SDIO_GetResponse:00000000 SDIO_GetResponse
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:657    .text.SDIO_GetResponse:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:661    .text.SDIO_DataConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:667    .text.SDIO_DataConfig:00000000 SDIO_DataConfig
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:823    .text.SDIO_DataConfig:00000138 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:827    .text.SDIO_DataStructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:833    .text.SDIO_DataStructInit:00000000 SDIO_DataStructInit
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:867    .text.SDIO_GetDataCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:873    .text.SDIO_GetDataCounter:00000000 SDIO_GetDataCounter
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:889    .text.SDIO_GetDataCounter:00000010 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:892    .text.SDIO_ReadData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:898    .text.SDIO_ReadData:00000000 SDIO_ReadData
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:914    .text.SDIO_ReadData:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:917    .text.SDIO_WriteData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:923    .text.SDIO_WriteData:00000000 SDIO_WriteData
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:943    .text.SDIO_WriteData:0000001c $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:946    .text.SDIO_GetFIFOCount:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:952    .text.SDIO_GetFIFOCount:00000000 SDIO_GetFIFOCount
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:968    .text.SDIO_GetFIFOCount:00000010 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:971    .text.SDIO_StartSDIOReadWait:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:977    .text.SDIO_StartSDIOReadWait:00000000 SDIO_StartSDIOReadWait
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1006   .text.SDIO_StartSDIOReadWait:00000030 $d
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s 			page 30
 
 
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1010   .text.SDIO_StopSDIOReadWait:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1016   .text.SDIO_StopSDIOReadWait:00000000 SDIO_StopSDIOReadWait
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1045   .text.SDIO_StopSDIOReadWait:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1049   .text.SDIO_SetSDIOReadWaitMode:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1055   .text.SDIO_SetSDIOReadWaitMode:00000000 SDIO_SetSDIOReadWaitMode
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1083   .text.SDIO_SetSDIOReadWaitMode:0000002c $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1087   .text.SDIO_SetSDIOOperation:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1093   .text.SDIO_SetSDIOOperation:00000000 SDIO_SetSDIOOperation
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1122   .text.SDIO_SetSDIOOperation:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1126   .text.SDIO_SendSDIOSuspendCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1132   .text.SDIO_SendSDIOSuspendCmd:00000000 SDIO_SendSDIOSuspendCmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1161   .text.SDIO_SendSDIOSuspendCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1165   .text.SDIO_CommandCompletionCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1171   .text.SDIO_CommandCompletionCmd:00000000 SDIO_CommandCompletionCmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1200   .text.SDIO_CommandCompletionCmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1204   .text.SDIO_CEATAITCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1210   .text.SDIO_CEATAITCmd:00000000 SDIO_CEATAITCmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1241   .text.SDIO_CEATAITCmd:00000034 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1245   .text.SDIO_SendCEATACmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1251   .text.SDIO_SendCEATACmd:00000000 SDIO_SendCEATACmd
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1280   .text.SDIO_SendCEATACmd:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1284   .text.SDIO_GetFlagStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1290   .text.SDIO_GetFlagStatus:00000000 SDIO_GetFlagStatus
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1397   .text.SDIO_GetFlagStatus:000000e8 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1401   .text.SDIO_ClearFlag:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1407   .text.SDIO_ClearFlag:00000000 SDIO_ClearFlag
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1438   .text.SDIO_ClearFlag:00000030 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1443   .text.SDIO_GetITStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1449   .text.SDIO_GetITStatus:00000000 SDIO_GetITStatus
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1556   .text.SDIO_GetITStatus:000000e8 $d
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1560   .text.SDIO_ClearITPendingBit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1566   .text.SDIO_ClearITPendingBit:00000000 SDIO_ClearITPendingBit
-C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1597   .text.SDIO_ClearITPendingBit:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1010   .text.SDIO_StopSDIOReadWait:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1016   .text.SDIO_StopSDIOReadWait:00000000 SDIO_StopSDIOReadWait
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1045   .text.SDIO_StopSDIOReadWait:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1049   .text.SDIO_SetSDIOReadWaitMode:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1055   .text.SDIO_SetSDIOReadWaitMode:00000000 SDIO_SetSDIOReadWaitMode
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1083   .text.SDIO_SetSDIOReadWaitMode:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1087   .text.SDIO_SetSDIOOperation:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1093   .text.SDIO_SetSDIOOperation:00000000 SDIO_SetSDIOOperation
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1122   .text.SDIO_SetSDIOOperation:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1126   .text.SDIO_SendSDIOSuspendCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1132   .text.SDIO_SendSDIOSuspendCmd:00000000 SDIO_SendSDIOSuspendCmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1161   .text.SDIO_SendSDIOSuspendCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1165   .text.SDIO_CommandCompletionCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1171   .text.SDIO_CommandCompletionCmd:00000000 SDIO_CommandCompletionCmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1200   .text.SDIO_CommandCompletionCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1204   .text.SDIO_CEATAITCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1210   .text.SDIO_CEATAITCmd:00000000 SDIO_CEATAITCmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1241   .text.SDIO_CEATAITCmd:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1245   .text.SDIO_SendCEATACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1251   .text.SDIO_SendCEATACmd:00000000 SDIO_SendCEATACmd
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1280   .text.SDIO_SendCEATACmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1284   .text.SDIO_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1290   .text.SDIO_GetFlagStatus:00000000 SDIO_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1397   .text.SDIO_GetFlagStatus:000000e8 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1401   .text.SDIO_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1407   .text.SDIO_ClearFlag:00000000 SDIO_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1438   .text.SDIO_ClearFlag:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1443   .text.SDIO_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1449   .text.SDIO_GetITStatus:00000000 SDIO_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1556   .text.SDIO_GetITStatus:000000e8 $d
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1560   .text.SDIO_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1566   .text.SDIO_ClearITPendingBit:00000000 SDIO_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccU2hlOn.s:1597   .text.SDIO_ClearITPendingBit:00000030 $d
 
 UNDEFINED SYMBOLS
 assert_failed

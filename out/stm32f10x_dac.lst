@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 1
 
 
    1              		.cpu cortex-m3
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
   54 0008 3960     		str	r1, [r7]
   55 000a 0023     		movs	r3, #0
   56 000c FB60     		str	r3, [r7, #12]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 2
 
 
   57 000e 0023     		movs	r3, #0
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  111 007a 7921     		movs	r1, #121
  112 007c 5748     		ldr	r0, .L7
  113 007e FFF7FEFF 		bl	assert_failed
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 3
 
 
  114              	.L4:
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  168 0102 9B68     		ldr	r3, [r3, #8]
  169 0104 B3F5807F 		cmp	r3, #256
  170 0108 35D0     		beq	.L5
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 4
 
 
  171 010a 3B68     		ldr	r3, [r7]
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  225 018a FFF7FEFF 		bl	assert_failed
  226              	.L6:
  227 018e 144B     		ldr	r3, .L7+4
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 5
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 5
 
 
  228 0190 1B68     		ldr	r3, [r3]
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  284 0008 7B68     		ldr	r3, [r7, #4]
  285 000a 0022     		movs	r2, #0
  286 000c 1A60     		str	r2, [r3]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 6
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 6
 
 
  287 000e 7B68     		ldr	r3, [r7, #4]
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  343 003c 1A68     		ldr	r2, [r3]
  344 003e 0121     		movs	r1, #1
  345 0040 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 7
 
 
  346 0042 01FA03F3 		lsl	r3, r1, r3
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  402 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
  403 0028 012B     		cmp	r3, #1
  404 002a 03D0     		beq	.L20
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 8
 
 
  405 002c EC21     		movs	r1, #236
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  461 0010 07D0     		beq	.L27
  462 0012 7B68     		ldr	r3, [r7, #4]
  463 0014 102B     		cmp	r3, #16
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 9
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 9
 
 
  464 0016 04D0     		beq	.L27
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  519              		.thumb
  520              		.thumb_func
  522              	DAC_DualSoftwareTriggerCmd:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 10
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 10
 
 
  523              		@ args = 0, pretend = 0, frame = 8
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  579 0004 00AF     		add	r7, sp, #0
  580 0006 F860     		str	r0, [r7, #12]
  581 0008 B960     		str	r1, [r7, #8]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 11
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 11
 
 
  582 000a 1346     		mov	r3, r2
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  636              	.L47:
  637 007e 00BF     		nop
  638 0080 1037     		adds	r7, r7, #16
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 12
 
 
  639 0082 BD46     		mov	sp, r7
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  695 0050 1A46     		mov	r2, r3
  696 0052 7B88     		ldrh	r3, [r7, #2]
  697 0054 1360     		str	r3, [r2]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 13
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 13
 
 
  698 0056 00BF     		nop
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  754 004c FB60     		str	r3, [r7, #12]
  755 004e FB68     		ldr	r3, [r7, #12]
  756 0050 1A46     		mov	r2, r3
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 14
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 14
 
 
  757 0052 7B88     		ldrh	r3, [r7, #2]
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  813 0048 7B88     		ldrh	r3, [r7, #2]
  814 004a 4FF6F072 		movw	r2, #65520
  815 004e 9342     		cmp	r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 15
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 15
 
 
  816 0050 04D9     		bls	.L63
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  872 0008 0023     		movs	r3, #0
  873 000a FB60     		str	r3, [r7, #12]
  874 000c 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 16
 
 
  875 000e 002B     		cmp	r3, #0
@@ -932,46 +932,46 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 1
  903 0040 00000000 		.word	.LC0
  904 0044 00740040 		.word	1073771520
  906              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s 			page 17
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s 			page 17
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32f10x_dac.c
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:16     .text.DAC_DeInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:22     .text.DAC_DeInit:00000000 DAC_DeInit
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:37     .rodata:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:41     .text.DAC_Init:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:47     .text.DAC_Init:00000000 DAC_Init
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:266    .text.DAC_Init:000001dc $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:270    .text.DAC_StructInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:276    .text.DAC_StructInit:00000000 DAC_StructInit
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:304    .text.DAC_Cmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:310    .text.DAC_Cmd:00000000 DAC_Cmd
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:370    .text.DAC_Cmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:374    .text.DAC_DMACmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:380    .text.DAC_DMACmd:00000000 DAC_DMACmd
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:440    .text.DAC_DMACmd:00000070 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:444    .text.DAC_SoftwareTriggerCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:450    .text.DAC_SoftwareTriggerCmd:00000000 DAC_SoftwareTriggerCmd
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:512    .text.DAC_SoftwareTriggerCmd:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:516    .text.DAC_DualSoftwareTriggerCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:522    .text.DAC_DualSoftwareTriggerCmd:00000000 DAC_DualSoftwareTriggerCmd
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:564    .text.DAC_DualSoftwareTriggerCmd:00000048 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:568    .text.DAC_WaveGenerationCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:574    .text.DAC_WaveGenerationCmd:00000000 DAC_WaveGenerationCmd
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:645    .text.DAC_WaveGenerationCmd:00000088 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:649    .text.DAC_SetChannel1Data:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:655    .text.DAC_SetChannel1Data:00000000 DAC_SetChannel1Data
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:706    .text.DAC_SetChannel1Data:00000060 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:710    .text.DAC_SetChannel2Data:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:716    .text.DAC_SetChannel2Data:00000000 DAC_SetChannel2Data
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:767    .text.DAC_SetChannel2Data:00000060 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:771    .text.DAC_SetDualChannelData:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:777    .text.DAC_SetDualChannelData:00000000 DAC_SetDualChannelData
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:855    .text.DAC_SetDualChannelData:00000094 $d
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:859    .text.DAC_GetDataOutputValue:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:865    .text.DAC_GetDataOutputValue:00000000 DAC_GetDataOutputValue
-C:\Users\aibai\AppData\Local\Temp\ccsbRuXr.s:903    .text.DAC_GetDataOutputValue:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:16     .text.DAC_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:22     .text.DAC_DeInit:00000000 DAC_DeInit
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:37     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:41     .text.DAC_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:47     .text.DAC_Init:00000000 DAC_Init
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:266    .text.DAC_Init:000001dc $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:270    .text.DAC_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:276    .text.DAC_StructInit:00000000 DAC_StructInit
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:304    .text.DAC_Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:310    .text.DAC_Cmd:00000000 DAC_Cmd
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:370    .text.DAC_Cmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:374    .text.DAC_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:380    .text.DAC_DMACmd:00000000 DAC_DMACmd
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:440    .text.DAC_DMACmd:00000070 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:444    .text.DAC_SoftwareTriggerCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:450    .text.DAC_SoftwareTriggerCmd:00000000 DAC_SoftwareTriggerCmd
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:512    .text.DAC_SoftwareTriggerCmd:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:516    .text.DAC_DualSoftwareTriggerCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:522    .text.DAC_DualSoftwareTriggerCmd:00000000 DAC_DualSoftwareTriggerCmd
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:564    .text.DAC_DualSoftwareTriggerCmd:00000048 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:568    .text.DAC_WaveGenerationCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:574    .text.DAC_WaveGenerationCmd:00000000 DAC_WaveGenerationCmd
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:645    .text.DAC_WaveGenerationCmd:00000088 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:649    .text.DAC_SetChannel1Data:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:655    .text.DAC_SetChannel1Data:00000000 DAC_SetChannel1Data
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:706    .text.DAC_SetChannel1Data:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:710    .text.DAC_SetChannel2Data:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:716    .text.DAC_SetChannel2Data:00000000 DAC_SetChannel2Data
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:767    .text.DAC_SetChannel2Data:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:771    .text.DAC_SetDualChannelData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:777    .text.DAC_SetDualChannelData:00000000 DAC_SetDualChannelData
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:855    .text.DAC_SetDualChannelData:00000094 $d
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:859    .text.DAC_GetDataOutputValue:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:865    .text.DAC_GetDataOutputValue:00000000 DAC_GetDataOutputValue
+C:\Users\aibai\AppData\Local\Temp\cc7XoSnq.s:903    .text.DAC_GetDataOutputValue:00000040 $d
 
 UNDEFINED SYMBOLS
 RCC_APB1PeriphResetCmd

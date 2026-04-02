@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 1
 
 
    1              		.cpu cortex-m3
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
   52 0032 0021     		movs	r1, #0
   53 0034 4FF40010 		mov	r0, #2097152
   54 0038 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 2
 
 
   55 003c 09E0     		b	.L5
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  111 0032 3B68     		ldr	r3, [r7]
  112 0034 1B68     		ldr	r3, [r3]
  113 0036 002B     		cmp	r3, #0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 3
 
 
  114 0038 04D0     		beq	.L10
@@ -178,7 +178,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  168 00aa 002B     		cmp	r3, #0
  169 00ac 03D0     		beq	.L15
  170 00ae CA21     		movs	r1, #202
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 4
 
 
  171 00b0 6148     		ldr	r0, .L23+12
@@ -238,7 +238,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  225 012a 5B00     		lsls	r3, r3, #1
  226 012c FA69     		ldr	r2, [r7, #28]
  227 012e B2FBF3F3 		udiv	r3, r2, r3
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 5
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 5
 
 
  228 0132 BB84     		strh	r3, [r7, #36]	@ movhi
@@ -298,7 +298,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  282              	.L22:
  283 01a2 BA8C     		ldrh	r2, [r7, #36]	@ movhi
  284 01a4 FB8C     		ldrh	r3, [r7, #38]	@ movhi
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 6
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 6
 
 
  285 01a6 1343     		orrs	r3, r3, r2
@@ -358,7 +358,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  339 0220 7B68     		ldr	r3, [r7, #4]
  340 0222 1A81     		strh	r2, [r3, #8]	@ movhi
  341 0224 00BF     		nop
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 7
 
 
  342 0226 2837     		adds	r7, r7, #40
@@ -418,7 +418,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  399              		.align	1
  400              		.global	I2C_Cmd
  401              		.syntax unified
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 8
 
 
  402              		.thumb
@@ -478,7 +478,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  457 0066 0837     		adds	r7, r7, #8
  458 0068 BD46     		mov	sp, r7
  459              		@ sp needed
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 9
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 9
 
 
  460 006a 80BD     		pop	{r7, pc}
@@ -538,7 +538,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  516 0052 07E0     		b	.L39
  517              	.L37:
  518 0054 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 10
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 10
 
 
  519 0056 9B88     		ldrh	r3, [r3, #4]	@ movhi
@@ -598,7 +598,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  575              	.L44:
  576 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
  577 003e 002B     		cmp	r3, #0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 11
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 11
 
 
  578 0040 08D0     		beq	.L45
@@ -658,7 +658,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  634 0022 FFF7FEFF 		bl	assert_failed
  635              	.L51:
  636 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 12
 
 
  637 0028 002B     		cmp	r3, #0
@@ -718,7 +718,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  693 000a FB70     		strb	r3, [r7, #3]
  694 000c 7B68     		ldr	r3, [r7, #4]
  695 000e 174A     		ldr	r2, .L64
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 13
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 13
 
 
  696 0010 9342     		cmp	r3, r2
@@ -778,7 +778,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  751              		.syntax unified
  752              		.thumb
  753              		.thumb_func
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 14
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 14
 
 
  755              	I2C_AcknowledgeConfig:
@@ -838,7 +838,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  809              		@ sp needed
  810 006a 80BD     		pop	{r7, pc}
  811              	.L73:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 15
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 15
 
 
  812              		.align	2
@@ -898,7 +898,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  868              		@ sp needed
  869 0058 80BD     		pop	{r7, pc}
  870              	.L77:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 16
 
 
  871 005a 00BF     		.align	2
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  927 0054 7B68     		ldr	r3, [r7, #4]
  928 0056 9B89     		ldrh	r3, [r3, #12]	@ movhi
  929 0058 9BB2     		uxth	r3, r3
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 17
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 17
 
 
  930 005a 23F00103 		bic	r3, r3, #1
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  986 003e 002B     		cmp	r3, #0
  987 0040 08D0     		beq	.L89
  988 0042 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 18
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 18
 
 
  989 0044 1B88     		ldrh	r3, [r3]	@ movhi
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1045 0026 FFF7FEFF 		bl	assert_failed
  1046              	.L95:
  1047 002a 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 19
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 19
 
 
  1048 002c 002B     		cmp	r3, #0
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1102 0090 00540040 		.word	1073763328
  1103 0094 00580040 		.word	1073764352
  1104 0098 00000000 		.word	.LC0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 20
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 20
 
 
  1106              		.section	.text.I2C_SendData,"ax",%progbits
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1163 0006 7860     		str	r0, [r7, #4]
  1164 0008 7B68     		ldr	r3, [r7, #4]
  1165 000a 0A4A     		ldr	r2, .L111
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 21
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 21
 
 
  1166 000c 9342     		cmp	r3, r2
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1222 002a BB78     		ldrb	r3, [r7, #2]	@ zero_extendqisi2
  1223 002c 002B     		cmp	r3, #0
  1224 002e 07D0     		beq	.L115
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 22
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 22
 
 
  1225 0030 BB78     		ldrb	r3, [r7, #2]	@ zero_extendqisi2
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1281 0016 08D0     		beq	.L121
  1282 0018 7B68     		ldr	r3, [r7, #4]
  1283 001a 1B4A     		ldr	r2, .L124+4
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 23
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 23
 
 
  1284 001c 9342     		cmp	r3, r2
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1338 0084 00540040 		.word	1073763328
  1339 0088 00580040 		.word	1073764352
  1340 008c 00000000 		.word	.LC0
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 24
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 24
 
 
  1342              		.section	.text.I2C_SoftwareResetCmd,"ax",%progbits
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1397 0062 9AB2     		uxth	r2, r3
  1398 0064 7B68     		ldr	r3, [r7, #4]
  1399 0066 1A80     		strh	r2, [r3]	@ movhi
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 25
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 25
 
 
  1400              	.L131:
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1456 004c 1B88     		ldrh	r3, [r3]	@ movhi
  1457 004e 9BB2     		uxth	r3, r3
  1458 0050 43F40063 		orr	r3, r3, #2048
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 26
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 26
 
 
  1459 0054 9AB2     		uxth	r2, r3
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1515 002e 7B88     		ldrh	r3, [r7, #2]
  1516 0030 4DF6FF72 		movw	r2, #57343
  1517 0034 9342     		cmp	r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 27
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 27
 
 
  1518 0036 04D0     		beq	.L144
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1574 0012 08D0     		beq	.L151
  1575 0014 7B68     		ldr	r3, [r7, #4]
  1576 0016 164A     		ldr	r2, .L156+4
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 28
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 28
 
 
  1577 0018 9342     		cmp	r3, r2
@@ -1678,7 +1678,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1633              		@ args = 0, pretend = 0, frame = 8
  1634              		@ frame_needed = 1, uses_anonymous_args = 0
  1635 0000 80B5     		push	{r7, lr}
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 29
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 29
 
 
  1636 0002 82B0     		sub	sp, sp, #8
@@ -1738,7 +1738,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1690              		.align	2
  1691              	.L164:
  1692 0074 00540040 		.word	1073763328
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 30
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 30
 
 
  1693 0078 00580040 		.word	1073764352
@@ -1798,7 +1798,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1749 005a 23F02003 		bic	r3, r3, #32
  1750 005e 9AB2     		uxth	r2, r3
  1751 0060 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 31
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 31
 
 
  1752 0062 1A80     		strh	r2, [r3]	@ movhi
@@ -1858,7 +1858,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1808 0040 00000000 		.word	.LC0
  1810              		.section	.text.I2C_ARPCmd,"ax",%progbits
  1811              		.align	1
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 32
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 32
 
 
  1812              		.global	I2C_ARPCmd
@@ -1918,7 +1918,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1867              	.L184:
  1868 0064 00BF     		nop
  1869 0066 0837     		adds	r7, r7, #8
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 33
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 33
 
 
  1870 0068 BD46     		mov	sp, r7
@@ -1978,7 +1978,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1926 004e 7B68     		ldr	r3, [r7, #4]
  1927 0050 1A80     		strh	r2, [r3]	@ movhi
  1928 0052 07E0     		b	.L192
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 34
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 34
 
 
  1929              	.L190:
@@ -2038,7 +2038,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  1985 0038 40F27D31 		movw	r1, #893
  1986 003c 0F48     		ldr	r0, .L201+8
  1987 003e FFF7FEFF 		bl	assert_failed
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 35
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 35
 
 
  1988              	.L197:
@@ -2098,7 +2098,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2044 001a 7B68     		ldr	r3, [r7, #4]
  2045 001c 404A     		ldr	r2, .L209
  2046 001e 9342     		cmp	r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 36
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 36
 
 
  2047 0020 08D0     		beq	.L204
@@ -2158,7 +2158,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2101 0094 2D4A     		ldr	r2, .L209+44
  2102 0096 9342     		cmp	r3, r2
  2103 0098 20D0     		beq	.L205
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 37
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 37
 
 
  2104 009a 3B68     		ldr	r3, [r7]
@@ -2218,7 +2218,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2158 010c FB75     		strb	r3, [r7, #23]
  2159 010e 01E0     		b	.L207
  2160              	.L206:
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 38
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 38
 
 
  2161 0110 0023     		movs	r3, #0
@@ -2278,7 +2278,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2217 001e 104A     		ldr	r2, .L214+4
  2218 0020 9342     		cmp	r3, r2
  2219 0022 04D0     		beq	.L212
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 39
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 39
 
 
  2220 0024 40F23B41 		movw	r1, #1083
@@ -2338,7 +2338,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2276 001a 9342     		cmp	r3, r2
  2277 001c 08D0     		beq	.L217
  2278 001e 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 40
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 40
 
 
  2279 0020 444A     		ldr	r2, .L224+4
@@ -2398,7 +2398,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2333 009e 20D0     		beq	.L218
  2334 00a0 3B68     		ldr	r3, [r7]
  2335 00a2 2C4A     		ldr	r2, .L224+36
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 41
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 41
 
 
  2336 00a4 9342     		cmp	r3, r2
@@ -2458,7 +2458,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2390 0110 1A68     		ldr	r2, [r3]
  2391 0112 3B68     		ldr	r3, [r7]
  2392 0114 1340     		ands	r3, r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 42
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 42
 
 
  2393 0116 002B     		cmp	r3, #0
@@ -2518,7 +2518,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2449 0016 7B68     		ldr	r3, [r7, #4]
  2450 0018 124A     		ldr	r2, .L230+4
  2451 001a 9342     		cmp	r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 43
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 43
 
 
  2452 001c 04D0     		beq	.L227
@@ -2578,7 +2578,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2508 000e 0023     		movs	r3, #0
  2509 0010 BB60     		str	r3, [r7, #8]
  2510 0012 7B68     		ldr	r3, [r7, #4]
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 44
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 44
 
 
  2511 0014 354A     		ldr	r2, .L238
@@ -2638,7 +2638,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2565 0084 3B68     		ldr	r3, [r7]
  2566 0086 264A     		ldr	r2, .L238+52
  2567 0088 9342     		cmp	r3, r2
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 45
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 45
 
 
  2568 008a 0CD0     		beq	.L234
@@ -2698,7 +2698,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2622 00f8 00800001 		.word	16809984
  2623 00fc 00400001 		.word	16793600
  2624 0100 00100001 		.word	16781312
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 46
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 46
 
 
  2625 0104 00080001 		.word	16779264
@@ -2758,7 +2758,7 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2681 004c FB68     		ldr	r3, [r7, #12]
  2682 004e 9BB2     		uxth	r3, r3
  2683 0050 DB43     		mvns	r3, r3
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 47
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 47
 
 
  2684 0052 9AB2     		uxth	r2, r3
@@ -2776,113 +2776,113 @@ ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
  2696 0064 00580040 		.word	1073764352
  2697 0068 00000000 		.word	.LC0
  2699              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 48
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 48
 
 
 DEFINED SYMBOLS
                             *ABS*:00000000 stm32f10x_i2c.c
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:16     .rodata:00000000 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:20     .text.I2C_DeInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:26     .text.I2C_DeInit:00000000 I2C_DeInit
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:72     .text.I2C_DeInit:0000005c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:77     .text.I2C_Init:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:83     .text.I2C_Init:00000000 I2C_Init
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:349    .text.I2C_Init:0000022c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:359    .text.I2C_StructInit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:365    .text.I2C_StructInit:00000000 I2C_StructInit
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:399    .text.I2C_Cmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:405    .text.I2C_Cmd:00000000 I2C_Cmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:464    .text.I2C_Cmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:469    .text.I2C_DMACmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:475    .text.I2C_DMACmd:00000000 I2C_DMACmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:534    .text.I2C_DMACmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:539    .text.I2C_DMALastTransferCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:545    .text.I2C_DMALastTransferCmd:00000000 I2C_DMALastTransferCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:604    .text.I2C_DMALastTransferCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:609    .text.I2C_GenerateSTART:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:615    .text.I2C_GenerateSTART:00000000 I2C_GenerateSTART
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:674    .text.I2C_GenerateSTART:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:679    .text.I2C_GenerateSTOP:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:685    .text.I2C_GenerateSTOP:00000000 I2C_GenerateSTOP
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:744    .text.I2C_GenerateSTOP:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:749    .text.I2C_AcknowledgeConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:755    .text.I2C_AcknowledgeConfig:00000000 I2C_AcknowledgeConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:814    .text.I2C_AcknowledgeConfig:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:819    .text.I2C_OwnAddress2Config:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:825    .text.I2C_OwnAddress2Config:00000000 I2C_OwnAddress2Config
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:873    .text.I2C_OwnAddress2Config:0000005c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:878    .text.I2C_DualAddressCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:884    .text.I2C_DualAddressCmd:00000000 I2C_DualAddressCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:943    .text.I2C_DualAddressCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:948    .text.I2C_GeneralCallCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:954    .text.I2C_GeneralCallCmd:00000000 I2C_GeneralCallCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1013   .text.I2C_GeneralCallCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1018   .text.I2C_ITConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1024   .text.I2C_ITConfig:00000000 I2C_ITConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1102   .text.I2C_ITConfig:00000090 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1107   .text.I2C_SendData:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1113   .text.I2C_SendData:00000000 I2C_SendData
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1146   .text.I2C_SendData:00000038 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1151   .text.I2C_ReceiveData:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1157   .text.I2C_ReceiveData:00000000 I2C_ReceiveData
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1188   .text.I2C_ReceiveData:00000034 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1193   .text.I2C_Send7bitAddress:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1199   .text.I2C_Send7bitAddress:00000000 I2C_Send7bitAddress
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1256   .text.I2C_Send7bitAddress:00000068 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1261   .text.I2C_ReadRegister:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1267   .text.I2C_ReadRegister:00000000 I2C_ReadRegister
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1338   .text.I2C_ReadRegister:00000084 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1343   .text.I2C_SoftwareResetCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1349   .text.I2C_SoftwareResetCmd:00000000 I2C_SoftwareResetCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1409   .text.I2C_SoftwareResetCmd:00000070 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1414   .text.I2C_NACKPositionConfig:00000000 $t
-ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 49
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:20     .text.I2C_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:26     .text.I2C_DeInit:00000000 I2C_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:72     .text.I2C_DeInit:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:77     .text.I2C_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:83     .text.I2C_Init:00000000 I2C_Init
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:349    .text.I2C_Init:0000022c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:359    .text.I2C_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:365    .text.I2C_StructInit:00000000 I2C_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:399    .text.I2C_Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:405    .text.I2C_Cmd:00000000 I2C_Cmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:464    .text.I2C_Cmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:469    .text.I2C_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:475    .text.I2C_DMACmd:00000000 I2C_DMACmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:534    .text.I2C_DMACmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:539    .text.I2C_DMALastTransferCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:545    .text.I2C_DMALastTransferCmd:00000000 I2C_DMALastTransferCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:604    .text.I2C_DMALastTransferCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:609    .text.I2C_GenerateSTART:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:615    .text.I2C_GenerateSTART:00000000 I2C_GenerateSTART
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:674    .text.I2C_GenerateSTART:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:679    .text.I2C_GenerateSTOP:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:685    .text.I2C_GenerateSTOP:00000000 I2C_GenerateSTOP
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:744    .text.I2C_GenerateSTOP:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:749    .text.I2C_AcknowledgeConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:755    .text.I2C_AcknowledgeConfig:00000000 I2C_AcknowledgeConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:814    .text.I2C_AcknowledgeConfig:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:819    .text.I2C_OwnAddress2Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:825    .text.I2C_OwnAddress2Config:00000000 I2C_OwnAddress2Config
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:873    .text.I2C_OwnAddress2Config:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:878    .text.I2C_DualAddressCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:884    .text.I2C_DualAddressCmd:00000000 I2C_DualAddressCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:943    .text.I2C_DualAddressCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:948    .text.I2C_GeneralCallCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:954    .text.I2C_GeneralCallCmd:00000000 I2C_GeneralCallCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1013   .text.I2C_GeneralCallCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1018   .text.I2C_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1024   .text.I2C_ITConfig:00000000 I2C_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1102   .text.I2C_ITConfig:00000090 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1107   .text.I2C_SendData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1113   .text.I2C_SendData:00000000 I2C_SendData
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1146   .text.I2C_SendData:00000038 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1151   .text.I2C_ReceiveData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1157   .text.I2C_ReceiveData:00000000 I2C_ReceiveData
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1188   .text.I2C_ReceiveData:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1193   .text.I2C_Send7bitAddress:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1199   .text.I2C_Send7bitAddress:00000000 I2C_Send7bitAddress
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1256   .text.I2C_Send7bitAddress:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1261   .text.I2C_ReadRegister:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1267   .text.I2C_ReadRegister:00000000 I2C_ReadRegister
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1338   .text.I2C_ReadRegister:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1343   .text.I2C_SoftwareResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1349   .text.I2C_SoftwareResetCmd:00000000 I2C_SoftwareResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1409   .text.I2C_SoftwareResetCmd:00000070 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1414   .text.I2C_NACKPositionConfig:00000000 $t
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s 			page 49
 
 
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1420   .text.I2C_NACKPositionConfig:00000000 I2C_NACKPositionConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1480   .text.I2C_NACKPositionConfig:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1485   .text.I2C_SMBusAlertConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1491   .text.I2C_SMBusAlertConfig:00000000 I2C_SMBusAlertConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1551   .text.I2C_SMBusAlertConfig:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1556   .text.I2C_TransmitPEC:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1562   .text.I2C_TransmitPEC:00000000 I2C_TransmitPEC
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1621   .text.I2C_TransmitPEC:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1626   .text.I2C_PECPositionConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1632   .text.I2C_PECPositionConfig:00000000 I2C_PECPositionConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1692   .text.I2C_PECPositionConfig:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1697   .text.I2C_CalculatePEC:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1703   .text.I2C_CalculatePEC:00000000 I2C_CalculatePEC
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1762   .text.I2C_CalculatePEC:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1767   .text.I2C_GetPEC:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1773   .text.I2C_GetPEC:00000000 I2C_GetPEC
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1806   .text.I2C_GetPEC:00000038 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1811   .text.I2C_ARPCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1817   .text.I2C_ARPCmd:00000000 I2C_ARPCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1876   .text.I2C_ARPCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1881   .text.I2C_StretchClockCmd:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1887   .text.I2C_StretchClockCmd:00000000 I2C_StretchClockCmd
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1946   .text.I2C_StretchClockCmd:0000006c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1951   .text.I2C_FastModeDutyCycleConfig:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1957   .text.I2C_FastModeDutyCycleConfig:00000000 I2C_FastModeDutyCycleConfig
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2017   .text.I2C_FastModeDutyCycleConfig:00000074 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2022   .text.I2C_CheckEvent:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2028   .text.I2C_CheckEvent:00000000 I2C_CheckEvent
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2173   .text.I2C_CheckEvent:00000120 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2193   .text.I2C_GetLastEvent:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2199   .text.I2C_GetLastEvent:00000000 I2C_GetLastEvent
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2249   .text.I2C_GetLastEvent:0000005c $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2254   .text.I2C_GetFlagStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2260   .text.I2C_GetFlagStatus:00000000 I2C_GetFlagStatus
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2411   .text.I2C_GetFlagStatus:00000130 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2429   .text.I2C_ClearFlag:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2435   .text.I2C_ClearFlag:00000000 I2C_ClearFlag
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2487   .text.I2C_ClearFlag:00000060 $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2492   .text.I2C_GetITStatus:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2498   .text.I2C_GetITStatus:00000000 I2C_GetITStatus
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2619   .text.I2C_GetITStatus:000000ec $d
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2637   .text.I2C_ClearITPendingBit:00000000 $t
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2643   .text.I2C_ClearITPendingBit:00000000 I2C_ClearITPendingBit
-C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2695   .text.I2C_ClearITPendingBit:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1420   .text.I2C_NACKPositionConfig:00000000 I2C_NACKPositionConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1480   .text.I2C_NACKPositionConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1485   .text.I2C_SMBusAlertConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1491   .text.I2C_SMBusAlertConfig:00000000 I2C_SMBusAlertConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1551   .text.I2C_SMBusAlertConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1556   .text.I2C_TransmitPEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1562   .text.I2C_TransmitPEC:00000000 I2C_TransmitPEC
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1621   .text.I2C_TransmitPEC:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1626   .text.I2C_PECPositionConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1632   .text.I2C_PECPositionConfig:00000000 I2C_PECPositionConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1692   .text.I2C_PECPositionConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1697   .text.I2C_CalculatePEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1703   .text.I2C_CalculatePEC:00000000 I2C_CalculatePEC
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1762   .text.I2C_CalculatePEC:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1767   .text.I2C_GetPEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1773   .text.I2C_GetPEC:00000000 I2C_GetPEC
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1806   .text.I2C_GetPEC:00000038 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1811   .text.I2C_ARPCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1817   .text.I2C_ARPCmd:00000000 I2C_ARPCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1876   .text.I2C_ARPCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1881   .text.I2C_StretchClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1887   .text.I2C_StretchClockCmd:00000000 I2C_StretchClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1946   .text.I2C_StretchClockCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1951   .text.I2C_FastModeDutyCycleConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:1957   .text.I2C_FastModeDutyCycleConfig:00000000 I2C_FastModeDutyCycleConfig
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2017   .text.I2C_FastModeDutyCycleConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2022   .text.I2C_CheckEvent:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2028   .text.I2C_CheckEvent:00000000 I2C_CheckEvent
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2173   .text.I2C_CheckEvent:00000120 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2193   .text.I2C_GetLastEvent:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2199   .text.I2C_GetLastEvent:00000000 I2C_GetLastEvent
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2249   .text.I2C_GetLastEvent:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2254   .text.I2C_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2260   .text.I2C_GetFlagStatus:00000000 I2C_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2411   .text.I2C_GetFlagStatus:00000130 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2429   .text.I2C_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2435   .text.I2C_ClearFlag:00000000 I2C_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2487   .text.I2C_ClearFlag:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2492   .text.I2C_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2498   .text.I2C_GetITStatus:00000000 I2C_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2619   .text.I2C_GetITStatus:000000ec $d
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2637   .text.I2C_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2643   .text.I2C_ClearITPendingBit:00000000 I2C_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccjkjM42.s:2695   .text.I2C_ClearITPendingBit:00000060 $d
 
 UNDEFINED SYMBOLS
 assert_failed

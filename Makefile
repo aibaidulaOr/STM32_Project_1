@@ -124,6 +124,6 @@ show :
 	@echo $(HAL_SOURCES)
 
 ##--------------------------------------------------------##
-clean : 
-	@del /q $(OUTDIR)\*.*
+clear : 
+	@del /q $(OUTDIR)\*.\n*
 	@echo "Deleted  oK"
