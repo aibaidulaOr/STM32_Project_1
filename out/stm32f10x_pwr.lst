@@ -1,0 +1,498 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_pwr.c"
+  14              		.text
+  15              		.section	.text.PWR_DeInit,"ax",%progbits
+  16              		.align	1
+  17              		.global	PWR_DeInit
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	PWR_DeInit:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25 0000 80B5     		push	{r7, lr}
+  26 0002 00AF     		add	r7, sp, #0
+  27 0004 0121     		movs	r1, #1
+  28 0006 4FF08050 		mov	r0, #268435456
+  29 000a FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  30 000e 0021     		movs	r1, #0
+  31 0010 4FF08050 		mov	r0, #268435456
+  32 0014 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  33 0018 00BF     		nop
+  34 001a 80BD     		pop	{r7, pc}
+  36              		.section	.rodata
+  37              		.align	2
+  38              	.LC0:
+  39 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_pwr.c\000"
+  39      6572732F 
+  39      53544D33 
+  39      32463178 
+  39      785F4841 
+  40              		.section	.text.PWR_BackupAccessCmd,"ax",%progbits
+  41              		.align	1
+  42              		.global	PWR_BackupAccessCmd
+  43              		.syntax unified
+  44              		.thumb
+  45              		.thumb_func
+  47              	PWR_BackupAccessCmd:
+  48              		@ args = 0, pretend = 0, frame = 8
+  49              		@ frame_needed = 1, uses_anonymous_args = 0
+  50 0000 80B5     		push	{r7, lr}
+  51 0002 82B0     		sub	sp, sp, #8
+  52 0004 00AF     		add	r7, sp, #0
+  53 0006 0346     		mov	r3, r0
+  54 0008 FB71     		strb	r3, [r7, #7]
+  55 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  56 000c 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 2
+
+
+  57 000e 06D0     		beq	.L3
+  58 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  59 0012 012B     		cmp	r3, #1
+  60 0014 03D0     		beq	.L3
+  61 0016 7E21     		movs	r1, #126
+  62 0018 0448     		ldr	r0, .L4
+  63 001a FFF7FEFF 		bl	assert_failed
+  64              	.L3:
+  65 001e 044A     		ldr	r2, .L4+4
+  66 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  67 0022 1360     		str	r3, [r2]
+  68 0024 00BF     		nop
+  69 0026 0837     		adds	r7, r7, #8
+  70 0028 BD46     		mov	sp, r7
+  71              		@ sp needed
+  72 002a 80BD     		pop	{r7, pc}
+  73              	.L5:
+  74              		.align	2
+  75              	.L4:
+  76 002c 00000000 		.word	.LC0
+  77 0030 20000E42 		.word	1108213792
+  79              		.section	.text.PWR_PVDCmd,"ax",%progbits
+  80              		.align	1
+  81              		.global	PWR_PVDCmd
+  82              		.syntax unified
+  83              		.thumb
+  84              		.thumb_func
+  86              	PWR_PVDCmd:
+  87              		@ args = 0, pretend = 0, frame = 8
+  88              		@ frame_needed = 1, uses_anonymous_args = 0
+  89 0000 80B5     		push	{r7, lr}
+  90 0002 82B0     		sub	sp, sp, #8
+  91 0004 00AF     		add	r7, sp, #0
+  92 0006 0346     		mov	r3, r0
+  93 0008 FB71     		strb	r3, [r7, #7]
+  94 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  95 000c 002B     		cmp	r3, #0
+  96 000e 06D0     		beq	.L7
+  97 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  98 0012 012B     		cmp	r3, #1
+  99 0014 03D0     		beq	.L7
+ 100 0016 8B21     		movs	r1, #139
+ 101 0018 0448     		ldr	r0, .L8
+ 102 001a FFF7FEFF 		bl	assert_failed
+ 103              	.L7:
+ 104 001e 044A     		ldr	r2, .L8+4
+ 105 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 106 0022 1360     		str	r3, [r2]
+ 107 0024 00BF     		nop
+ 108 0026 0837     		adds	r7, r7, #8
+ 109 0028 BD46     		mov	sp, r7
+ 110              		@ sp needed
+ 111 002a 80BD     		pop	{r7, pc}
+ 112              	.L9:
+ 113              		.align	2
+ 114              	.L8:
+ 115 002c 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 3
+
+
+ 116 0030 10000E42 		.word	1108213776
+ 118              		.section	.text.PWR_PVDLevelConfig,"ax",%progbits
+ 119              		.align	1
+ 120              		.global	PWR_PVDLevelConfig
+ 121              		.syntax unified
+ 122              		.thumb
+ 123              		.thumb_func
+ 125              	PWR_PVDLevelConfig:
+ 126              		@ args = 0, pretend = 0, frame = 16
+ 127              		@ frame_needed = 1, uses_anonymous_args = 0
+ 128 0000 80B5     		push	{r7, lr}
+ 129 0002 84B0     		sub	sp, sp, #16
+ 130 0004 00AF     		add	r7, sp, #0
+ 131 0006 7860     		str	r0, [r7, #4]
+ 132 0008 0023     		movs	r3, #0
+ 133 000a FB60     		str	r3, [r7, #12]
+ 134 000c 7B68     		ldr	r3, [r7, #4]
+ 135 000e 002B     		cmp	r3, #0
+ 136 0010 18D0     		beq	.L11
+ 137 0012 7B68     		ldr	r3, [r7, #4]
+ 138 0014 202B     		cmp	r3, #32
+ 139 0016 15D0     		beq	.L11
+ 140 0018 7B68     		ldr	r3, [r7, #4]
+ 141 001a 402B     		cmp	r3, #64
+ 142 001c 12D0     		beq	.L11
+ 143 001e 7B68     		ldr	r3, [r7, #4]
+ 144 0020 602B     		cmp	r3, #96
+ 145 0022 0FD0     		beq	.L11
+ 146 0024 7B68     		ldr	r3, [r7, #4]
+ 147 0026 802B     		cmp	r3, #128
+ 148 0028 0CD0     		beq	.L11
+ 149 002a 7B68     		ldr	r3, [r7, #4]
+ 150 002c A02B     		cmp	r3, #160
+ 151 002e 09D0     		beq	.L11
+ 152 0030 7B68     		ldr	r3, [r7, #4]
+ 153 0032 C02B     		cmp	r3, #192
+ 154 0034 06D0     		beq	.L11
+ 155 0036 7B68     		ldr	r3, [r7, #4]
+ 156 0038 E02B     		cmp	r3, #224
+ 157 003a 03D0     		beq	.L11
+ 158 003c A121     		movs	r1, #161
+ 159 003e 0A48     		ldr	r0, .L12
+ 160 0040 FFF7FEFF 		bl	assert_failed
+ 161              	.L11:
+ 162 0044 094B     		ldr	r3, .L12+4
+ 163 0046 1B68     		ldr	r3, [r3]
+ 164 0048 FB60     		str	r3, [r7, #12]
+ 165 004a FB68     		ldr	r3, [r7, #12]
+ 166 004c 23F0E003 		bic	r3, r3, #224
+ 167 0050 FB60     		str	r3, [r7, #12]
+ 168 0052 FA68     		ldr	r2, [r7, #12]
+ 169 0054 7B68     		ldr	r3, [r7, #4]
+ 170 0056 1343     		orrs	r3, r3, r2
+ 171 0058 FB60     		str	r3, [r7, #12]
+ 172 005a 044A     		ldr	r2, .L12+4
+ 173 005c FB68     		ldr	r3, [r7, #12]
+ 174 005e 1360     		str	r3, [r2]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 4
+
+
+ 175 0060 00BF     		nop
+ 176 0062 1037     		adds	r7, r7, #16
+ 177 0064 BD46     		mov	sp, r7
+ 178              		@ sp needed
+ 179 0066 80BD     		pop	{r7, pc}
+ 180              	.L13:
+ 181              		.align	2
+ 182              	.L12:
+ 183 0068 00000000 		.word	.LC0
+ 184 006c 00700040 		.word	1073770496
+ 186              		.section	.text.PWR_WakeUpPinCmd,"ax",%progbits
+ 187              		.align	1
+ 188              		.global	PWR_WakeUpPinCmd
+ 189              		.syntax unified
+ 190              		.thumb
+ 191              		.thumb_func
+ 193              	PWR_WakeUpPinCmd:
+ 194              		@ args = 0, pretend = 0, frame = 8
+ 195              		@ frame_needed = 1, uses_anonymous_args = 0
+ 196 0000 80B5     		push	{r7, lr}
+ 197 0002 82B0     		sub	sp, sp, #8
+ 198 0004 00AF     		add	r7, sp, #0
+ 199 0006 0346     		mov	r3, r0
+ 200 0008 FB71     		strb	r3, [r7, #7]
+ 201 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 202 000c 002B     		cmp	r3, #0
+ 203 000e 06D0     		beq	.L15
+ 204 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 205 0012 012B     		cmp	r3, #1
+ 206 0014 03D0     		beq	.L15
+ 207 0016 B421     		movs	r1, #180
+ 208 0018 0448     		ldr	r0, .L16
+ 209 001a FFF7FEFF 		bl	assert_failed
+ 210              	.L15:
+ 211 001e 044A     		ldr	r2, .L16+4
+ 212 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 213 0022 1360     		str	r3, [r2]
+ 214 0024 00BF     		nop
+ 215 0026 0837     		adds	r7, r7, #8
+ 216 0028 BD46     		mov	sp, r7
+ 217              		@ sp needed
+ 218 002a 80BD     		pop	{r7, pc}
+ 219              	.L17:
+ 220              		.align	2
+ 221              	.L16:
+ 222 002c 00000000 		.word	.LC0
+ 223 0030 A0000E42 		.word	1108213920
+ 225              		.section	.text.PWR_EnterSTOPMode,"ax",%progbits
+ 226              		.align	1
+ 227              		.global	PWR_EnterSTOPMode
+ 228              		.syntax unified
+ 229              		.thumb
+ 230              		.thumb_func
+ 232              	PWR_EnterSTOPMode:
+ 233              		@ args = 0, pretend = 0, frame = 16
+ 234              		@ frame_needed = 1, uses_anonymous_args = 0
+ 235 0000 80B5     		push	{r7, lr}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 5
+
+
+ 236 0002 84B0     		sub	sp, sp, #16
+ 237 0004 00AF     		add	r7, sp, #0
+ 238 0006 7860     		str	r0, [r7, #4]
+ 239 0008 0B46     		mov	r3, r1
+ 240 000a FB70     		strb	r3, [r7, #3]
+ 241 000c 0023     		movs	r3, #0
+ 242 000e FB60     		str	r3, [r7, #12]
+ 243 0010 7B68     		ldr	r3, [r7, #4]
+ 244 0012 002B     		cmp	r3, #0
+ 245 0014 06D0     		beq	.L19
+ 246 0016 7B68     		ldr	r3, [r7, #4]
+ 247 0018 012B     		cmp	r3, #1
+ 248 001a 03D0     		beq	.L19
+ 249 001c C821     		movs	r1, #200
+ 250 001e 1848     		ldr	r0, .L23
+ 251 0020 FFF7FEFF 		bl	assert_failed
+ 252              	.L19:
+ 253 0024 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 254 0026 012B     		cmp	r3, #1
+ 255 0028 06D0     		beq	.L20
+ 256 002a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 257 002c 022B     		cmp	r3, #2
+ 258 002e 03D0     		beq	.L20
+ 259 0030 C921     		movs	r1, #201
+ 260 0032 1348     		ldr	r0, .L23
+ 261 0034 FFF7FEFF 		bl	assert_failed
+ 262              	.L20:
+ 263 0038 124B     		ldr	r3, .L23+4
+ 264 003a 1B68     		ldr	r3, [r3]
+ 265 003c FB60     		str	r3, [r7, #12]
+ 266 003e FB68     		ldr	r3, [r7, #12]
+ 267 0040 23F00303 		bic	r3, r3, #3
+ 268 0044 FB60     		str	r3, [r7, #12]
+ 269 0046 FA68     		ldr	r2, [r7, #12]
+ 270 0048 7B68     		ldr	r3, [r7, #4]
+ 271 004a 1343     		orrs	r3, r3, r2
+ 272 004c FB60     		str	r3, [r7, #12]
+ 273 004e 0D4A     		ldr	r2, .L23+4
+ 274 0050 FB68     		ldr	r3, [r7, #12]
+ 275 0052 1360     		str	r3, [r2]
+ 276 0054 0C4B     		ldr	r3, .L23+8
+ 277 0056 1B69     		ldr	r3, [r3, #16]
+ 278 0058 0B4A     		ldr	r2, .L23+8
+ 279 005a 43F00403 		orr	r3, r3, #4
+ 280 005e 1361     		str	r3, [r2, #16]
+ 281 0060 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 282 0062 012B     		cmp	r3, #1
+ 283 0064 01D1     		bne	.L21
+ 284              		.syntax unified
+ 285              	@ 218 "Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_pwr.c" 1
+ 286 0066 30BF     		wfi
+ 287              	@ 0 "" 2
+ 288              		.thumb
+ 289              		.syntax unified
+ 290 0068 00E0     		b	.L22
+ 291              	.L21:
+ 292              		.syntax unified
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 6
+
+
+ 293              	@ 223 "Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_pwr.c" 1
+ 294 006a 20BF     		wfe
+ 295              	@ 0 "" 2
+ 296              		.thumb
+ 297              		.syntax unified
+ 298              	.L22:
+ 299 006c 064B     		ldr	r3, .L23+8
+ 300 006e 1B69     		ldr	r3, [r3, #16]
+ 301 0070 054A     		ldr	r2, .L23+8
+ 302 0072 23F00403 		bic	r3, r3, #4
+ 303 0076 1361     		str	r3, [r2, #16]
+ 304 0078 00BF     		nop
+ 305 007a 1037     		adds	r7, r7, #16
+ 306 007c BD46     		mov	sp, r7
+ 307              		@ sp needed
+ 308 007e 80BD     		pop	{r7, pc}
+ 309              	.L24:
+ 310              		.align	2
+ 311              	.L23:
+ 312 0080 00000000 		.word	.LC0
+ 313 0084 00700040 		.word	1073770496
+ 314 0088 00ED00E0 		.word	-536810240
+ 316              		.section	.text.PWR_EnterSTANDBYMode,"ax",%progbits
+ 317              		.align	1
+ 318              		.global	PWR_EnterSTANDBYMode
+ 319              		.syntax unified
+ 320              		.thumb
+ 321              		.thumb_func
+ 323              	PWR_EnterSTANDBYMode:
+ 324              		@ args = 0, pretend = 0, frame = 0
+ 325              		@ frame_needed = 1, uses_anonymous_args = 0
+ 326              		@ link register save eliminated.
+ 327 0000 80B4     		push	{r7}
+ 328 0002 00AF     		add	r7, sp, #0
+ 329 0004 084B     		ldr	r3, .L26
+ 330 0006 1B68     		ldr	r3, [r3]
+ 331 0008 074A     		ldr	r2, .L26
+ 332 000a 43F00203 		orr	r3, r3, #2
+ 333 000e 1360     		str	r3, [r2]
+ 334 0010 064B     		ldr	r3, .L26+4
+ 335 0012 1B69     		ldr	r3, [r3, #16]
+ 336 0014 054A     		ldr	r2, .L26+4
+ 337 0016 43F00403 		orr	r3, r3, #4
+ 338 001a 1361     		str	r3, [r2, #16]
+ 339              		.syntax unified
+ 340              	@ 247 "Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_pwr.c" 1
+ 341 001c 30BF     		wfi
+ 342              	@ 0 "" 2
+ 343              		.thumb
+ 344              		.syntax unified
+ 345 001e 00BF     		nop
+ 346 0020 BD46     		mov	sp, r7
+ 347              		@ sp needed
+ 348 0022 80BC     		pop	{r7}
+ 349 0024 7047     		bx	lr
+ 350              	.L27:
+ 351 0026 00BF     		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 7
+
+
+ 352              	.L26:
+ 353 0028 00700040 		.word	1073770496
+ 354 002c 00ED00E0 		.word	-536810240
+ 356              		.section	.text.PWR_GetFlagStatus,"ax",%progbits
+ 357              		.align	1
+ 358              		.global	PWR_GetFlagStatus
+ 359              		.syntax unified
+ 360              		.thumb
+ 361              		.thumb_func
+ 363              	PWR_GetFlagStatus:
+ 364              		@ args = 0, pretend = 0, frame = 16
+ 365              		@ frame_needed = 1, uses_anonymous_args = 0
+ 366 0000 80B5     		push	{r7, lr}
+ 367 0002 84B0     		sub	sp, sp, #16
+ 368 0004 00AF     		add	r7, sp, #0
+ 369 0006 7860     		str	r0, [r7, #4]
+ 370 0008 0023     		movs	r3, #0
+ 371 000a FB73     		strb	r3, [r7, #15]
+ 372 000c 7B68     		ldr	r3, [r7, #4]
+ 373 000e 012B     		cmp	r3, #1
+ 374 0010 0AD0     		beq	.L29
+ 375 0012 7B68     		ldr	r3, [r7, #4]
+ 376 0014 022B     		cmp	r3, #2
+ 377 0016 07D0     		beq	.L29
+ 378 0018 7B68     		ldr	r3, [r7, #4]
+ 379 001a 042B     		cmp	r3, #4
+ 380 001c 04D0     		beq	.L29
+ 381 001e 40F20711 		movw	r1, #263
+ 382 0022 0948     		ldr	r0, .L33
+ 383 0024 FFF7FEFF 		bl	assert_failed
+ 384              	.L29:
+ 385 0028 084B     		ldr	r3, .L33+4
+ 386 002a 5A68     		ldr	r2, [r3, #4]
+ 387 002c 7B68     		ldr	r3, [r7, #4]
+ 388 002e 1340     		ands	r3, r3, r2
+ 389 0030 002B     		cmp	r3, #0
+ 390 0032 02D0     		beq	.L30
+ 391 0034 0123     		movs	r3, #1
+ 392 0036 FB73     		strb	r3, [r7, #15]
+ 393 0038 01E0     		b	.L31
+ 394              	.L30:
+ 395 003a 0023     		movs	r3, #0
+ 396 003c FB73     		strb	r3, [r7, #15]
+ 397              	.L31:
+ 398 003e FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 399 0040 1846     		mov	r0, r3
+ 400 0042 1037     		adds	r7, r7, #16
+ 401 0044 BD46     		mov	sp, r7
+ 402              		@ sp needed
+ 403 0046 80BD     		pop	{r7, pc}
+ 404              	.L34:
+ 405              		.align	2
+ 406              	.L33:
+ 407 0048 00000000 		.word	.LC0
+ 408 004c 00700040 		.word	1073770496
+ 410              		.section	.text.PWR_ClearFlag,"ax",%progbits
+ 411              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 8
+
+
+ 412              		.global	PWR_ClearFlag
+ 413              		.syntax unified
+ 414              		.thumb
+ 415              		.thumb_func
+ 417              	PWR_ClearFlag:
+ 418              		@ args = 0, pretend = 0, frame = 8
+ 419              		@ frame_needed = 1, uses_anonymous_args = 0
+ 420 0000 80B5     		push	{r7, lr}
+ 421 0002 82B0     		sub	sp, sp, #8
+ 422 0004 00AF     		add	r7, sp, #0
+ 423 0006 7860     		str	r0, [r7, #4]
+ 424 0008 7B68     		ldr	r3, [r7, #4]
+ 425 000a 012B     		cmp	r3, #1
+ 426 000c 07D0     		beq	.L36
+ 427 000e 7B68     		ldr	r3, [r7, #4]
+ 428 0010 022B     		cmp	r3, #2
+ 429 0012 04D0     		beq	.L36
+ 430 0014 4FF49071 		mov	r1, #288
+ 431 0018 0648     		ldr	r0, .L37
+ 432 001a FFF7FEFF 		bl	assert_failed
+ 433              	.L36:
+ 434 001e 064B     		ldr	r3, .L37+4
+ 435 0020 1A68     		ldr	r2, [r3]
+ 436 0022 7B68     		ldr	r3, [r7, #4]
+ 437 0024 9B00     		lsls	r3, r3, #2
+ 438 0026 0449     		ldr	r1, .L37+4
+ 439 0028 1343     		orrs	r3, r3, r2
+ 440 002a 0B60     		str	r3, [r1]
+ 441 002c 00BF     		nop
+ 442 002e 0837     		adds	r7, r7, #8
+ 443 0030 BD46     		mov	sp, r7
+ 444              		@ sp needed
+ 445 0032 80BD     		pop	{r7, pc}
+ 446              	.L38:
+ 447              		.align	2
+ 448              	.L37:
+ 449 0034 00000000 		.word	.LC0
+ 450 0038 00700040 		.word	1073770496
+ 452              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s 			page 9
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_pwr.c
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:16     .text.PWR_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:22     .text.PWR_DeInit:00000000 PWR_DeInit
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:37     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:41     .text.PWR_BackupAccessCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:47     .text.PWR_BackupAccessCmd:00000000 PWR_BackupAccessCmd
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:76     .text.PWR_BackupAccessCmd:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:80     .text.PWR_PVDCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:86     .text.PWR_PVDCmd:00000000 PWR_PVDCmd
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:115    .text.PWR_PVDCmd:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:119    .text.PWR_PVDLevelConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:125    .text.PWR_PVDLevelConfig:00000000 PWR_PVDLevelConfig
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:183    .text.PWR_PVDLevelConfig:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:187    .text.PWR_WakeUpPinCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:193    .text.PWR_WakeUpPinCmd:00000000 PWR_WakeUpPinCmd
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:222    .text.PWR_WakeUpPinCmd:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:226    .text.PWR_EnterSTOPMode:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:232    .text.PWR_EnterSTOPMode:00000000 PWR_EnterSTOPMode
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:312    .text.PWR_EnterSTOPMode:00000080 $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:317    .text.PWR_EnterSTANDBYMode:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:323    .text.PWR_EnterSTANDBYMode:00000000 PWR_EnterSTANDBYMode
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:353    .text.PWR_EnterSTANDBYMode:00000028 $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:357    .text.PWR_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:363    .text.PWR_GetFlagStatus:00000000 PWR_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:407    .text.PWR_GetFlagStatus:00000048 $d
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:411    .text.PWR_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:417    .text.PWR_ClearFlag:00000000 PWR_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\cc5sdDAk.s:449    .text.PWR_ClearFlag:00000034 $d
+
+UNDEFINED SYMBOLS
+RCC_APB1PeriphResetCmd
+assert_failed

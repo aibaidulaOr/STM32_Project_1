@@ -1,0 +1,2123 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_rcc.c"
+  14              		.text
+  15              		.section	.rodata.APBAHBPrescTable,"a"
+  16              		.align	2
+  19              	APBAHBPrescTable:
+  20 0000 00000000 		.ascii	"\000\000\000\000\001\002\003\004\001\002\003\004\006"
+  20      01020304 
+  20      01020304 
+  20      06
+  21 000d 070809   		.ascii	"\007\010\011"
+  22              		.section	.rodata.ADCPrescTable,"a"
+  23              		.align	2
+  26              	ADCPrescTable:
+  27 0000 02040608 		.ascii	"\002\004\006\010"
+  28              		.section	.text.RCC_DeInit,"ax",%progbits
+  29              		.align	1
+  30              		.global	RCC_DeInit
+  31              		.syntax unified
+  32              		.thumb
+  33              		.thumb_func
+  35              	RCC_DeInit:
+  36              		@ args = 0, pretend = 0, frame = 0
+  37              		@ frame_needed = 1, uses_anonymous_args = 0
+  38              		@ link register save eliminated.
+  39 0000 80B4     		push	{r7}
+  40 0002 00AF     		add	r7, sp, #0
+  41 0004 134B     		ldr	r3, .L2
+  42 0006 1B68     		ldr	r3, [r3]
+  43 0008 124A     		ldr	r2, .L2
+  44 000a 43F00103 		orr	r3, r3, #1
+  45 000e 1360     		str	r3, [r2]
+  46 0010 104B     		ldr	r3, .L2
+  47 0012 5A68     		ldr	r2, [r3, #4]
+  48 0014 0F49     		ldr	r1, .L2
+  49 0016 104B     		ldr	r3, .L2+4
+  50 0018 1340     		ands	r3, r3, r2
+  51 001a 4B60     		str	r3, [r1, #4]
+  52 001c 0D4B     		ldr	r3, .L2
+  53 001e 1B68     		ldr	r3, [r3]
+  54 0020 0C4A     		ldr	r2, .L2
+  55 0022 23F08473 		bic	r3, r3, #17301504
+  56 0026 23F48033 		bic	r3, r3, #65536
+  57 002a 1360     		str	r3, [r2]
+  58 002c 094B     		ldr	r3, .L2
+  59 002e 1B68     		ldr	r3, [r3]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 2
+
+
+  60 0030 084A     		ldr	r2, .L2
+  61 0032 23F48023 		bic	r3, r3, #262144
+  62 0036 1360     		str	r3, [r2]
+  63 0038 064B     		ldr	r3, .L2
+  64 003a 5B68     		ldr	r3, [r3, #4]
+  65 003c 054A     		ldr	r2, .L2
+  66 003e 23F4FE03 		bic	r3, r3, #8323072
+  67 0042 5360     		str	r3, [r2, #4]
+  68 0044 034B     		ldr	r3, .L2
+  69 0046 4FF41F02 		mov	r2, #10420224
+  70 004a 9A60     		str	r2, [r3, #8]
+  71 004c 00BF     		nop
+  72 004e BD46     		mov	sp, r7
+  73              		@ sp needed
+  74 0050 80BC     		pop	{r7}
+  75 0052 7047     		bx	lr
+  76              	.L3:
+  77              		.align	2
+  78              	.L2:
+  79 0054 00100240 		.word	1073876992
+  80 0058 0000FFF8 		.word	-117506048
+  82              		.section	.rodata
+  83              		.align	2
+  84              	.LC0:
+  85 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_rcc.c\000"
+  85      6572732F 
+  85      53544D33 
+  85      32463178 
+  85      785F4841 
+  86              		.section	.text.RCC_HSEConfig,"ax",%progbits
+  87              		.align	1
+  88              		.global	RCC_HSEConfig
+  89              		.syntax unified
+  90              		.thumb
+  91              		.thumb_func
+  93              	RCC_HSEConfig:
+  94              		@ args = 0, pretend = 0, frame = 8
+  95              		@ frame_needed = 1, uses_anonymous_args = 0
+  96 0000 80B5     		push	{r7, lr}
+  97 0002 82B0     		sub	sp, sp, #8
+  98 0004 00AF     		add	r7, sp, #0
+  99 0006 7860     		str	r0, [r7, #4]
+ 100 0008 7B68     		ldr	r3, [r7, #4]
+ 101 000a 002B     		cmp	r3, #0
+ 102 000c 0CD0     		beq	.L5
+ 103 000e 7B68     		ldr	r3, [r7, #4]
+ 104 0010 B3F5803F 		cmp	r3, #65536
+ 105 0014 08D0     		beq	.L5
+ 106 0016 7B68     		ldr	r3, [r7, #4]
+ 107 0018 B3F5802F 		cmp	r3, #262144
+ 108 001c 04D0     		beq	.L5
+ 109 001e 4FF48871 		mov	r1, #272
+ 110 0022 1548     		ldr	r0, .L10
+ 111 0024 FFF7FEFF 		bl	assert_failed
+ 112              	.L5:
+ 113 0028 144B     		ldr	r3, .L10+4
+ 114 002a 1B68     		ldr	r3, [r3]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 3
+
+
+ 115 002c 134A     		ldr	r2, .L10+4
+ 116 002e 23F48033 		bic	r3, r3, #65536
+ 117 0032 1360     		str	r3, [r2]
+ 118 0034 114B     		ldr	r3, .L10+4
+ 119 0036 1B68     		ldr	r3, [r3]
+ 120 0038 104A     		ldr	r2, .L10+4
+ 121 003a 23F48023 		bic	r3, r3, #262144
+ 122 003e 1360     		str	r3, [r2]
+ 123 0040 7B68     		ldr	r3, [r7, #4]
+ 124 0042 B3F5803F 		cmp	r3, #65536
+ 125 0046 04D0     		beq	.L6
+ 126 0048 7B68     		ldr	r3, [r7, #4]
+ 127 004a B3F5802F 		cmp	r3, #262144
+ 128 004e 07D0     		beq	.L7
+ 129 0050 0DE0     		b	.L9
+ 130              	.L6:
+ 131 0052 0A4B     		ldr	r3, .L10+4
+ 132 0054 1B68     		ldr	r3, [r3]
+ 133 0056 094A     		ldr	r2, .L10+4
+ 134 0058 43F48033 		orr	r3, r3, #65536
+ 135 005c 1360     		str	r3, [r2]
+ 136 005e 06E0     		b	.L9
+ 137              	.L7:
+ 138 0060 064B     		ldr	r3, .L10+4
+ 139 0062 1B68     		ldr	r3, [r3]
+ 140 0064 054A     		ldr	r2, .L10+4
+ 141 0066 43F4A023 		orr	r3, r3, #327680
+ 142 006a 1360     		str	r3, [r2]
+ 143 006c 00BF     		nop
+ 144              	.L9:
+ 145 006e 00BF     		nop
+ 146 0070 0837     		adds	r7, r7, #8
+ 147 0072 BD46     		mov	sp, r7
+ 148              		@ sp needed
+ 149 0074 80BD     		pop	{r7, pc}
+ 150              	.L11:
+ 151 0076 00BF     		.align	2
+ 152              	.L10:
+ 153 0078 00000000 		.word	.LC0
+ 154 007c 00100240 		.word	1073876992
+ 156              		.section	.text.RCC_WaitForHSEStartUp,"ax",%progbits
+ 157              		.align	1
+ 158              		.global	RCC_WaitForHSEStartUp
+ 159              		.syntax unified
+ 160              		.thumb
+ 161              		.thumb_func
+ 163              	RCC_WaitForHSEStartUp:
+ 164              		@ args = 0, pretend = 0, frame = 8
+ 165              		@ frame_needed = 1, uses_anonymous_args = 0
+ 166 0000 80B5     		push	{r7, lr}
+ 167 0002 82B0     		sub	sp, sp, #8
+ 168 0004 00AF     		add	r7, sp, #0
+ 169 0006 0023     		movs	r3, #0
+ 170 0008 3B60     		str	r3, [r7]
+ 171 000a 0023     		movs	r3, #0
+ 172 000c FB71     		strb	r3, [r7, #7]
+ 173 000e 0023     		movs	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 4
+
+
+ 174 0010 BB71     		strb	r3, [r7, #6]
+ 175              	.L14:
+ 176 0012 3120     		movs	r0, #49
+ 177 0014 FFF7FEFF 		bl	RCC_GetFlagStatus
+ 178 0018 0346     		mov	r3, r0
+ 179 001a BB71     		strb	r3, [r7, #6]
+ 180 001c 3B68     		ldr	r3, [r7]
+ 181 001e 0133     		adds	r3, r3, #1
+ 182 0020 3B60     		str	r3, [r7]
+ 183 0022 3B68     		ldr	r3, [r7]
+ 184 0024 B3F5A06F 		cmp	r3, #1280
+ 185 0028 02D0     		beq	.L13
+ 186 002a BB79     		ldrb	r3, [r7, #6]	@ zero_extendqisi2
+ 187 002c 002B     		cmp	r3, #0
+ 188 002e F0D0     		beq	.L14
+ 189              	.L13:
+ 190 0030 3120     		movs	r0, #49
+ 191 0032 FFF7FEFF 		bl	RCC_GetFlagStatus
+ 192 0036 0346     		mov	r3, r0
+ 193 0038 002B     		cmp	r3, #0
+ 194 003a 02D0     		beq	.L15
+ 195 003c 0123     		movs	r3, #1
+ 196 003e FB71     		strb	r3, [r7, #7]
+ 197 0040 01E0     		b	.L16
+ 198              	.L15:
+ 199 0042 0023     		movs	r3, #0
+ 200 0044 FB71     		strb	r3, [r7, #7]
+ 201              	.L16:
+ 202 0046 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 203 0048 1846     		mov	r0, r3
+ 204 004a 0837     		adds	r7, r7, #8
+ 205 004c BD46     		mov	sp, r7
+ 206              		@ sp needed
+ 207 004e 80BD     		pop	{r7, pc}
+ 209              		.section	.text.RCC_AdjustHSICalibrationValue,"ax",%progbits
+ 210              		.align	1
+ 211              		.global	RCC_AdjustHSICalibrationValue
+ 212              		.syntax unified
+ 213              		.thumb
+ 214              		.thumb_func
+ 216              	RCC_AdjustHSICalibrationValue:
+ 217              		@ args = 0, pretend = 0, frame = 16
+ 218              		@ frame_needed = 1, uses_anonymous_args = 0
+ 219 0000 80B5     		push	{r7, lr}
+ 220 0002 84B0     		sub	sp, sp, #16
+ 221 0004 00AF     		add	r7, sp, #0
+ 222 0006 0346     		mov	r3, r0
+ 223 0008 FB71     		strb	r3, [r7, #7]
+ 224 000a 0023     		movs	r3, #0
+ 225 000c FB60     		str	r3, [r7, #12]
+ 226 000e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 227 0010 1F2B     		cmp	r3, #31
+ 228 0012 04D9     		bls	.L19
+ 229 0014 40F25111 		movw	r1, #337
+ 230 0018 0A48     		ldr	r0, .L20
+ 231 001a FFF7FEFF 		bl	assert_failed
+ 232              	.L19:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 5
+
+
+ 233 001e 0A4B     		ldr	r3, .L20+4
+ 234 0020 1B68     		ldr	r3, [r3]
+ 235 0022 FB60     		str	r3, [r7, #12]
+ 236 0024 FB68     		ldr	r3, [r7, #12]
+ 237 0026 23F0F803 		bic	r3, r3, #248
+ 238 002a FB60     		str	r3, [r7, #12]
+ 239 002c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 240 002e DB00     		lsls	r3, r3, #3
+ 241 0030 FA68     		ldr	r2, [r7, #12]
+ 242 0032 1343     		orrs	r3, r3, r2
+ 243 0034 FB60     		str	r3, [r7, #12]
+ 244 0036 044A     		ldr	r2, .L20+4
+ 245 0038 FB68     		ldr	r3, [r7, #12]
+ 246 003a 1360     		str	r3, [r2]
+ 247 003c 00BF     		nop
+ 248 003e 1037     		adds	r7, r7, #16
+ 249 0040 BD46     		mov	sp, r7
+ 250              		@ sp needed
+ 251 0042 80BD     		pop	{r7, pc}
+ 252              	.L21:
+ 253              		.align	2
+ 254              	.L20:
+ 255 0044 00000000 		.word	.LC0
+ 256 0048 00100240 		.word	1073876992
+ 258              		.section	.text.RCC_HSICmd,"ax",%progbits
+ 259              		.align	1
+ 260              		.global	RCC_HSICmd
+ 261              		.syntax unified
+ 262              		.thumb
+ 263              		.thumb_func
+ 265              	RCC_HSICmd:
+ 266              		@ args = 0, pretend = 0, frame = 8
+ 267              		@ frame_needed = 1, uses_anonymous_args = 0
+ 268 0000 80B5     		push	{r7, lr}
+ 269 0002 82B0     		sub	sp, sp, #8
+ 270 0004 00AF     		add	r7, sp, #0
+ 271 0006 0346     		mov	r3, r0
+ 272 0008 FB71     		strb	r3, [r7, #7]
+ 273 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 274 000c 002B     		cmp	r3, #0
+ 275 000e 07D0     		beq	.L23
+ 276 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 277 0012 012B     		cmp	r3, #1
+ 278 0014 04D0     		beq	.L23
+ 279 0016 4FF4B271 		mov	r1, #356
+ 280 001a 0548     		ldr	r0, .L24
+ 281 001c FFF7FEFF 		bl	assert_failed
+ 282              	.L23:
+ 283 0020 044A     		ldr	r2, .L24+4
+ 284 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 285 0024 1360     		str	r3, [r2]
+ 286 0026 00BF     		nop
+ 287 0028 0837     		adds	r7, r7, #8
+ 288 002a BD46     		mov	sp, r7
+ 289              		@ sp needed
+ 290 002c 80BD     		pop	{r7, pc}
+ 291              	.L25:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 6
+
+
+ 292 002e 00BF     		.align	2
+ 293              	.L24:
+ 294 0030 00000000 		.word	.LC0
+ 295 0034 00004242 		.word	1111621632
+ 297              		.section	.text.RCC_PLLConfig,"ax",%progbits
+ 298              		.align	1
+ 299              		.global	RCC_PLLConfig
+ 300              		.syntax unified
+ 301              		.thumb
+ 302              		.thumb_func
+ 304              	RCC_PLLConfig:
+ 305              		@ args = 0, pretend = 0, frame = 16
+ 306              		@ frame_needed = 1, uses_anonymous_args = 0
+ 307 0000 80B5     		push	{r7, lr}
+ 308 0002 84B0     		sub	sp, sp, #16
+ 309 0004 00AF     		add	r7, sp, #0
+ 310 0006 7860     		str	r0, [r7, #4]
+ 311 0008 3960     		str	r1, [r7]
+ 312 000a 0023     		movs	r3, #0
+ 313 000c FB60     		str	r3, [r7, #12]
+ 314 000e 7B68     		ldr	r3, [r7, #4]
+ 315 0010 002B     		cmp	r3, #0
+ 316 0012 0CD0     		beq	.L27
+ 317 0014 7B68     		ldr	r3, [r7, #4]
+ 318 0016 B3F5803F 		cmp	r3, #65536
+ 319 001a 08D0     		beq	.L27
+ 320 001c 7B68     		ldr	r3, [r7, #4]
+ 321 001e B3F5403F 		cmp	r3, #196608
+ 322 0022 04D0     		beq	.L27
+ 323 0024 4FF4BF71 		mov	r1, #382
+ 324 0028 2B48     		ldr	r0, .L29
+ 325 002a FFF7FEFF 		bl	assert_failed
+ 326              	.L27:
+ 327 002e 3B68     		ldr	r3, [r7]
+ 328 0030 002B     		cmp	r3, #0
+ 329 0032 3CD0     		beq	.L28
+ 330 0034 3B68     		ldr	r3, [r7]
+ 331 0036 B3F5802F 		cmp	r3, #262144
+ 332 003a 38D0     		beq	.L28
+ 333 003c 3B68     		ldr	r3, [r7]
+ 334 003e B3F5002F 		cmp	r3, #524288
+ 335 0042 34D0     		beq	.L28
+ 336 0044 3B68     		ldr	r3, [r7]
+ 337 0046 B3F5402F 		cmp	r3, #786432
+ 338 004a 30D0     		beq	.L28
+ 339 004c 3B68     		ldr	r3, [r7]
+ 340 004e B3F5801F 		cmp	r3, #1048576
+ 341 0052 2CD0     		beq	.L28
+ 342 0054 3B68     		ldr	r3, [r7]
+ 343 0056 B3F5A01F 		cmp	r3, #1310720
+ 344 005a 28D0     		beq	.L28
+ 345 005c 3B68     		ldr	r3, [r7]
+ 346 005e B3F5C01F 		cmp	r3, #1572864
+ 347 0062 24D0     		beq	.L28
+ 348 0064 3B68     		ldr	r3, [r7]
+ 349 0066 B3F5E01F 		cmp	r3, #1835008
+ 350 006a 20D0     		beq	.L28
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 7
+
+
+ 351 006c 3B68     		ldr	r3, [r7]
+ 352 006e B3F5001F 		cmp	r3, #2097152
+ 353 0072 1CD0     		beq	.L28
+ 354 0074 3B68     		ldr	r3, [r7]
+ 355 0076 B3F5101F 		cmp	r3, #2359296
+ 356 007a 18D0     		beq	.L28
+ 357 007c 3B68     		ldr	r3, [r7]
+ 358 007e B3F5201F 		cmp	r3, #2621440
+ 359 0082 14D0     		beq	.L28
+ 360 0084 3B68     		ldr	r3, [r7]
+ 361 0086 B3F5301F 		cmp	r3, #2883584
+ 362 008a 10D0     		beq	.L28
+ 363 008c 3B68     		ldr	r3, [r7]
+ 364 008e B3F5401F 		cmp	r3, #3145728
+ 365 0092 0CD0     		beq	.L28
+ 366 0094 3B68     		ldr	r3, [r7]
+ 367 0096 B3F5501F 		cmp	r3, #3407872
+ 368 009a 08D0     		beq	.L28
+ 369 009c 3B68     		ldr	r3, [r7]
+ 370 009e B3F5601F 		cmp	r3, #3670016
+ 371 00a2 04D0     		beq	.L28
+ 372 00a4 40F27F11 		movw	r1, #383
+ 373 00a8 0B48     		ldr	r0, .L29
+ 374 00aa FFF7FEFF 		bl	assert_failed
+ 375              	.L28:
+ 376 00ae 0B4B     		ldr	r3, .L29+4
+ 377 00b0 5B68     		ldr	r3, [r3, #4]
+ 378 00b2 FB60     		str	r3, [r7, #12]
+ 379 00b4 FB68     		ldr	r3, [r7, #12]
+ 380 00b6 23F47C13 		bic	r3, r3, #4128768
+ 381 00ba FB60     		str	r3, [r7, #12]
+ 382 00bc 7A68     		ldr	r2, [r7, #4]
+ 383 00be 3B68     		ldr	r3, [r7]
+ 384 00c0 1343     		orrs	r3, r3, r2
+ 385 00c2 FA68     		ldr	r2, [r7, #12]
+ 386 00c4 1343     		orrs	r3, r3, r2
+ 387 00c6 FB60     		str	r3, [r7, #12]
+ 388 00c8 044A     		ldr	r2, .L29+4
+ 389 00ca FB68     		ldr	r3, [r7, #12]
+ 390 00cc 5360     		str	r3, [r2, #4]
+ 391 00ce 00BF     		nop
+ 392 00d0 1037     		adds	r7, r7, #16
+ 393 00d2 BD46     		mov	sp, r7
+ 394              		@ sp needed
+ 395 00d4 80BD     		pop	{r7, pc}
+ 396              	.L30:
+ 397 00d6 00BF     		.align	2
+ 398              	.L29:
+ 399 00d8 00000000 		.word	.LC0
+ 400 00dc 00100240 		.word	1073876992
+ 402              		.section	.text.RCC_PLLCmd,"ax",%progbits
+ 403              		.align	1
+ 404              		.global	RCC_PLLCmd
+ 405              		.syntax unified
+ 406              		.thumb
+ 407              		.thumb_func
+ 409              	RCC_PLLCmd:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 8
+
+
+ 410              		@ args = 0, pretend = 0, frame = 8
+ 411              		@ frame_needed = 1, uses_anonymous_args = 0
+ 412 0000 80B5     		push	{r7, lr}
+ 413 0002 82B0     		sub	sp, sp, #8
+ 414 0004 00AF     		add	r7, sp, #0
+ 415 0006 0346     		mov	r3, r0
+ 416 0008 FB71     		strb	r3, [r7, #7]
+ 417 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 418 000c 002B     		cmp	r3, #0
+ 419 000e 07D0     		beq	.L32
+ 420 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 421 0012 012B     		cmp	r3, #1
+ 422 0014 04D0     		beq	.L32
+ 423 0016 40F29311 		movw	r1, #403
+ 424 001a 0548     		ldr	r0, .L33
+ 425 001c FFF7FEFF 		bl	assert_failed
+ 426              	.L32:
+ 427 0020 044A     		ldr	r2, .L33+4
+ 428 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 429 0024 1360     		str	r3, [r2]
+ 430 0026 00BF     		nop
+ 431 0028 0837     		adds	r7, r7, #8
+ 432 002a BD46     		mov	sp, r7
+ 433              		@ sp needed
+ 434 002c 80BD     		pop	{r7, pc}
+ 435              	.L34:
+ 436 002e 00BF     		.align	2
+ 437              	.L33:
+ 438 0030 00000000 		.word	.LC0
+ 439 0034 60004242 		.word	1111621728
+ 441              		.section	.text.RCC_SYSCLKConfig,"ax",%progbits
+ 442              		.align	1
+ 443              		.global	RCC_SYSCLKConfig
+ 444              		.syntax unified
+ 445              		.thumb
+ 446              		.thumb_func
+ 448              	RCC_SYSCLKConfig:
+ 449              		@ args = 0, pretend = 0, frame = 16
+ 450              		@ frame_needed = 1, uses_anonymous_args = 0
+ 451 0000 80B5     		push	{r7, lr}
+ 452 0002 84B0     		sub	sp, sp, #16
+ 453 0004 00AF     		add	r7, sp, #0
+ 454 0006 7860     		str	r0, [r7, #4]
+ 455 0008 0023     		movs	r3, #0
+ 456 000a FB60     		str	r3, [r7, #12]
+ 457 000c 7B68     		ldr	r3, [r7, #4]
+ 458 000e 002B     		cmp	r3, #0
+ 459 0010 0AD0     		beq	.L36
+ 460 0012 7B68     		ldr	r3, [r7, #4]
+ 461 0014 012B     		cmp	r3, #1
+ 462 0016 07D0     		beq	.L36
+ 463 0018 7B68     		ldr	r3, [r7, #4]
+ 464 001a 022B     		cmp	r3, #2
+ 465 001c 04D0     		beq	.L36
+ 466 001e 40F23721 		movw	r1, #567
+ 467 0022 0A48     		ldr	r0, .L37
+ 468 0024 FFF7FEFF 		bl	assert_failed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 9
+
+
+ 469              	.L36:
+ 470 0028 094B     		ldr	r3, .L37+4
+ 471 002a 5B68     		ldr	r3, [r3, #4]
+ 472 002c FB60     		str	r3, [r7, #12]
+ 473 002e FB68     		ldr	r3, [r7, #12]
+ 474 0030 23F00303 		bic	r3, r3, #3
+ 475 0034 FB60     		str	r3, [r7, #12]
+ 476 0036 FA68     		ldr	r2, [r7, #12]
+ 477 0038 7B68     		ldr	r3, [r7, #4]
+ 478 003a 1343     		orrs	r3, r3, r2
+ 479 003c FB60     		str	r3, [r7, #12]
+ 480 003e 044A     		ldr	r2, .L37+4
+ 481 0040 FB68     		ldr	r3, [r7, #12]
+ 482 0042 5360     		str	r3, [r2, #4]
+ 483 0044 00BF     		nop
+ 484 0046 1037     		adds	r7, r7, #16
+ 485 0048 BD46     		mov	sp, r7
+ 486              		@ sp needed
+ 487 004a 80BD     		pop	{r7, pc}
+ 488              	.L38:
+ 489              		.align	2
+ 490              	.L37:
+ 491 004c 00000000 		.word	.LC0
+ 492 0050 00100240 		.word	1073876992
+ 494              		.section	.text.RCC_GetSYSCLKSource,"ax",%progbits
+ 495              		.align	1
+ 496              		.global	RCC_GetSYSCLKSource
+ 497              		.syntax unified
+ 498              		.thumb
+ 499              		.thumb_func
+ 501              	RCC_GetSYSCLKSource:
+ 502              		@ args = 0, pretend = 0, frame = 0
+ 503              		@ frame_needed = 1, uses_anonymous_args = 0
+ 504              		@ link register save eliminated.
+ 505 0000 80B4     		push	{r7}
+ 506 0002 00AF     		add	r7, sp, #0
+ 507 0004 044B     		ldr	r3, .L41
+ 508 0006 5B68     		ldr	r3, [r3, #4]
+ 509 0008 DBB2     		uxtb	r3, r3
+ 510 000a 03F00C03 		and	r3, r3, #12
+ 511 000e DBB2     		uxtb	r3, r3
+ 512 0010 1846     		mov	r0, r3
+ 513 0012 BD46     		mov	sp, r7
+ 514              		@ sp needed
+ 515 0014 80BC     		pop	{r7}
+ 516 0016 7047     		bx	lr
+ 517              	.L42:
+ 518              		.align	2
+ 519              	.L41:
+ 520 0018 00100240 		.word	1073876992
+ 522              		.section	.text.RCC_HCLKConfig,"ax",%progbits
+ 523              		.align	1
+ 524              		.global	RCC_HCLKConfig
+ 525              		.syntax unified
+ 526              		.thumb
+ 527              		.thumb_func
+ 529              	RCC_HCLKConfig:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 10
+
+
+ 530              		@ args = 0, pretend = 0, frame = 16
+ 531              		@ frame_needed = 1, uses_anonymous_args = 0
+ 532 0000 80B5     		push	{r7, lr}
+ 533 0002 84B0     		sub	sp, sp, #16
+ 534 0004 00AF     		add	r7, sp, #0
+ 535 0006 7860     		str	r0, [r7, #4]
+ 536 0008 0023     		movs	r3, #0
+ 537 000a FB60     		str	r3, [r7, #12]
+ 538 000c 7B68     		ldr	r3, [r7, #4]
+ 539 000e 002B     		cmp	r3, #0
+ 540 0010 1CD0     		beq	.L44
+ 541 0012 7B68     		ldr	r3, [r7, #4]
+ 542 0014 802B     		cmp	r3, #128
+ 543 0016 19D0     		beq	.L44
+ 544 0018 7B68     		ldr	r3, [r7, #4]
+ 545 001a 902B     		cmp	r3, #144
+ 546 001c 16D0     		beq	.L44
+ 547 001e 7B68     		ldr	r3, [r7, #4]
+ 548 0020 A02B     		cmp	r3, #160
+ 549 0022 13D0     		beq	.L44
+ 550 0024 7B68     		ldr	r3, [r7, #4]
+ 551 0026 B02B     		cmp	r3, #176
+ 552 0028 10D0     		beq	.L44
+ 553 002a 7B68     		ldr	r3, [r7, #4]
+ 554 002c C02B     		cmp	r3, #192
+ 555 002e 0DD0     		beq	.L44
+ 556 0030 7B68     		ldr	r3, [r7, #4]
+ 557 0032 D02B     		cmp	r3, #208
+ 558 0034 0AD0     		beq	.L44
+ 559 0036 7B68     		ldr	r3, [r7, #4]
+ 560 0038 E02B     		cmp	r3, #224
+ 561 003a 07D0     		beq	.L44
+ 562 003c 7B68     		ldr	r3, [r7, #4]
+ 563 003e F02B     		cmp	r3, #240
+ 564 0040 04D0     		beq	.L44
+ 565 0042 40F26321 		movw	r1, #611
+ 566 0046 0A48     		ldr	r0, .L45
+ 567 0048 FFF7FEFF 		bl	assert_failed
+ 568              	.L44:
+ 569 004c 094B     		ldr	r3, .L45+4
+ 570 004e 5B68     		ldr	r3, [r3, #4]
+ 571 0050 FB60     		str	r3, [r7, #12]
+ 572 0052 FB68     		ldr	r3, [r7, #12]
+ 573 0054 23F0F003 		bic	r3, r3, #240
+ 574 0058 FB60     		str	r3, [r7, #12]
+ 575 005a FA68     		ldr	r2, [r7, #12]
+ 576 005c 7B68     		ldr	r3, [r7, #4]
+ 577 005e 1343     		orrs	r3, r3, r2
+ 578 0060 FB60     		str	r3, [r7, #12]
+ 579 0062 044A     		ldr	r2, .L45+4
+ 580 0064 FB68     		ldr	r3, [r7, #12]
+ 581 0066 5360     		str	r3, [r2, #4]
+ 582 0068 00BF     		nop
+ 583 006a 1037     		adds	r7, r7, #16
+ 584 006c BD46     		mov	sp, r7
+ 585              		@ sp needed
+ 586 006e 80BD     		pop	{r7, pc}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 11
+
+
+ 587              	.L46:
+ 588              		.align	2
+ 589              	.L45:
+ 590 0070 00000000 		.word	.LC0
+ 591 0074 00100240 		.word	1073876992
+ 593              		.section	.text.RCC_PCLK1Config,"ax",%progbits
+ 594              		.align	1
+ 595              		.global	RCC_PCLK1Config
+ 596              		.syntax unified
+ 597              		.thumb
+ 598              		.thumb_func
+ 600              	RCC_PCLK1Config:
+ 601              		@ args = 0, pretend = 0, frame = 16
+ 602              		@ frame_needed = 1, uses_anonymous_args = 0
+ 603 0000 80B5     		push	{r7, lr}
+ 604 0002 84B0     		sub	sp, sp, #16
+ 605 0004 00AF     		add	r7, sp, #0
+ 606 0006 7860     		str	r0, [r7, #4]
+ 607 0008 0023     		movs	r3, #0
+ 608 000a FB60     		str	r3, [r7, #12]
+ 609 000c 7B68     		ldr	r3, [r7, #4]
+ 610 000e 002B     		cmp	r3, #0
+ 611 0010 14D0     		beq	.L48
+ 612 0012 7B68     		ldr	r3, [r7, #4]
+ 613 0014 B3F5806F 		cmp	r3, #1024
+ 614 0018 10D0     		beq	.L48
+ 615 001a 7B68     		ldr	r3, [r7, #4]
+ 616 001c B3F5A06F 		cmp	r3, #1280
+ 617 0020 0CD0     		beq	.L48
+ 618 0022 7B68     		ldr	r3, [r7, #4]
+ 619 0024 B3F5C06F 		cmp	r3, #1536
+ 620 0028 08D0     		beq	.L48
+ 621 002a 7B68     		ldr	r3, [r7, #4]
+ 622 002c B3F5E06F 		cmp	r3, #1792
+ 623 0030 04D0     		beq	.L48
+ 624 0032 40F27D21 		movw	r1, #637
+ 625 0036 0A48     		ldr	r0, .L49
+ 626 0038 FFF7FEFF 		bl	assert_failed
+ 627              	.L48:
+ 628 003c 094B     		ldr	r3, .L49+4
+ 629 003e 5B68     		ldr	r3, [r3, #4]
+ 630 0040 FB60     		str	r3, [r7, #12]
+ 631 0042 FB68     		ldr	r3, [r7, #12]
+ 632 0044 23F4E063 		bic	r3, r3, #1792
+ 633 0048 FB60     		str	r3, [r7, #12]
+ 634 004a FA68     		ldr	r2, [r7, #12]
+ 635 004c 7B68     		ldr	r3, [r7, #4]
+ 636 004e 1343     		orrs	r3, r3, r2
+ 637 0050 FB60     		str	r3, [r7, #12]
+ 638 0052 044A     		ldr	r2, .L49+4
+ 639 0054 FB68     		ldr	r3, [r7, #12]
+ 640 0056 5360     		str	r3, [r2, #4]
+ 641 0058 00BF     		nop
+ 642 005a 1037     		adds	r7, r7, #16
+ 643 005c BD46     		mov	sp, r7
+ 644              		@ sp needed
+ 645 005e 80BD     		pop	{r7, pc}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 12
+
+
+ 646              	.L50:
+ 647              		.align	2
+ 648              	.L49:
+ 649 0060 00000000 		.word	.LC0
+ 650 0064 00100240 		.word	1073876992
+ 652              		.section	.text.RCC_PCLK2Config,"ax",%progbits
+ 653              		.align	1
+ 654              		.global	RCC_PCLK2Config
+ 655              		.syntax unified
+ 656              		.thumb
+ 657              		.thumb_func
+ 659              	RCC_PCLK2Config:
+ 660              		@ args = 0, pretend = 0, frame = 16
+ 661              		@ frame_needed = 1, uses_anonymous_args = 0
+ 662 0000 80B5     		push	{r7, lr}
+ 663 0002 84B0     		sub	sp, sp, #16
+ 664 0004 00AF     		add	r7, sp, #0
+ 665 0006 7860     		str	r0, [r7, #4]
+ 666 0008 0023     		movs	r3, #0
+ 667 000a FB60     		str	r3, [r7, #12]
+ 668 000c 7B68     		ldr	r3, [r7, #4]
+ 669 000e 002B     		cmp	r3, #0
+ 670 0010 14D0     		beq	.L52
+ 671 0012 7B68     		ldr	r3, [r7, #4]
+ 672 0014 B3F5806F 		cmp	r3, #1024
+ 673 0018 10D0     		beq	.L52
+ 674 001a 7B68     		ldr	r3, [r7, #4]
+ 675 001c B3F5A06F 		cmp	r3, #1280
+ 676 0020 0CD0     		beq	.L52
+ 677 0022 7B68     		ldr	r3, [r7, #4]
+ 678 0024 B3F5C06F 		cmp	r3, #1536
+ 679 0028 08D0     		beq	.L52
+ 680 002a 7B68     		ldr	r3, [r7, #4]
+ 681 002c B3F5E06F 		cmp	r3, #1792
+ 682 0030 04D0     		beq	.L52
+ 683 0032 40F29721 		movw	r1, #663
+ 684 0036 0B48     		ldr	r0, .L53
+ 685 0038 FFF7FEFF 		bl	assert_failed
+ 686              	.L52:
+ 687 003c 0A4B     		ldr	r3, .L53+4
+ 688 003e 5B68     		ldr	r3, [r3, #4]
+ 689 0040 FB60     		str	r3, [r7, #12]
+ 690 0042 FB68     		ldr	r3, [r7, #12]
+ 691 0044 23F46053 		bic	r3, r3, #14336
+ 692 0048 FB60     		str	r3, [r7, #12]
+ 693 004a 7B68     		ldr	r3, [r7, #4]
+ 694 004c DB00     		lsls	r3, r3, #3
+ 695 004e FA68     		ldr	r2, [r7, #12]
+ 696 0050 1343     		orrs	r3, r3, r2
+ 697 0052 FB60     		str	r3, [r7, #12]
+ 698 0054 044A     		ldr	r2, .L53+4
+ 699 0056 FB68     		ldr	r3, [r7, #12]
+ 700 0058 5360     		str	r3, [r2, #4]
+ 701 005a 00BF     		nop
+ 702 005c 1037     		adds	r7, r7, #16
+ 703 005e BD46     		mov	sp, r7
+ 704              		@ sp needed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 13
+
+
+ 705 0060 80BD     		pop	{r7, pc}
+ 706              	.L54:
+ 707 0062 00BF     		.align	2
+ 708              	.L53:
+ 709 0064 00000000 		.word	.LC0
+ 710 0068 00100240 		.word	1073876992
+ 712              		.section	.text.RCC_ITConfig,"ax",%progbits
+ 713              		.align	1
+ 714              		.global	RCC_ITConfig
+ 715              		.syntax unified
+ 716              		.thumb
+ 717              		.thumb_func
+ 719              	RCC_ITConfig:
+ 720              		@ args = 0, pretend = 0, frame = 8
+ 721              		@ frame_needed = 1, uses_anonymous_args = 0
+ 722 0000 80B5     		push	{r7, lr}
+ 723 0002 82B0     		sub	sp, sp, #8
+ 724 0004 00AF     		add	r7, sp, #0
+ 725 0006 0346     		mov	r3, r0
+ 726 0008 0A46     		mov	r2, r1
+ 727 000a FB71     		strb	r3, [r7, #7]
+ 728 000c 1346     		mov	r3, r2
+ 729 000e BB71     		strb	r3, [r7, #6]
+ 730 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 731 0012 03F0E003 		and	r3, r3, #224
+ 732 0016 002B     		cmp	r3, #0
+ 733 0018 02D1     		bne	.L56
+ 734 001a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 735 001c 002B     		cmp	r3, #0
+ 736 001e 04D1     		bne	.L57
+ 737              	.L56:
+ 738 0020 40F2BE21 		movw	r1, #702
+ 739 0024 1348     		ldr	r0, .L62
+ 740 0026 FFF7FEFF 		bl	assert_failed
+ 741              	.L57:
+ 742 002a BB79     		ldrb	r3, [r7, #6]	@ zero_extendqisi2
+ 743 002c 002B     		cmp	r3, #0
+ 744 002e 07D0     		beq	.L58
+ 745 0030 BB79     		ldrb	r3, [r7, #6]	@ zero_extendqisi2
+ 746 0032 012B     		cmp	r3, #1
+ 747 0034 04D0     		beq	.L58
+ 748 0036 40F2BF21 		movw	r1, #703
+ 749 003a 0E48     		ldr	r0, .L62
+ 750 003c FFF7FEFF 		bl	assert_failed
+ 751              	.L58:
+ 752 0040 BB79     		ldrb	r3, [r7, #6]	@ zero_extendqisi2
+ 753 0042 002B     		cmp	r3, #0
+ 754 0044 08D0     		beq	.L59
+ 755 0046 0C4B     		ldr	r3, .L62+4
+ 756 0048 1B78     		ldrb	r3, [r3]
+ 757 004a DAB2     		uxtb	r2, r3
+ 758 004c 0A49     		ldr	r1, .L62+4
+ 759 004e FB79     		ldrb	r3, [r7, #7]
+ 760 0050 1343     		orrs	r3, r3, r2
+ 761 0052 DBB2     		uxtb	r3, r3
+ 762 0054 0B70     		strb	r3, [r1]
+ 763 0056 09E0     		b	.L61
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 14
+
+
+ 764              	.L59:
+ 765 0058 074B     		ldr	r3, .L62+4
+ 766 005a 1B78     		ldrb	r3, [r3]
+ 767 005c DAB2     		uxtb	r2, r3
+ 768 005e FB79     		ldrb	r3, [r7, #7]
+ 769 0060 DB43     		mvns	r3, r3
+ 770 0062 DBB2     		uxtb	r3, r3
+ 771 0064 0449     		ldr	r1, .L62+4
+ 772 0066 1340     		ands	r3, r3, r2
+ 773 0068 DBB2     		uxtb	r3, r3
+ 774 006a 0B70     		strb	r3, [r1]
+ 775              	.L61:
+ 776 006c 00BF     		nop
+ 777 006e 0837     		adds	r7, r7, #8
+ 778 0070 BD46     		mov	sp, r7
+ 779              		@ sp needed
+ 780 0072 80BD     		pop	{r7, pc}
+ 781              	.L63:
+ 782              		.align	2
+ 783              	.L62:
+ 784 0074 00000000 		.word	.LC0
+ 785 0078 09100240 		.word	1073877001
+ 787              		.section	.text.RCC_USBCLKConfig,"ax",%progbits
+ 788              		.align	1
+ 789              		.global	RCC_USBCLKConfig
+ 790              		.syntax unified
+ 791              		.thumb
+ 792              		.thumb_func
+ 794              	RCC_USBCLKConfig:
+ 795              		@ args = 0, pretend = 0, frame = 8
+ 796              		@ frame_needed = 1, uses_anonymous_args = 0
+ 797 0000 80B5     		push	{r7, lr}
+ 798 0002 82B0     		sub	sp, sp, #8
+ 799 0004 00AF     		add	r7, sp, #0
+ 800 0006 7860     		str	r0, [r7, #4]
+ 801 0008 7B68     		ldr	r3, [r7, #4]
+ 802 000a 002B     		cmp	r3, #0
+ 803 000c 07D0     		beq	.L65
+ 804 000e 7B68     		ldr	r3, [r7, #4]
+ 805 0010 012B     		cmp	r3, #1
+ 806 0012 04D0     		beq	.L65
+ 807 0014 40F2DA21 		movw	r1, #730
+ 808 0018 0448     		ldr	r0, .L66
+ 809 001a FFF7FEFF 		bl	assert_failed
+ 810              	.L65:
+ 811 001e 044A     		ldr	r2, .L66+4
+ 812 0020 7B68     		ldr	r3, [r7, #4]
+ 813 0022 1360     		str	r3, [r2]
+ 814 0024 00BF     		nop
+ 815 0026 0837     		adds	r7, r7, #8
+ 816 0028 BD46     		mov	sp, r7
+ 817              		@ sp needed
+ 818 002a 80BD     		pop	{r7, pc}
+ 819              	.L67:
+ 820              		.align	2
+ 821              	.L66:
+ 822 002c 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 15
+
+
+ 823 0030 D8004242 		.word	1111621848
+ 825              		.section	.text.RCC_ADCCLKConfig,"ax",%progbits
+ 826              		.align	1
+ 827              		.global	RCC_ADCCLKConfig
+ 828              		.syntax unified
+ 829              		.thumb
+ 830              		.thumb_func
+ 832              	RCC_ADCCLKConfig:
+ 833              		@ args = 0, pretend = 0, frame = 16
+ 834              		@ frame_needed = 1, uses_anonymous_args = 0
+ 835 0000 80B5     		push	{r7, lr}
+ 836 0002 84B0     		sub	sp, sp, #16
+ 837 0004 00AF     		add	r7, sp, #0
+ 838 0006 7860     		str	r0, [r7, #4]
+ 839 0008 0023     		movs	r3, #0
+ 840 000a FB60     		str	r3, [r7, #12]
+ 841 000c 7B68     		ldr	r3, [r7, #4]
+ 842 000e 002B     		cmp	r3, #0
+ 843 0010 10D0     		beq	.L69
+ 844 0012 7B68     		ldr	r3, [r7, #4]
+ 845 0014 B3F5804F 		cmp	r3, #16384
+ 846 0018 0CD0     		beq	.L69
+ 847 001a 7B68     		ldr	r3, [r7, #4]
+ 848 001c B3F5004F 		cmp	r3, #32768
+ 849 0020 08D0     		beq	.L69
+ 850 0022 7B68     		ldr	r3, [r7, #4]
+ 851 0024 B3F5404F 		cmp	r3, #49152
+ 852 0028 04D0     		beq	.L69
+ 853 002a 40F20131 		movw	r1, #769
+ 854 002e 0A48     		ldr	r0, .L70
+ 855 0030 FFF7FEFF 		bl	assert_failed
+ 856              	.L69:
+ 857 0034 094B     		ldr	r3, .L70+4
+ 858 0036 5B68     		ldr	r3, [r3, #4]
+ 859 0038 FB60     		str	r3, [r7, #12]
+ 860 003a FB68     		ldr	r3, [r7, #12]
+ 861 003c 23F44043 		bic	r3, r3, #49152
+ 862 0040 FB60     		str	r3, [r7, #12]
+ 863 0042 FA68     		ldr	r2, [r7, #12]
+ 864 0044 7B68     		ldr	r3, [r7, #4]
+ 865 0046 1343     		orrs	r3, r3, r2
+ 866 0048 FB60     		str	r3, [r7, #12]
+ 867 004a 044A     		ldr	r2, .L70+4
+ 868 004c FB68     		ldr	r3, [r7, #12]
+ 869 004e 5360     		str	r3, [r2, #4]
+ 870 0050 00BF     		nop
+ 871 0052 1037     		adds	r7, r7, #16
+ 872 0054 BD46     		mov	sp, r7
+ 873              		@ sp needed
+ 874 0056 80BD     		pop	{r7, pc}
+ 875              	.L71:
+ 876              		.align	2
+ 877              	.L70:
+ 878 0058 00000000 		.word	.LC0
+ 879 005c 00100240 		.word	1073876992
+ 881              		.section	.text.RCC_LSEConfig,"ax",%progbits
+ 882              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 16
+
+
+ 883              		.global	RCC_LSEConfig
+ 884              		.syntax unified
+ 885              		.thumb
+ 886              		.thumb_func
+ 888              	RCC_LSEConfig:
+ 889              		@ args = 0, pretend = 0, frame = 8
+ 890              		@ frame_needed = 1, uses_anonymous_args = 0
+ 891 0000 80B5     		push	{r7, lr}
+ 892 0002 82B0     		sub	sp, sp, #8
+ 893 0004 00AF     		add	r7, sp, #0
+ 894 0006 0346     		mov	r3, r0
+ 895 0008 FB71     		strb	r3, [r7, #7]
+ 896 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 897 000c 002B     		cmp	r3, #0
+ 898 000e 0AD0     		beq	.L73
+ 899 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 900 0012 012B     		cmp	r3, #1
+ 901 0014 07D0     		beq	.L73
+ 902 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 903 0018 042B     		cmp	r3, #4
+ 904 001a 04D0     		beq	.L73
+ 905 001c 4FF45071 		mov	r1, #832
+ 906 0020 0D48     		ldr	r0, .L78
+ 907 0022 FFF7FEFF 		bl	assert_failed
+ 908              	.L73:
+ 909 0026 0D4B     		ldr	r3, .L78+4
+ 910 0028 0022     		movs	r2, #0
+ 911 002a 1A70     		strb	r2, [r3]
+ 912 002c 0B4B     		ldr	r3, .L78+4
+ 913 002e 0022     		movs	r2, #0
+ 914 0030 1A70     		strb	r2, [r3]
+ 915 0032 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 916 0034 012B     		cmp	r3, #1
+ 917 0036 02D0     		beq	.L74
+ 918 0038 042B     		cmp	r3, #4
+ 919 003a 04D0     		beq	.L75
+ 920 003c 07E0     		b	.L77
+ 921              	.L74:
+ 922 003e 074B     		ldr	r3, .L78+4
+ 923 0040 0122     		movs	r2, #1
+ 924 0042 1A70     		strb	r2, [r3]
+ 925 0044 03E0     		b	.L77
+ 926              	.L75:
+ 927 0046 054B     		ldr	r3, .L78+4
+ 928 0048 0522     		movs	r2, #5
+ 929 004a 1A70     		strb	r2, [r3]
+ 930 004c 00BF     		nop
+ 931              	.L77:
+ 932 004e 00BF     		nop
+ 933 0050 0837     		adds	r7, r7, #8
+ 934 0052 BD46     		mov	sp, r7
+ 935              		@ sp needed
+ 936 0054 80BD     		pop	{r7, pc}
+ 937              	.L79:
+ 938 0056 00BF     		.align	2
+ 939              	.L78:
+ 940 0058 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 17
+
+
+ 941 005c 20100240 		.word	1073877024
+ 943              		.section	.text.RCC_LSICmd,"ax",%progbits
+ 944              		.align	1
+ 945              		.global	RCC_LSICmd
+ 946              		.syntax unified
+ 947              		.thumb
+ 948              		.thumb_func
+ 950              	RCC_LSICmd:
+ 951              		@ args = 0, pretend = 0, frame = 8
+ 952              		@ frame_needed = 1, uses_anonymous_args = 0
+ 953 0000 80B5     		push	{r7, lr}
+ 954 0002 82B0     		sub	sp, sp, #8
+ 955 0004 00AF     		add	r7, sp, #0
+ 956 0006 0346     		mov	r3, r0
+ 957 0008 FB71     		strb	r3, [r7, #7]
+ 958 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 959 000c 002B     		cmp	r3, #0
+ 960 000e 07D0     		beq	.L81
+ 961 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 962 0012 012B     		cmp	r3, #1
+ 963 0014 04D0     		beq	.L81
+ 964 0016 40F26131 		movw	r1, #865
+ 965 001a 0548     		ldr	r0, .L82
+ 966 001c FFF7FEFF 		bl	assert_failed
+ 967              	.L81:
+ 968 0020 044A     		ldr	r2, .L82+4
+ 969 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 970 0024 1360     		str	r3, [r2]
+ 971 0026 00BF     		nop
+ 972 0028 0837     		adds	r7, r7, #8
+ 973 002a BD46     		mov	sp, r7
+ 974              		@ sp needed
+ 975 002c 80BD     		pop	{r7, pc}
+ 976              	.L83:
+ 977 002e 00BF     		.align	2
+ 978              	.L82:
+ 979 0030 00000000 		.word	.LC0
+ 980 0034 80044242 		.word	1111622784
+ 982              		.section	.text.RCC_RTCCLKConfig,"ax",%progbits
+ 983              		.align	1
+ 984              		.global	RCC_RTCCLKConfig
+ 985              		.syntax unified
+ 986              		.thumb
+ 987              		.thumb_func
+ 989              	RCC_RTCCLKConfig:
+ 990              		@ args = 0, pretend = 0, frame = 8
+ 991              		@ frame_needed = 1, uses_anonymous_args = 0
+ 992 0000 80B5     		push	{r7, lr}
+ 993 0002 82B0     		sub	sp, sp, #8
+ 994 0004 00AF     		add	r7, sp, #0
+ 995 0006 7860     		str	r0, [r7, #4]
+ 996 0008 7B68     		ldr	r3, [r7, #4]
+ 997 000a B3F5807F 		cmp	r3, #256
+ 998 000e 0CD0     		beq	.L85
+ 999 0010 7B68     		ldr	r3, [r7, #4]
+ 1000 0012 B3F5007F 		cmp	r3, #512
+ 1001 0016 08D0     		beq	.L85
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 18
+
+
+ 1002 0018 7B68     		ldr	r3, [r7, #4]
+ 1003 001a B3F5407F 		cmp	r3, #768
+ 1004 001e 04D0     		beq	.L85
+ 1005 0020 40F27231 		movw	r1, #882
+ 1006 0024 0648     		ldr	r0, .L86
+ 1007 0026 FFF7FEFF 		bl	assert_failed
+ 1008              	.L85:
+ 1009 002a 064B     		ldr	r3, .L86+4
+ 1010 002c 1A6A     		ldr	r2, [r3, #32]
+ 1011 002e 0549     		ldr	r1, .L86+4
+ 1012 0030 7B68     		ldr	r3, [r7, #4]
+ 1013 0032 1343     		orrs	r3, r3, r2
+ 1014 0034 0B62     		str	r3, [r1, #32]
+ 1015 0036 00BF     		nop
+ 1016 0038 0837     		adds	r7, r7, #8
+ 1017 003a BD46     		mov	sp, r7
+ 1018              		@ sp needed
+ 1019 003c 80BD     		pop	{r7, pc}
+ 1020              	.L87:
+ 1021 003e 00BF     		.align	2
+ 1022              	.L86:
+ 1023 0040 00000000 		.word	.LC0
+ 1024 0044 00100240 		.word	1073876992
+ 1026              		.section	.text.RCC_RTCCLKCmd,"ax",%progbits
+ 1027              		.align	1
+ 1028              		.global	RCC_RTCCLKCmd
+ 1029              		.syntax unified
+ 1030              		.thumb
+ 1031              		.thumb_func
+ 1033              	RCC_RTCCLKCmd:
+ 1034              		@ args = 0, pretend = 0, frame = 8
+ 1035              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1036 0000 80B5     		push	{r7, lr}
+ 1037 0002 82B0     		sub	sp, sp, #8
+ 1038 0004 00AF     		add	r7, sp, #0
+ 1039 0006 0346     		mov	r3, r0
+ 1040 0008 FB71     		strb	r3, [r7, #7]
+ 1041 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1042 000c 002B     		cmp	r3, #0
+ 1043 000e 07D0     		beq	.L89
+ 1044 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1045 0012 012B     		cmp	r3, #1
+ 1046 0014 04D0     		beq	.L89
+ 1047 0016 4FF46071 		mov	r1, #896
+ 1048 001a 0548     		ldr	r0, .L90
+ 1049 001c FFF7FEFF 		bl	assert_failed
+ 1050              	.L89:
+ 1051 0020 044A     		ldr	r2, .L90+4
+ 1052 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1053 0024 1360     		str	r3, [r2]
+ 1054 0026 00BF     		nop
+ 1055 0028 0837     		adds	r7, r7, #8
+ 1056 002a BD46     		mov	sp, r7
+ 1057              		@ sp needed
+ 1058 002c 80BD     		pop	{r7, pc}
+ 1059              	.L91:
+ 1060 002e 00BF     		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 19
+
+
+ 1061              	.L90:
+ 1062 0030 00000000 		.word	.LC0
+ 1063 0034 3C044242 		.word	1111622716
+ 1065              		.section	.text.RCC_GetClocksFreq,"ax",%progbits
+ 1066              		.align	1
+ 1067              		.global	RCC_GetClocksFreq
+ 1068              		.syntax unified
+ 1069              		.thumb
+ 1070              		.thumb_func
+ 1072              	RCC_GetClocksFreq:
+ 1073              		@ args = 0, pretend = 0, frame = 24
+ 1074              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1075              		@ link register save eliminated.
+ 1076 0000 80B4     		push	{r7}
+ 1077 0002 87B0     		sub	sp, sp, #28
+ 1078 0004 00AF     		add	r7, sp, #0
+ 1079 0006 7860     		str	r0, [r7, #4]
+ 1080 0008 0023     		movs	r3, #0
+ 1081 000a 7B61     		str	r3, [r7, #20]
+ 1082 000c 0023     		movs	r3, #0
+ 1083 000e 3B61     		str	r3, [r7, #16]
+ 1084 0010 0023     		movs	r3, #0
+ 1085 0012 FB60     		str	r3, [r7, #12]
+ 1086 0014 0023     		movs	r3, #0
+ 1087 0016 BB60     		str	r3, [r7, #8]
+ 1088 0018 4F4B     		ldr	r3, .L101
+ 1089 001a 5B68     		ldr	r3, [r3, #4]
+ 1090 001c 03F00C03 		and	r3, r3, #12
+ 1091 0020 7B61     		str	r3, [r7, #20]
+ 1092 0022 7B69     		ldr	r3, [r7, #20]
+ 1093 0024 082B     		cmp	r3, #8
+ 1094 0026 11D0     		beq	.L93
+ 1095 0028 7B69     		ldr	r3, [r7, #20]
+ 1096 002a 082B     		cmp	r3, #8
+ 1097 002c 3AD8     		bhi	.L94
+ 1098 002e 7B69     		ldr	r3, [r7, #20]
+ 1099 0030 002B     		cmp	r3, #0
+ 1100 0032 03D0     		beq	.L95
+ 1101 0034 7B69     		ldr	r3, [r7, #20]
+ 1102 0036 042B     		cmp	r3, #4
+ 1103 0038 04D0     		beq	.L96
+ 1104 003a 33E0     		b	.L94
+ 1105              	.L95:
+ 1106 003c 7B68     		ldr	r3, [r7, #4]
+ 1107 003e 474A     		ldr	r2, .L101+4
+ 1108 0040 1A60     		str	r2, [r3]
+ 1109 0042 33E0     		b	.L97
+ 1110              	.L96:
+ 1111 0044 7B68     		ldr	r3, [r7, #4]
+ 1112 0046 454A     		ldr	r2, .L101+4
+ 1113 0048 1A60     		str	r2, [r3]
+ 1114 004a 2FE0     		b	.L97
+ 1115              	.L93:
+ 1116 004c 424B     		ldr	r3, .L101
+ 1117 004e 5B68     		ldr	r3, [r3, #4]
+ 1118 0050 03F47013 		and	r3, r3, #3932160
+ 1119 0054 3B61     		str	r3, [r7, #16]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 20
+
+
+ 1120 0056 404B     		ldr	r3, .L101
+ 1121 0058 5B68     		ldr	r3, [r3, #4]
+ 1122 005a 03F48033 		and	r3, r3, #65536
+ 1123 005e FB60     		str	r3, [r7, #12]
+ 1124 0060 3B69     		ldr	r3, [r7, #16]
+ 1125 0062 9B0C     		lsrs	r3, r3, #18
+ 1126 0064 0233     		adds	r3, r3, #2
+ 1127 0066 3B61     		str	r3, [r7, #16]
+ 1128 0068 FB68     		ldr	r3, [r7, #12]
+ 1129 006a 002B     		cmp	r3, #0
+ 1130 006c 06D1     		bne	.L98
+ 1131 006e 3B69     		ldr	r3, [r7, #16]
+ 1132 0070 3B4A     		ldr	r2, .L101+8
+ 1133 0072 03FB02F2 		mul	r2, r3, r2
+ 1134 0076 7B68     		ldr	r3, [r7, #4]
+ 1135 0078 1A60     		str	r2, [r3]
+ 1136 007a 17E0     		b	.L97
+ 1137              	.L98:
+ 1138 007c 364B     		ldr	r3, .L101
+ 1139 007e 5B68     		ldr	r3, [r3, #4]
+ 1140 0080 03F40033 		and	r3, r3, #131072
+ 1141 0084 002B     		cmp	r3, #0
+ 1142 0086 06D0     		beq	.L100
+ 1143 0088 3B69     		ldr	r3, [r7, #16]
+ 1144 008a 354A     		ldr	r2, .L101+8
+ 1145 008c 03FB02F2 		mul	r2, r3, r2
+ 1146 0090 7B68     		ldr	r3, [r7, #4]
+ 1147 0092 1A60     		str	r2, [r3]
+ 1148 0094 0AE0     		b	.L97
+ 1149              	.L100:
+ 1150 0096 3B69     		ldr	r3, [r7, #16]
+ 1151 0098 304A     		ldr	r2, .L101+4
+ 1152 009a 03FB02F2 		mul	r2, r3, r2
+ 1153 009e 7B68     		ldr	r3, [r7, #4]
+ 1154 00a0 1A60     		str	r2, [r3]
+ 1155 00a2 03E0     		b	.L97
+ 1156              	.L94:
+ 1157 00a4 7B68     		ldr	r3, [r7, #4]
+ 1158 00a6 2D4A     		ldr	r2, .L101+4
+ 1159 00a8 1A60     		str	r2, [r3]
+ 1160 00aa 00BF     		nop
+ 1161              	.L97:
+ 1162 00ac 2A4B     		ldr	r3, .L101
+ 1163 00ae 5B68     		ldr	r3, [r3, #4]
+ 1164 00b0 03F0F003 		and	r3, r3, #240
+ 1165 00b4 7B61     		str	r3, [r7, #20]
+ 1166 00b6 7B69     		ldr	r3, [r7, #20]
+ 1167 00b8 1B09     		lsrs	r3, r3, #4
+ 1168 00ba 7B61     		str	r3, [r7, #20]
+ 1169 00bc 294A     		ldr	r2, .L101+12
+ 1170 00be 7B69     		ldr	r3, [r7, #20]
+ 1171 00c0 1344     		add	r3, r3, r2
+ 1172 00c2 1B78     		ldrb	r3, [r3]
+ 1173 00c4 DBB2     		uxtb	r3, r3
+ 1174 00c6 BB60     		str	r3, [r7, #8]
+ 1175 00c8 7B68     		ldr	r3, [r7, #4]
+ 1176 00ca 1A68     		ldr	r2, [r3]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 21
+
+
+ 1177 00cc BB68     		ldr	r3, [r7, #8]
+ 1178 00ce DA40     		lsrs	r2, r2, r3
+ 1179 00d0 7B68     		ldr	r3, [r7, #4]
+ 1180 00d2 5A60     		str	r2, [r3, #4]
+ 1181 00d4 204B     		ldr	r3, .L101
+ 1182 00d6 5B68     		ldr	r3, [r3, #4]
+ 1183 00d8 03F4E063 		and	r3, r3, #1792
+ 1184 00dc 7B61     		str	r3, [r7, #20]
+ 1185 00de 7B69     		ldr	r3, [r7, #20]
+ 1186 00e0 1B0A     		lsrs	r3, r3, #8
+ 1187 00e2 7B61     		str	r3, [r7, #20]
+ 1188 00e4 1F4A     		ldr	r2, .L101+12
+ 1189 00e6 7B69     		ldr	r3, [r7, #20]
+ 1190 00e8 1344     		add	r3, r3, r2
+ 1191 00ea 1B78     		ldrb	r3, [r3]
+ 1192 00ec DBB2     		uxtb	r3, r3
+ 1193 00ee BB60     		str	r3, [r7, #8]
+ 1194 00f0 7B68     		ldr	r3, [r7, #4]
+ 1195 00f2 5A68     		ldr	r2, [r3, #4]
+ 1196 00f4 BB68     		ldr	r3, [r7, #8]
+ 1197 00f6 DA40     		lsrs	r2, r2, r3
+ 1198 00f8 7B68     		ldr	r3, [r7, #4]
+ 1199 00fa 9A60     		str	r2, [r3, #8]
+ 1200 00fc 164B     		ldr	r3, .L101
+ 1201 00fe 5B68     		ldr	r3, [r3, #4]
+ 1202 0100 03F46053 		and	r3, r3, #14336
+ 1203 0104 7B61     		str	r3, [r7, #20]
+ 1204 0106 7B69     		ldr	r3, [r7, #20]
+ 1205 0108 DB0A     		lsrs	r3, r3, #11
+ 1206 010a 7B61     		str	r3, [r7, #20]
+ 1207 010c 154A     		ldr	r2, .L101+12
+ 1208 010e 7B69     		ldr	r3, [r7, #20]
+ 1209 0110 1344     		add	r3, r3, r2
+ 1210 0112 1B78     		ldrb	r3, [r3]
+ 1211 0114 DBB2     		uxtb	r3, r3
+ 1212 0116 BB60     		str	r3, [r7, #8]
+ 1213 0118 7B68     		ldr	r3, [r7, #4]
+ 1214 011a 5A68     		ldr	r2, [r3, #4]
+ 1215 011c BB68     		ldr	r3, [r7, #8]
+ 1216 011e DA40     		lsrs	r2, r2, r3
+ 1217 0120 7B68     		ldr	r3, [r7, #4]
+ 1218 0122 DA60     		str	r2, [r3, #12]
+ 1219 0124 0C4B     		ldr	r3, .L101
+ 1220 0126 5B68     		ldr	r3, [r3, #4]
+ 1221 0128 03F44043 		and	r3, r3, #49152
+ 1222 012c 7B61     		str	r3, [r7, #20]
+ 1223 012e 7B69     		ldr	r3, [r7, #20]
+ 1224 0130 9B0B     		lsrs	r3, r3, #14
+ 1225 0132 7B61     		str	r3, [r7, #20]
+ 1226 0134 0C4A     		ldr	r2, .L101+16
+ 1227 0136 7B69     		ldr	r3, [r7, #20]
+ 1228 0138 1344     		add	r3, r3, r2
+ 1229 013a 1B78     		ldrb	r3, [r3]
+ 1230 013c DBB2     		uxtb	r3, r3
+ 1231 013e BB60     		str	r3, [r7, #8]
+ 1232 0140 7B68     		ldr	r3, [r7, #4]
+ 1233 0142 DA68     		ldr	r2, [r3, #12]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 22
+
+
+ 1234 0144 BB68     		ldr	r3, [r7, #8]
+ 1235 0146 B2FBF3F2 		udiv	r2, r2, r3
+ 1236 014a 7B68     		ldr	r3, [r7, #4]
+ 1237 014c 1A61     		str	r2, [r3, #16]
+ 1238 014e 00BF     		nop
+ 1239 0150 1C37     		adds	r7, r7, #28
+ 1240 0152 BD46     		mov	sp, r7
+ 1241              		@ sp needed
+ 1242 0154 80BC     		pop	{r7}
+ 1243 0156 7047     		bx	lr
+ 1244              	.L102:
+ 1245              		.align	2
+ 1246              	.L101:
+ 1247 0158 00100240 		.word	1073876992
+ 1248 015c 00127A00 		.word	8000000
+ 1249 0160 00093D00 		.word	4000000
+ 1250 0164 00000000 		.word	APBAHBPrescTable
+ 1251 0168 00000000 		.word	ADCPrescTable
+ 1253              		.section	.text.RCC_AHBPeriphClockCmd,"ax",%progbits
+ 1254              		.align	1
+ 1255              		.global	RCC_AHBPeriphClockCmd
+ 1256              		.syntax unified
+ 1257              		.thumb
+ 1258              		.thumb_func
+ 1260              	RCC_AHBPeriphClockCmd:
+ 1261              		@ args = 0, pretend = 0, frame = 8
+ 1262              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1263 0000 80B5     		push	{r7, lr}
+ 1264 0002 82B0     		sub	sp, sp, #8
+ 1265 0004 00AF     		add	r7, sp, #0
+ 1266 0006 7860     		str	r0, [r7, #4]
+ 1267 0008 0B46     		mov	r3, r1
+ 1268 000a FB70     		strb	r3, [r7, #3]
+ 1269 000c 7B68     		ldr	r3, [r7, #4]
+ 1270 000e 23F4AA63 		bic	r3, r3, #1360
+ 1271 0012 23F00703 		bic	r3, r3, #7
+ 1272 0016 002B     		cmp	r3, #0
+ 1273 0018 02D1     		bne	.L104
+ 1274 001a 7B68     		ldr	r3, [r7, #4]
+ 1275 001c 002B     		cmp	r3, #0
+ 1276 001e 04D1     		bne	.L105
+ 1277              	.L104:
+ 1278 0020 40F22B41 		movw	r1, #1067
+ 1279 0024 1148     		ldr	r0, .L110
+ 1280 0026 FFF7FEFF 		bl	assert_failed
+ 1281              	.L105:
+ 1282 002a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1283 002c 002B     		cmp	r3, #0
+ 1284 002e 07D0     		beq	.L106
+ 1285 0030 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1286 0032 012B     		cmp	r3, #1
+ 1287 0034 04D0     		beq	.L106
+ 1288 0036 40F22C41 		movw	r1, #1068
+ 1289 003a 0C48     		ldr	r0, .L110
+ 1290 003c FFF7FEFF 		bl	assert_failed
+ 1291              	.L106:
+ 1292 0040 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 23
+
+
+ 1293 0042 002B     		cmp	r3, #0
+ 1294 0044 06D0     		beq	.L107
+ 1295 0046 0A4B     		ldr	r3, .L110+4
+ 1296 0048 5A69     		ldr	r2, [r3, #20]
+ 1297 004a 0949     		ldr	r1, .L110+4
+ 1298 004c 7B68     		ldr	r3, [r7, #4]
+ 1299 004e 1343     		orrs	r3, r3, r2
+ 1300 0050 4B61     		str	r3, [r1, #20]
+ 1301 0052 06E0     		b	.L109
+ 1302              	.L107:
+ 1303 0054 064B     		ldr	r3, .L110+4
+ 1304 0056 5A69     		ldr	r2, [r3, #20]
+ 1305 0058 7B68     		ldr	r3, [r7, #4]
+ 1306 005a DB43     		mvns	r3, r3
+ 1307 005c 0449     		ldr	r1, .L110+4
+ 1308 005e 1340     		ands	r3, r3, r2
+ 1309 0060 4B61     		str	r3, [r1, #20]
+ 1310              	.L109:
+ 1311 0062 00BF     		nop
+ 1312 0064 0837     		adds	r7, r7, #8
+ 1313 0066 BD46     		mov	sp, r7
+ 1314              		@ sp needed
+ 1315 0068 80BD     		pop	{r7, pc}
+ 1316              	.L111:
+ 1317 006a 00BF     		.align	2
+ 1318              	.L110:
+ 1319 006c 00000000 		.word	.LC0
+ 1320 0070 00100240 		.word	1073876992
+ 1322              		.section	.text.RCC_APB2PeriphClockCmd,"ax",%progbits
+ 1323              		.align	1
+ 1324              		.global	RCC_APB2PeriphClockCmd
+ 1325              		.syntax unified
+ 1326              		.thumb
+ 1327              		.thumb_func
+ 1329              	RCC_APB2PeriphClockCmd:
+ 1330              		@ args = 0, pretend = 0, frame = 8
+ 1331              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1332 0000 80B5     		push	{r7, lr}
+ 1333 0002 82B0     		sub	sp, sp, #8
+ 1334 0004 00AF     		add	r7, sp, #0
+ 1335 0006 7860     		str	r0, [r7, #4]
+ 1336 0008 0B46     		mov	r3, r1
+ 1337 000a FB70     		strb	r3, [r7, #3]
+ 1338 000c 7A68     		ldr	r2, [r7, #4]
+ 1339 000e 164B     		ldr	r3, .L119
+ 1340 0010 1340     		ands	r3, r3, r2
+ 1341 0012 002B     		cmp	r3, #0
+ 1342 0014 02D1     		bne	.L113
+ 1343 0016 7B68     		ldr	r3, [r7, #4]
+ 1344 0018 002B     		cmp	r3, #0
+ 1345 001a 04D1     		bne	.L114
+ 1346              	.L113:
+ 1347 001c 40F24A41 		movw	r1, #1098
+ 1348 0020 1248     		ldr	r0, .L119+4
+ 1349 0022 FFF7FEFF 		bl	assert_failed
+ 1350              	.L114:
+ 1351 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 24
+
+
+ 1352 0028 002B     		cmp	r3, #0
+ 1353 002a 07D0     		beq	.L115
+ 1354 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1355 002e 012B     		cmp	r3, #1
+ 1356 0030 04D0     		beq	.L115
+ 1357 0032 40F24B41 		movw	r1, #1099
+ 1358 0036 0D48     		ldr	r0, .L119+4
+ 1359 0038 FFF7FEFF 		bl	assert_failed
+ 1360              	.L115:
+ 1361 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1362 003e 002B     		cmp	r3, #0
+ 1363 0040 06D0     		beq	.L116
+ 1364 0042 0B4B     		ldr	r3, .L119+8
+ 1365 0044 9A69     		ldr	r2, [r3, #24]
+ 1366 0046 0A49     		ldr	r1, .L119+8
+ 1367 0048 7B68     		ldr	r3, [r7, #4]
+ 1368 004a 1343     		orrs	r3, r3, r2
+ 1369 004c 8B61     		str	r3, [r1, #24]
+ 1370 004e 06E0     		b	.L118
+ 1371              	.L116:
+ 1372 0050 074B     		ldr	r3, .L119+8
+ 1373 0052 9A69     		ldr	r2, [r3, #24]
+ 1374 0054 7B68     		ldr	r3, [r7, #4]
+ 1375 0056 DB43     		mvns	r3, r3
+ 1376 0058 0549     		ldr	r1, .L119+8
+ 1377 005a 1340     		ands	r3, r3, r2
+ 1378 005c 8B61     		str	r3, [r1, #24]
+ 1379              	.L118:
+ 1380 005e 00BF     		nop
+ 1381 0060 0837     		adds	r7, r7, #8
+ 1382 0062 BD46     		mov	sp, r7
+ 1383              		@ sp needed
+ 1384 0064 80BD     		pop	{r7, pc}
+ 1385              	.L120:
+ 1386 0066 00BF     		.align	2
+ 1387              	.L119:
+ 1388 0068 0200C0FF 		.word	-4194302
+ 1389 006c 00000000 		.word	.LC0
+ 1390 0070 00100240 		.word	1073876992
+ 1392              		.section	.text.RCC_APB1PeriphClockCmd,"ax",%progbits
+ 1393              		.align	1
+ 1394              		.global	RCC_APB1PeriphClockCmd
+ 1395              		.syntax unified
+ 1396              		.thumb
+ 1397              		.thumb_func
+ 1399              	RCC_APB1PeriphClockCmd:
+ 1400              		@ args = 0, pretend = 0, frame = 8
+ 1401              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1402 0000 80B5     		push	{r7, lr}
+ 1403 0002 82B0     		sub	sp, sp, #8
+ 1404 0004 00AF     		add	r7, sp, #0
+ 1405 0006 7860     		str	r0, [r7, #4]
+ 1406 0008 0B46     		mov	r3, r1
+ 1407 000a FB70     		strb	r3, [r7, #3]
+ 1408 000c 7A68     		ldr	r2, [r7, #4]
+ 1409 000e 164B     		ldr	r3, .L128
+ 1410 0010 1340     		ands	r3, r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 25
+
+
+ 1411 0012 002B     		cmp	r3, #0
+ 1412 0014 02D1     		bne	.L122
+ 1413 0016 7B68     		ldr	r3, [r7, #4]
+ 1414 0018 002B     		cmp	r3, #0
+ 1415 001a 04D1     		bne	.L123
+ 1416              	.L122:
+ 1417 001c 40F26941 		movw	r1, #1129
+ 1418 0020 1248     		ldr	r0, .L128+4
+ 1419 0022 FFF7FEFF 		bl	assert_failed
+ 1420              	.L123:
+ 1421 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1422 0028 002B     		cmp	r3, #0
+ 1423 002a 07D0     		beq	.L124
+ 1424 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1425 002e 012B     		cmp	r3, #1
+ 1426 0030 04D0     		beq	.L124
+ 1427 0032 40F26A41 		movw	r1, #1130
+ 1428 0036 0D48     		ldr	r0, .L128+4
+ 1429 0038 FFF7FEFF 		bl	assert_failed
+ 1430              	.L124:
+ 1431 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1432 003e 002B     		cmp	r3, #0
+ 1433 0040 06D0     		beq	.L125
+ 1434 0042 0B4B     		ldr	r3, .L128+8
+ 1435 0044 DA69     		ldr	r2, [r3, #28]
+ 1436 0046 0A49     		ldr	r1, .L128+8
+ 1437 0048 7B68     		ldr	r3, [r7, #4]
+ 1438 004a 1343     		orrs	r3, r3, r2
+ 1439 004c CB61     		str	r3, [r1, #28]
+ 1440 004e 06E0     		b	.L127
+ 1441              	.L125:
+ 1442 0050 074B     		ldr	r3, .L128+8
+ 1443 0052 DA69     		ldr	r2, [r3, #28]
+ 1444 0054 7B68     		ldr	r3, [r7, #4]
+ 1445 0056 DB43     		mvns	r3, r3
+ 1446 0058 0549     		ldr	r1, .L128+8
+ 1447 005a 1340     		ands	r3, r3, r2
+ 1448 005c CB61     		str	r3, [r1, #28]
+ 1449              	.L127:
+ 1450 005e 00BF     		nop
+ 1451 0060 0837     		adds	r7, r7, #8
+ 1452 0062 BD46     		mov	sp, r7
+ 1453              		@ sp needed
+ 1454 0064 80BD     		pop	{r7, pc}
+ 1455              	.L129:
+ 1456 0066 00BF     		.align	2
+ 1457              	.L128:
+ 1458 0068 00360181 		.word	-2130627072
+ 1459 006c 00000000 		.word	.LC0
+ 1460 0070 00100240 		.word	1073876992
+ 1462              		.section	.text.RCC_APB2PeriphResetCmd,"ax",%progbits
+ 1463              		.align	1
+ 1464              		.global	RCC_APB2PeriphResetCmd
+ 1465              		.syntax unified
+ 1466              		.thumb
+ 1467              		.thumb_func
+ 1469              	RCC_APB2PeriphResetCmd:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 26
+
+
+ 1470              		@ args = 0, pretend = 0, frame = 8
+ 1471              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1472 0000 80B5     		push	{r7, lr}
+ 1473 0002 82B0     		sub	sp, sp, #8
+ 1474 0004 00AF     		add	r7, sp, #0
+ 1475 0006 7860     		str	r0, [r7, #4]
+ 1476 0008 0B46     		mov	r3, r1
+ 1477 000a FB70     		strb	r3, [r7, #3]
+ 1478 000c 7A68     		ldr	r2, [r7, #4]
+ 1479 000e 164B     		ldr	r3, .L137
+ 1480 0010 1340     		ands	r3, r3, r2
+ 1481 0012 002B     		cmp	r3, #0
+ 1482 0014 02D1     		bne	.L131
+ 1483 0016 7B68     		ldr	r3, [r7, #4]
+ 1484 0018 002B     		cmp	r3, #0
+ 1485 001a 04D1     		bne	.L132
+ 1486              	.L131:
+ 1487 001c 40F2A441 		movw	r1, #1188
+ 1488 0020 1248     		ldr	r0, .L137+4
+ 1489 0022 FFF7FEFF 		bl	assert_failed
+ 1490              	.L132:
+ 1491 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1492 0028 002B     		cmp	r3, #0
+ 1493 002a 07D0     		beq	.L133
+ 1494 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1495 002e 012B     		cmp	r3, #1
+ 1496 0030 04D0     		beq	.L133
+ 1497 0032 40F2A541 		movw	r1, #1189
+ 1498 0036 0D48     		ldr	r0, .L137+4
+ 1499 0038 FFF7FEFF 		bl	assert_failed
+ 1500              	.L133:
+ 1501 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1502 003e 002B     		cmp	r3, #0
+ 1503 0040 06D0     		beq	.L134
+ 1504 0042 0B4B     		ldr	r3, .L137+8
+ 1505 0044 DA68     		ldr	r2, [r3, #12]
+ 1506 0046 0A49     		ldr	r1, .L137+8
+ 1507 0048 7B68     		ldr	r3, [r7, #4]
+ 1508 004a 1343     		orrs	r3, r3, r2
+ 1509 004c CB60     		str	r3, [r1, #12]
+ 1510 004e 06E0     		b	.L136
+ 1511              	.L134:
+ 1512 0050 074B     		ldr	r3, .L137+8
+ 1513 0052 DA68     		ldr	r2, [r3, #12]
+ 1514 0054 7B68     		ldr	r3, [r7, #4]
+ 1515 0056 DB43     		mvns	r3, r3
+ 1516 0058 0549     		ldr	r1, .L137+8
+ 1517 005a 1340     		ands	r3, r3, r2
+ 1518 005c CB60     		str	r3, [r1, #12]
+ 1519              	.L136:
+ 1520 005e 00BF     		nop
+ 1521 0060 0837     		adds	r7, r7, #8
+ 1522 0062 BD46     		mov	sp, r7
+ 1523              		@ sp needed
+ 1524 0064 80BD     		pop	{r7, pc}
+ 1525              	.L138:
+ 1526 0066 00BF     		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 27
+
+
+ 1527              	.L137:
+ 1528 0068 0200C0FF 		.word	-4194302
+ 1529 006c 00000000 		.word	.LC0
+ 1530 0070 00100240 		.word	1073876992
+ 1532              		.section	.text.RCC_APB1PeriphResetCmd,"ax",%progbits
+ 1533              		.align	1
+ 1534              		.global	RCC_APB1PeriphResetCmd
+ 1535              		.syntax unified
+ 1536              		.thumb
+ 1537              		.thumb_func
+ 1539              	RCC_APB1PeriphResetCmd:
+ 1540              		@ args = 0, pretend = 0, frame = 8
+ 1541              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1542 0000 80B5     		push	{r7, lr}
+ 1543 0002 82B0     		sub	sp, sp, #8
+ 1544 0004 00AF     		add	r7, sp, #0
+ 1545 0006 7860     		str	r0, [r7, #4]
+ 1546 0008 0B46     		mov	r3, r1
+ 1547 000a FB70     		strb	r3, [r7, #3]
+ 1548 000c 7A68     		ldr	r2, [r7, #4]
+ 1549 000e 164B     		ldr	r3, .L146
+ 1550 0010 1340     		ands	r3, r3, r2
+ 1551 0012 002B     		cmp	r3, #0
+ 1552 0014 02D1     		bne	.L140
+ 1553 0016 7B68     		ldr	r3, [r7, #4]
+ 1554 0018 002B     		cmp	r3, #0
+ 1555 001a 04D1     		bne	.L141
+ 1556              	.L140:
+ 1557 001c 40F2C341 		movw	r1, #1219
+ 1558 0020 1248     		ldr	r0, .L146+4
+ 1559 0022 FFF7FEFF 		bl	assert_failed
+ 1560              	.L141:
+ 1561 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1562 0028 002B     		cmp	r3, #0
+ 1563 002a 07D0     		beq	.L142
+ 1564 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1565 002e 012B     		cmp	r3, #1
+ 1566 0030 04D0     		beq	.L142
+ 1567 0032 40F2C441 		movw	r1, #1220
+ 1568 0036 0D48     		ldr	r0, .L146+4
+ 1569 0038 FFF7FEFF 		bl	assert_failed
+ 1570              	.L142:
+ 1571 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1572 003e 002B     		cmp	r3, #0
+ 1573 0040 06D0     		beq	.L143
+ 1574 0042 0B4B     		ldr	r3, .L146+8
+ 1575 0044 1A69     		ldr	r2, [r3, #16]
+ 1576 0046 0A49     		ldr	r1, .L146+8
+ 1577 0048 7B68     		ldr	r3, [r7, #4]
+ 1578 004a 1343     		orrs	r3, r3, r2
+ 1579 004c 0B61     		str	r3, [r1, #16]
+ 1580 004e 06E0     		b	.L145
+ 1581              	.L143:
+ 1582 0050 074B     		ldr	r3, .L146+8
+ 1583 0052 1A69     		ldr	r2, [r3, #16]
+ 1584 0054 7B68     		ldr	r3, [r7, #4]
+ 1585 0056 DB43     		mvns	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 28
+
+
+ 1586 0058 0549     		ldr	r1, .L146+8
+ 1587 005a 1340     		ands	r3, r3, r2
+ 1588 005c 0B61     		str	r3, [r1, #16]
+ 1589              	.L145:
+ 1590 005e 00BF     		nop
+ 1591 0060 0837     		adds	r7, r7, #8
+ 1592 0062 BD46     		mov	sp, r7
+ 1593              		@ sp needed
+ 1594 0064 80BD     		pop	{r7, pc}
+ 1595              	.L147:
+ 1596 0066 00BF     		.align	2
+ 1597              	.L146:
+ 1598 0068 00360181 		.word	-2130627072
+ 1599 006c 00000000 		.word	.LC0
+ 1600 0070 00100240 		.word	1073876992
+ 1602              		.section	.text.RCC_BackupResetCmd,"ax",%progbits
+ 1603              		.align	1
+ 1604              		.global	RCC_BackupResetCmd
+ 1605              		.syntax unified
+ 1606              		.thumb
+ 1607              		.thumb_func
+ 1609              	RCC_BackupResetCmd:
+ 1610              		@ args = 0, pretend = 0, frame = 8
+ 1611              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1612 0000 80B5     		push	{r7, lr}
+ 1613 0002 82B0     		sub	sp, sp, #8
+ 1614 0004 00AF     		add	r7, sp, #0
+ 1615 0006 0346     		mov	r3, r0
+ 1616 0008 FB71     		strb	r3, [r7, #7]
+ 1617 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1618 000c 002B     		cmp	r3, #0
+ 1619 000e 07D0     		beq	.L149
+ 1620 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1621 0012 012B     		cmp	r3, #1
+ 1622 0014 04D0     		beq	.L149
+ 1623 0016 4FF49B61 		mov	r1, #1240
+ 1624 001a 0548     		ldr	r0, .L150
+ 1625 001c FFF7FEFF 		bl	assert_failed
+ 1626              	.L149:
+ 1627 0020 044A     		ldr	r2, .L150+4
+ 1628 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1629 0024 1360     		str	r3, [r2]
+ 1630 0026 00BF     		nop
+ 1631 0028 0837     		adds	r7, r7, #8
+ 1632 002a BD46     		mov	sp, r7
+ 1633              		@ sp needed
+ 1634 002c 80BD     		pop	{r7, pc}
+ 1635              	.L151:
+ 1636 002e 00BF     		.align	2
+ 1637              	.L150:
+ 1638 0030 00000000 		.word	.LC0
+ 1639 0034 40044242 		.word	1111622720
+ 1641              		.section	.text.RCC_ClockSecuritySystemCmd,"ax",%progbits
+ 1642              		.align	1
+ 1643              		.global	RCC_ClockSecuritySystemCmd
+ 1644              		.syntax unified
+ 1645              		.thumb
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 29
+
+
+ 1646              		.thumb_func
+ 1648              	RCC_ClockSecuritySystemCmd:
+ 1649              		@ args = 0, pretend = 0, frame = 8
+ 1650              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1651 0000 80B5     		push	{r7, lr}
+ 1652 0002 82B0     		sub	sp, sp, #8
+ 1653 0004 00AF     		add	r7, sp, #0
+ 1654 0006 0346     		mov	r3, r0
+ 1655 0008 FB71     		strb	r3, [r7, #7]
+ 1656 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1657 000c 002B     		cmp	r3, #0
+ 1658 000e 07D0     		beq	.L153
+ 1659 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1660 0012 012B     		cmp	r3, #1
+ 1661 0014 04D0     		beq	.L153
+ 1662 0016 40F2E541 		movw	r1, #1253
+ 1663 001a 0548     		ldr	r0, .L154
+ 1664 001c FFF7FEFF 		bl	assert_failed
+ 1665              	.L153:
+ 1666 0020 044A     		ldr	r2, .L154+4
+ 1667 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1668 0024 1360     		str	r3, [r2]
+ 1669 0026 00BF     		nop
+ 1670 0028 0837     		adds	r7, r7, #8
+ 1671 002a BD46     		mov	sp, r7
+ 1672              		@ sp needed
+ 1673 002c 80BD     		pop	{r7, pc}
+ 1674              	.L155:
+ 1675 002e 00BF     		.align	2
+ 1676              	.L154:
+ 1677 0030 00000000 		.word	.LC0
+ 1678 0034 4C004242 		.word	1111621708
+ 1680              		.section	.text.RCC_MCOConfig,"ax",%progbits
+ 1681              		.align	1
+ 1682              		.global	RCC_MCOConfig
+ 1683              		.syntax unified
+ 1684              		.thumb
+ 1685              		.thumb_func
+ 1687              	RCC_MCOConfig:
+ 1688              		@ args = 0, pretend = 0, frame = 8
+ 1689              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1690 0000 80B5     		push	{r7, lr}
+ 1691 0002 82B0     		sub	sp, sp, #8
+ 1692 0004 00AF     		add	r7, sp, #0
+ 1693 0006 0346     		mov	r3, r0
+ 1694 0008 FB71     		strb	r3, [r7, #7]
+ 1695 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1696 000c 002B     		cmp	r3, #0
+ 1697 000e 10D0     		beq	.L157
+ 1698 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1699 0012 052B     		cmp	r3, #5
+ 1700 0014 0DD0     		beq	.L157
+ 1701 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1702 0018 042B     		cmp	r3, #4
+ 1703 001a 0AD0     		beq	.L157
+ 1704 001c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1705 001e 062B     		cmp	r3, #6
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 30
+
+
+ 1706 0020 07D0     		beq	.L157
+ 1707 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1708 0024 072B     		cmp	r3, #7
+ 1709 0026 04D0     		beq	.L157
+ 1710 0028 40F20551 		movw	r1, #1285
+ 1711 002c 0448     		ldr	r0, .L158
+ 1712 002e FFF7FEFF 		bl	assert_failed
+ 1713              	.L157:
+ 1714 0032 044A     		ldr	r2, .L158+4
+ 1715 0034 FB79     		ldrb	r3, [r7, #7]
+ 1716 0036 1370     		strb	r3, [r2]
+ 1717 0038 00BF     		nop
+ 1718 003a 0837     		adds	r7, r7, #8
+ 1719 003c BD46     		mov	sp, r7
+ 1720              		@ sp needed
+ 1721 003e 80BD     		pop	{r7, pc}
+ 1722              	.L159:
+ 1723              		.align	2
+ 1724              	.L158:
+ 1725 0040 00000000 		.word	.LC0
+ 1726 0044 07100240 		.word	1073876999
+ 1728              		.section	.text.RCC_GetFlagStatus,"ax",%progbits
+ 1729              		.align	1
+ 1730              		.global	RCC_GetFlagStatus
+ 1731              		.syntax unified
+ 1732              		.thumb
+ 1733              		.thumb_func
+ 1735              	RCC_GetFlagStatus:
+ 1736              		@ args = 0, pretend = 0, frame = 24
+ 1737              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1738 0000 80B5     		push	{r7, lr}
+ 1739 0002 86B0     		sub	sp, sp, #24
+ 1740 0004 00AF     		add	r7, sp, #0
+ 1741 0006 0346     		mov	r3, r0
+ 1742 0008 FB71     		strb	r3, [r7, #7]
+ 1743 000a 0023     		movs	r3, #0
+ 1744 000c FB60     		str	r3, [r7, #12]
+ 1745 000e 0023     		movs	r3, #0
+ 1746 0010 7B61     		str	r3, [r7, #20]
+ 1747 0012 0023     		movs	r3, #0
+ 1748 0014 FB74     		strb	r3, [r7, #19]
+ 1749 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1750 0018 212B     		cmp	r3, #33
+ 1751 001a 22D0     		beq	.L161
+ 1752 001c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1753 001e 312B     		cmp	r3, #49
+ 1754 0020 1FD0     		beq	.L161
+ 1755 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1756 0024 392B     		cmp	r3, #57
+ 1757 0026 1CD0     		beq	.L161
+ 1758 0028 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1759 002a 412B     		cmp	r3, #65
+ 1760 002c 19D0     		beq	.L161
+ 1761 002e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1762 0030 612B     		cmp	r3, #97
+ 1763 0032 16D0     		beq	.L161
+ 1764 0034 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 31
+
+
+ 1765 0036 7A2B     		cmp	r3, #122
+ 1766 0038 13D0     		beq	.L161
+ 1767 003a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1768 003c 7B2B     		cmp	r3, #123
+ 1769 003e 10D0     		beq	.L161
+ 1770 0040 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1771 0042 7C2B     		cmp	r3, #124
+ 1772 0044 0DD0     		beq	.L161
+ 1773 0046 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1774 0048 7D2B     		cmp	r3, #125
+ 1775 004a 0AD0     		beq	.L161
+ 1776 004c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1777 004e 7E2B     		cmp	r3, #126
+ 1778 0050 07D0     		beq	.L161
+ 1779 0052 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1780 0054 7F2B     		cmp	r3, #127
+ 1781 0056 04D0     		beq	.L161
+ 1782 0058 40F23451 		movw	r1, #1332
+ 1783 005c 1648     		ldr	r0, .L168
+ 1784 005e FFF7FEFF 		bl	assert_failed
+ 1785              	.L161:
+ 1786 0062 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1787 0064 5B09     		lsrs	r3, r3, #5
+ 1788 0066 DBB2     		uxtb	r3, r3
+ 1789 0068 FB60     		str	r3, [r7, #12]
+ 1790 006a FB68     		ldr	r3, [r7, #12]
+ 1791 006c 012B     		cmp	r3, #1
+ 1792 006e 03D1     		bne	.L162
+ 1793 0070 124B     		ldr	r3, .L168+4
+ 1794 0072 1B68     		ldr	r3, [r3]
+ 1795 0074 7B61     		str	r3, [r7, #20]
+ 1796 0076 09E0     		b	.L163
+ 1797              	.L162:
+ 1798 0078 FB68     		ldr	r3, [r7, #12]
+ 1799 007a 022B     		cmp	r3, #2
+ 1800 007c 03D1     		bne	.L164
+ 1801 007e 0F4B     		ldr	r3, .L168+4
+ 1802 0080 1B6A     		ldr	r3, [r3, #32]
+ 1803 0082 7B61     		str	r3, [r7, #20]
+ 1804 0084 02E0     		b	.L163
+ 1805              	.L164:
+ 1806 0086 0D4B     		ldr	r3, .L168+4
+ 1807 0088 5B6A     		ldr	r3, [r3, #36]
+ 1808 008a 7B61     		str	r3, [r7, #20]
+ 1809              	.L163:
+ 1810 008c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1811 008e 03F01F03 		and	r3, r3, #31
+ 1812 0092 FB60     		str	r3, [r7, #12]
+ 1813 0094 7A69     		ldr	r2, [r7, #20]
+ 1814 0096 FB68     		ldr	r3, [r7, #12]
+ 1815 0098 22FA03F3 		lsr	r3, r2, r3
+ 1816 009c 03F00103 		and	r3, r3, #1
+ 1817 00a0 002B     		cmp	r3, #0
+ 1818 00a2 02D0     		beq	.L165
+ 1819 00a4 0123     		movs	r3, #1
+ 1820 00a6 FB74     		strb	r3, [r7, #19]
+ 1821 00a8 01E0     		b	.L166
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 32
+
+
+ 1822              	.L165:
+ 1823 00aa 0023     		movs	r3, #0
+ 1824 00ac FB74     		strb	r3, [r7, #19]
+ 1825              	.L166:
+ 1826 00ae FB7C     		ldrb	r3, [r7, #19]	@ zero_extendqisi2
+ 1827 00b0 1846     		mov	r0, r3
+ 1828 00b2 1837     		adds	r7, r7, #24
+ 1829 00b4 BD46     		mov	sp, r7
+ 1830              		@ sp needed
+ 1831 00b6 80BD     		pop	{r7, pc}
+ 1832              	.L169:
+ 1833              		.align	2
+ 1834              	.L168:
+ 1835 00b8 00000000 		.word	.LC0
+ 1836 00bc 00100240 		.word	1073876992
+ 1838              		.section	.text.RCC_ClearFlag,"ax",%progbits
+ 1839              		.align	1
+ 1840              		.global	RCC_ClearFlag
+ 1841              		.syntax unified
+ 1842              		.thumb
+ 1843              		.thumb_func
+ 1845              	RCC_ClearFlag:
+ 1846              		@ args = 0, pretend = 0, frame = 0
+ 1847              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1848              		@ link register save eliminated.
+ 1849 0000 80B4     		push	{r7}
+ 1850 0002 00AF     		add	r7, sp, #0
+ 1851 0004 044B     		ldr	r3, .L171
+ 1852 0006 5B6A     		ldr	r3, [r3, #36]
+ 1853 0008 034A     		ldr	r2, .L171
+ 1854 000a 43F08073 		orr	r3, r3, #16777216
+ 1855 000e 5362     		str	r3, [r2, #36]
+ 1856 0010 00BF     		nop
+ 1857 0012 BD46     		mov	sp, r7
+ 1858              		@ sp needed
+ 1859 0014 80BC     		pop	{r7}
+ 1860 0016 7047     		bx	lr
+ 1861              	.L172:
+ 1862              		.align	2
+ 1863              	.L171:
+ 1864 0018 00100240 		.word	1073876992
+ 1866              		.section	.text.RCC_GetITStatus,"ax",%progbits
+ 1867              		.align	1
+ 1868              		.global	RCC_GetITStatus
+ 1869              		.syntax unified
+ 1870              		.thumb
+ 1871              		.thumb_func
+ 1873              	RCC_GetITStatus:
+ 1874              		@ args = 0, pretend = 0, frame = 16
+ 1875              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1876 0000 80B5     		push	{r7, lr}
+ 1877 0002 84B0     		sub	sp, sp, #16
+ 1878 0004 00AF     		add	r7, sp, #0
+ 1879 0006 0346     		mov	r3, r0
+ 1880 0008 FB71     		strb	r3, [r7, #7]
+ 1881 000a 0023     		movs	r3, #0
+ 1882 000c FB73     		strb	r3, [r7, #15]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 33
+
+
+ 1883 000e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1884 0010 012B     		cmp	r3, #1
+ 1885 0012 13D0     		beq	.L174
+ 1886 0014 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1887 0016 022B     		cmp	r3, #2
+ 1888 0018 10D0     		beq	.L174
+ 1889 001a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1890 001c 042B     		cmp	r3, #4
+ 1891 001e 0DD0     		beq	.L174
+ 1892 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1893 0022 082B     		cmp	r3, #8
+ 1894 0024 0AD0     		beq	.L174
+ 1895 0026 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1896 0028 102B     		cmp	r3, #16
+ 1897 002a 07D0     		beq	.L174
+ 1898 002c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1899 002e 802B     		cmp	r3, #128
+ 1900 0030 04D0     		beq	.L174
+ 1901 0032 40F27E51 		movw	r1, #1406
+ 1902 0036 0948     		ldr	r0, .L178
+ 1903 0038 FFF7FEFF 		bl	assert_failed
+ 1904              	.L174:
+ 1905 003c 084B     		ldr	r3, .L178+4
+ 1906 003e 9A68     		ldr	r2, [r3, #8]
+ 1907 0040 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1908 0042 1340     		ands	r3, r3, r2
+ 1909 0044 002B     		cmp	r3, #0
+ 1910 0046 02D0     		beq	.L175
+ 1911 0048 0123     		movs	r3, #1
+ 1912 004a FB73     		strb	r3, [r7, #15]
+ 1913 004c 01E0     		b	.L176
+ 1914              	.L175:
+ 1915 004e 0023     		movs	r3, #0
+ 1916 0050 FB73     		strb	r3, [r7, #15]
+ 1917              	.L176:
+ 1918 0052 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1919 0054 1846     		mov	r0, r3
+ 1920 0056 1037     		adds	r7, r7, #16
+ 1921 0058 BD46     		mov	sp, r7
+ 1922              		@ sp needed
+ 1923 005a 80BD     		pop	{r7, pc}
+ 1924              	.L179:
+ 1925              		.align	2
+ 1926              	.L178:
+ 1927 005c 00000000 		.word	.LC0
+ 1928 0060 00100240 		.word	1073876992
+ 1930              		.section	.text.RCC_ClearITPendingBit,"ax",%progbits
+ 1931              		.align	1
+ 1932              		.global	RCC_ClearITPendingBit
+ 1933              		.syntax unified
+ 1934              		.thumb
+ 1935              		.thumb_func
+ 1937              	RCC_ClearITPendingBit:
+ 1938              		@ args = 0, pretend = 0, frame = 8
+ 1939              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1940 0000 80B5     		push	{r7, lr}
+ 1941 0002 82B0     		sub	sp, sp, #8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 34
+
+
+ 1942 0004 00AF     		add	r7, sp, #0
+ 1943 0006 0346     		mov	r3, r0
+ 1944 0008 FB71     		strb	r3, [r7, #7]
+ 1945 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1946 000c 03F06003 		and	r3, r3, #96
+ 1947 0010 002B     		cmp	r3, #0
+ 1948 0012 02D1     		bne	.L181
+ 1949 0014 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1950 0016 002B     		cmp	r3, #0
+ 1951 0018 04D1     		bne	.L182
+ 1952              	.L181:
+ 1953 001a 40F2AB51 		movw	r1, #1451
+ 1954 001e 0548     		ldr	r0, .L183
+ 1955 0020 FFF7FEFF 		bl	assert_failed
+ 1956              	.L182:
+ 1957 0024 044A     		ldr	r2, .L183+4
+ 1958 0026 FB79     		ldrb	r3, [r7, #7]
+ 1959 0028 1370     		strb	r3, [r2]
+ 1960 002a 00BF     		nop
+ 1961 002c 0837     		adds	r7, r7, #8
+ 1962 002e BD46     		mov	sp, r7
+ 1963              		@ sp needed
+ 1964 0030 80BD     		pop	{r7, pc}
+ 1965              	.L184:
+ 1966 0032 00BF     		.align	2
+ 1967              	.L183:
+ 1968 0034 00000000 		.word	.LC0
+ 1969 0038 0A100240 		.word	1073877002
+ 1971              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 35
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_rcc.c
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:16     .rodata.APBAHBPrescTable:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:19     .rodata.APBAHBPrescTable:00000000 APBAHBPrescTable
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:23     .rodata.ADCPrescTable:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:26     .rodata.ADCPrescTable:00000000 ADCPrescTable
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:29     .text.RCC_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:35     .text.RCC_DeInit:00000000 RCC_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:79     .text.RCC_DeInit:00000054 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:83     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:87     .text.RCC_HSEConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:93     .text.RCC_HSEConfig:00000000 RCC_HSEConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:153    .text.RCC_HSEConfig:00000078 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:157    .text.RCC_WaitForHSEStartUp:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:163    .text.RCC_WaitForHSEStartUp:00000000 RCC_WaitForHSEStartUp
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1735   .text.RCC_GetFlagStatus:00000000 RCC_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:210    .text.RCC_AdjustHSICalibrationValue:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:216    .text.RCC_AdjustHSICalibrationValue:00000000 RCC_AdjustHSICalibrationValue
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:255    .text.RCC_AdjustHSICalibrationValue:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:259    .text.RCC_HSICmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:265    .text.RCC_HSICmd:00000000 RCC_HSICmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:294    .text.RCC_HSICmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:298    .text.RCC_PLLConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:304    .text.RCC_PLLConfig:00000000 RCC_PLLConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:399    .text.RCC_PLLConfig:000000d8 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:403    .text.RCC_PLLCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:409    .text.RCC_PLLCmd:00000000 RCC_PLLCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:438    .text.RCC_PLLCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:442    .text.RCC_SYSCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:448    .text.RCC_SYSCLKConfig:00000000 RCC_SYSCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:491    .text.RCC_SYSCLKConfig:0000004c $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:495    .text.RCC_GetSYSCLKSource:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:501    .text.RCC_GetSYSCLKSource:00000000 RCC_GetSYSCLKSource
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:520    .text.RCC_GetSYSCLKSource:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:523    .text.RCC_HCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:529    .text.RCC_HCLKConfig:00000000 RCC_HCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:590    .text.RCC_HCLKConfig:00000070 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:594    .text.RCC_PCLK1Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:600    .text.RCC_PCLK1Config:00000000 RCC_PCLK1Config
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:649    .text.RCC_PCLK1Config:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:653    .text.RCC_PCLK2Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:659    .text.RCC_PCLK2Config:00000000 RCC_PCLK2Config
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:709    .text.RCC_PCLK2Config:00000064 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:713    .text.RCC_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:719    .text.RCC_ITConfig:00000000 RCC_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:784    .text.RCC_ITConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:788    .text.RCC_USBCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:794    .text.RCC_USBCLKConfig:00000000 RCC_USBCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:822    .text.RCC_USBCLKConfig:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:826    .text.RCC_ADCCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:832    .text.RCC_ADCCLKConfig:00000000 RCC_ADCCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:878    .text.RCC_ADCCLKConfig:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:882    .text.RCC_LSEConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:888    .text.RCC_LSEConfig:00000000 RCC_LSEConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:940    .text.RCC_LSEConfig:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:944    .text.RCC_LSICmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:950    .text.RCC_LSICmd:00000000 RCC_LSICmd
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s 			page 36
+
+
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:979    .text.RCC_LSICmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:983    .text.RCC_RTCCLKConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:989    .text.RCC_RTCCLKConfig:00000000 RCC_RTCCLKConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1023   .text.RCC_RTCCLKConfig:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1027   .text.RCC_RTCCLKCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1033   .text.RCC_RTCCLKCmd:00000000 RCC_RTCCLKCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1062   .text.RCC_RTCCLKCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1066   .text.RCC_GetClocksFreq:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1072   .text.RCC_GetClocksFreq:00000000 RCC_GetClocksFreq
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1247   .text.RCC_GetClocksFreq:00000158 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1254   .text.RCC_AHBPeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1260   .text.RCC_AHBPeriphClockCmd:00000000 RCC_AHBPeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1319   .text.RCC_AHBPeriphClockCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1323   .text.RCC_APB2PeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1329   .text.RCC_APB2PeriphClockCmd:00000000 RCC_APB2PeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1388   .text.RCC_APB2PeriphClockCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1393   .text.RCC_APB1PeriphClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1399   .text.RCC_APB1PeriphClockCmd:00000000 RCC_APB1PeriphClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1458   .text.RCC_APB1PeriphClockCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1463   .text.RCC_APB2PeriphResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1469   .text.RCC_APB2PeriphResetCmd:00000000 RCC_APB2PeriphResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1528   .text.RCC_APB2PeriphResetCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1533   .text.RCC_APB1PeriphResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1539   .text.RCC_APB1PeriphResetCmd:00000000 RCC_APB1PeriphResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1598   .text.RCC_APB1PeriphResetCmd:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1603   .text.RCC_BackupResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1609   .text.RCC_BackupResetCmd:00000000 RCC_BackupResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1638   .text.RCC_BackupResetCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1642   .text.RCC_ClockSecuritySystemCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1648   .text.RCC_ClockSecuritySystemCmd:00000000 RCC_ClockSecuritySystemCmd
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1677   .text.RCC_ClockSecuritySystemCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1681   .text.RCC_MCOConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1687   .text.RCC_MCOConfig:00000000 RCC_MCOConfig
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1725   .text.RCC_MCOConfig:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1729   .text.RCC_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1835   .text.RCC_GetFlagStatus:000000b8 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1839   .text.RCC_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1845   .text.RCC_ClearFlag:00000000 RCC_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1864   .text.RCC_ClearFlag:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1867   .text.RCC_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1873   .text.RCC_GetITStatus:00000000 RCC_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1927   .text.RCC_GetITStatus:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1931   .text.RCC_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1937   .text.RCC_ClearITPendingBit:00000000 RCC_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccjCZl0q.s:1968   .text.RCC_ClearITPendingBit:00000034 $d
+
+UNDEFINED SYMBOLS
+assert_failed

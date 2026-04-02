@@ -1,0 +1,1715 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_dma.c"
+  14              		.text
+  15              		.section	.rodata
+  16              		.align	2
+  17              	.LC0:
+  18 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_dma.c\000"
+  18      6572732F 
+  18      53544D33 
+  18      32463178 
+  18      785F4841 
+  19              		.section	.text.DMA_DeInit,"ax",%progbits
+  20              		.align	1
+  21              		.global	DMA_DeInit
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	DMA_DeInit:
+  27              		@ args = 0, pretend = 0, frame = 8
+  28              		@ frame_needed = 1, uses_anonymous_args = 0
+  29 0000 80B5     		push	{r7, lr}
+  30 0002 82B0     		sub	sp, sp, #8
+  31 0004 00AF     		add	r7, sp, #0
+  32 0006 7860     		str	r0, [r7, #4]
+  33 0008 7B68     		ldr	r3, [r7, #4]
+  34 000a 664A     		ldr	r2, .L16
+  35 000c 9342     		cmp	r3, r2
+  36 000e 2FD0     		beq	.L2
+  37 0010 7B68     		ldr	r3, [r7, #4]
+  38 0012 654A     		ldr	r2, .L16+4
+  39 0014 9342     		cmp	r3, r2
+  40 0016 2BD0     		beq	.L2
+  41 0018 7B68     		ldr	r3, [r7, #4]
+  42 001a 644A     		ldr	r2, .L16+8
+  43 001c 9342     		cmp	r3, r2
+  44 001e 27D0     		beq	.L2
+  45 0020 7B68     		ldr	r3, [r7, #4]
+  46 0022 634A     		ldr	r2, .L16+12
+  47 0024 9342     		cmp	r3, r2
+  48 0026 23D0     		beq	.L2
+  49 0028 7B68     		ldr	r3, [r7, #4]
+  50 002a 624A     		ldr	r2, .L16+16
+  51 002c 9342     		cmp	r3, r2
+  52 002e 1FD0     		beq	.L2
+  53 0030 7B68     		ldr	r3, [r7, #4]
+  54 0032 614A     		ldr	r2, .L16+20
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 2
+
+
+  55 0034 9342     		cmp	r3, r2
+  56 0036 1BD0     		beq	.L2
+  57 0038 7B68     		ldr	r3, [r7, #4]
+  58 003a 604A     		ldr	r2, .L16+24
+  59 003c 9342     		cmp	r3, r2
+  60 003e 17D0     		beq	.L2
+  61 0040 7B68     		ldr	r3, [r7, #4]
+  62 0042 5F4A     		ldr	r2, .L16+28
+  63 0044 9342     		cmp	r3, r2
+  64 0046 13D0     		beq	.L2
+  65 0048 7B68     		ldr	r3, [r7, #4]
+  66 004a 5E4A     		ldr	r2, .L16+32
+  67 004c 9342     		cmp	r3, r2
+  68 004e 0FD0     		beq	.L2
+  69 0050 7B68     		ldr	r3, [r7, #4]
+  70 0052 5D4A     		ldr	r2, .L16+36
+  71 0054 9342     		cmp	r3, r2
+  72 0056 0BD0     		beq	.L2
+  73 0058 7B68     		ldr	r3, [r7, #4]
+  74 005a 5C4A     		ldr	r2, .L16+40
+  75 005c 9342     		cmp	r3, r2
+  76 005e 07D0     		beq	.L2
+  77 0060 7B68     		ldr	r3, [r7, #4]
+  78 0062 5B4A     		ldr	r2, .L16+44
+  79 0064 9342     		cmp	r3, r2
+  80 0066 03D0     		beq	.L2
+  81 0068 6E21     		movs	r1, #110
+  82 006a 5A48     		ldr	r0, .L16+48
+  83 006c FFF7FEFF 		bl	assert_failed
+  84              	.L2:
+  85 0070 7B68     		ldr	r3, [r7, #4]
+  86 0072 1A68     		ldr	r2, [r3]
+  87 0074 4FF6FE73 		movw	r3, #65534
+  88 0078 1340     		ands	r3, r3, r2
+  89 007a 7A68     		ldr	r2, [r7, #4]
+  90 007c 1360     		str	r3, [r2]
+  91 007e 7B68     		ldr	r3, [r7, #4]
+  92 0080 0022     		movs	r2, #0
+  93 0082 1A60     		str	r2, [r3]
+  94 0084 7B68     		ldr	r3, [r7, #4]
+  95 0086 0022     		movs	r2, #0
+  96 0088 5A60     		str	r2, [r3, #4]
+  97 008a 7B68     		ldr	r3, [r7, #4]
+  98 008c 0022     		movs	r2, #0
+  99 008e 9A60     		str	r2, [r3, #8]
+ 100 0090 7B68     		ldr	r3, [r7, #4]
+ 101 0092 0022     		movs	r2, #0
+ 102 0094 DA60     		str	r2, [r3, #12]
+ 103 0096 7B68     		ldr	r3, [r7, #4]
+ 104 0098 424A     		ldr	r2, .L16
+ 105 009a 9342     		cmp	r3, r2
+ 106 009c 06D1     		bne	.L3
+ 107 009e 4E4B     		ldr	r3, .L16+52
+ 108 00a0 5B68     		ldr	r3, [r3, #4]
+ 109 00a2 4D4A     		ldr	r2, .L16+52
+ 110 00a4 43F00F03 		orr	r3, r3, #15
+ 111 00a8 5360     		str	r3, [r2, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 3
+
+
+ 112 00aa 77E0     		b	.L15
+ 113              	.L3:
+ 114 00ac 7B68     		ldr	r3, [r7, #4]
+ 115 00ae 3E4A     		ldr	r2, .L16+4
+ 116 00b0 9342     		cmp	r3, r2
+ 117 00b2 06D1     		bne	.L5
+ 118 00b4 484B     		ldr	r3, .L16+52
+ 119 00b6 5B68     		ldr	r3, [r3, #4]
+ 120 00b8 474A     		ldr	r2, .L16+52
+ 121 00ba 43F0F003 		orr	r3, r3, #240
+ 122 00be 5360     		str	r3, [r2, #4]
+ 123 00c0 6CE0     		b	.L15
+ 124              	.L5:
+ 125 00c2 7B68     		ldr	r3, [r7, #4]
+ 126 00c4 394A     		ldr	r2, .L16+8
+ 127 00c6 9342     		cmp	r3, r2
+ 128 00c8 06D1     		bne	.L6
+ 129 00ca 434B     		ldr	r3, .L16+52
+ 130 00cc 5B68     		ldr	r3, [r3, #4]
+ 131 00ce 424A     		ldr	r2, .L16+52
+ 132 00d0 43F47063 		orr	r3, r3, #3840
+ 133 00d4 5360     		str	r3, [r2, #4]
+ 134 00d6 61E0     		b	.L15
+ 135              	.L6:
+ 136 00d8 7B68     		ldr	r3, [r7, #4]
+ 137 00da 354A     		ldr	r2, .L16+12
+ 138 00dc 9342     		cmp	r3, r2
+ 139 00de 06D1     		bne	.L7
+ 140 00e0 3D4B     		ldr	r3, .L16+52
+ 141 00e2 5B68     		ldr	r3, [r3, #4]
+ 142 00e4 3C4A     		ldr	r2, .L16+52
+ 143 00e6 43F47043 		orr	r3, r3, #61440
+ 144 00ea 5360     		str	r3, [r2, #4]
+ 145 00ec 56E0     		b	.L15
+ 146              	.L7:
+ 147 00ee 7B68     		ldr	r3, [r7, #4]
+ 148 00f0 304A     		ldr	r2, .L16+16
+ 149 00f2 9342     		cmp	r3, r2
+ 150 00f4 06D1     		bne	.L8
+ 151 00f6 384B     		ldr	r3, .L16+52
+ 152 00f8 5B68     		ldr	r3, [r3, #4]
+ 153 00fa 374A     		ldr	r2, .L16+52
+ 154 00fc 43F47023 		orr	r3, r3, #983040
+ 155 0100 5360     		str	r3, [r2, #4]
+ 156 0102 4BE0     		b	.L15
+ 157              	.L8:
+ 158 0104 7B68     		ldr	r3, [r7, #4]
+ 159 0106 2C4A     		ldr	r2, .L16+20
+ 160 0108 9342     		cmp	r3, r2
+ 161 010a 06D1     		bne	.L9
+ 162 010c 324B     		ldr	r3, .L16+52
+ 163 010e 5B68     		ldr	r3, [r3, #4]
+ 164 0110 314A     		ldr	r2, .L16+52
+ 165 0112 43F47003 		orr	r3, r3, #15728640
+ 166 0116 5360     		str	r3, [r2, #4]
+ 167 0118 40E0     		b	.L15
+ 168              	.L9:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 4
+
+
+ 169 011a 7B68     		ldr	r3, [r7, #4]
+ 170 011c 274A     		ldr	r2, .L16+24
+ 171 011e 9342     		cmp	r3, r2
+ 172 0120 06D1     		bne	.L10
+ 173 0122 2D4B     		ldr	r3, .L16+52
+ 174 0124 5B68     		ldr	r3, [r3, #4]
+ 175 0126 2C4A     		ldr	r2, .L16+52
+ 176 0128 43F07063 		orr	r3, r3, #251658240
+ 177 012c 5360     		str	r3, [r2, #4]
+ 178 012e 35E0     		b	.L15
+ 179              	.L10:
+ 180 0130 7B68     		ldr	r3, [r7, #4]
+ 181 0132 234A     		ldr	r2, .L16+28
+ 182 0134 9342     		cmp	r3, r2
+ 183 0136 06D1     		bne	.L11
+ 184 0138 284B     		ldr	r3, .L16+56
+ 185 013a 5B68     		ldr	r3, [r3, #4]
+ 186 013c 274A     		ldr	r2, .L16+56
+ 187 013e 43F00F03 		orr	r3, r3, #15
+ 188 0142 5360     		str	r3, [r2, #4]
+ 189 0144 2AE0     		b	.L15
+ 190              	.L11:
+ 191 0146 7B68     		ldr	r3, [r7, #4]
+ 192 0148 1E4A     		ldr	r2, .L16+32
+ 193 014a 9342     		cmp	r3, r2
+ 194 014c 06D1     		bne	.L12
+ 195 014e 234B     		ldr	r3, .L16+56
+ 196 0150 5B68     		ldr	r3, [r3, #4]
+ 197 0152 224A     		ldr	r2, .L16+56
+ 198 0154 43F0F003 		orr	r3, r3, #240
+ 199 0158 5360     		str	r3, [r2, #4]
+ 200 015a 1FE0     		b	.L15
+ 201              	.L12:
+ 202 015c 7B68     		ldr	r3, [r7, #4]
+ 203 015e 1A4A     		ldr	r2, .L16+36
+ 204 0160 9342     		cmp	r3, r2
+ 205 0162 06D1     		bne	.L13
+ 206 0164 1D4B     		ldr	r3, .L16+56
+ 207 0166 5B68     		ldr	r3, [r3, #4]
+ 208 0168 1C4A     		ldr	r2, .L16+56
+ 209 016a 43F47063 		orr	r3, r3, #3840
+ 210 016e 5360     		str	r3, [r2, #4]
+ 211 0170 14E0     		b	.L15
+ 212              	.L13:
+ 213 0172 7B68     		ldr	r3, [r7, #4]
+ 214 0174 154A     		ldr	r2, .L16+40
+ 215 0176 9342     		cmp	r3, r2
+ 216 0178 06D1     		bne	.L14
+ 217 017a 184B     		ldr	r3, .L16+56
+ 218 017c 5B68     		ldr	r3, [r3, #4]
+ 219 017e 174A     		ldr	r2, .L16+56
+ 220 0180 43F47043 		orr	r3, r3, #61440
+ 221 0184 5360     		str	r3, [r2, #4]
+ 222 0186 09E0     		b	.L15
+ 223              	.L14:
+ 224 0188 7B68     		ldr	r3, [r7, #4]
+ 225 018a 114A     		ldr	r2, .L16+44
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 5
+
+
+ 226 018c 9342     		cmp	r3, r2
+ 227 018e 05D1     		bne	.L15
+ 228 0190 124B     		ldr	r3, .L16+56
+ 229 0192 5B68     		ldr	r3, [r3, #4]
+ 230 0194 114A     		ldr	r2, .L16+56
+ 231 0196 43F47023 		orr	r3, r3, #983040
+ 232 019a 5360     		str	r3, [r2, #4]
+ 233              	.L15:
+ 234 019c 00BF     		nop
+ 235 019e 0837     		adds	r7, r7, #8
+ 236 01a0 BD46     		mov	sp, r7
+ 237              		@ sp needed
+ 238 01a2 80BD     		pop	{r7, pc}
+ 239              	.L17:
+ 240              		.align	2
+ 241              	.L16:
+ 242 01a4 08000240 		.word	1073872904
+ 243 01a8 1C000240 		.word	1073872924
+ 244 01ac 30000240 		.word	1073872944
+ 245 01b0 44000240 		.word	1073872964
+ 246 01b4 58000240 		.word	1073872984
+ 247 01b8 6C000240 		.word	1073873004
+ 248 01bc 80000240 		.word	1073873024
+ 249 01c0 08040240 		.word	1073873928
+ 250 01c4 1C040240 		.word	1073873948
+ 251 01c8 30040240 		.word	1073873968
+ 252 01cc 44040240 		.word	1073873988
+ 253 01d0 58040240 		.word	1073874008
+ 254 01d4 00000000 		.word	.LC0
+ 255 01d8 00000240 		.word	1073872896
+ 256 01dc 00040240 		.word	1073873920
+ 258              		.section	.text.DMA_Init,"ax",%progbits
+ 259              		.align	1
+ 260              		.global	DMA_Init
+ 261              		.syntax unified
+ 262              		.thumb
+ 263              		.thumb_func
+ 265              	DMA_Init:
+ 266              		@ args = 0, pretend = 0, frame = 16
+ 267              		@ frame_needed = 1, uses_anonymous_args = 0
+ 268 0000 80B5     		push	{r7, lr}
+ 269 0002 84B0     		sub	sp, sp, #16
+ 270 0004 00AF     		add	r7, sp, #0
+ 271 0006 7860     		str	r0, [r7, #4]
+ 272 0008 3960     		str	r1, [r7]
+ 273 000a 0023     		movs	r3, #0
+ 274 000c FB60     		str	r3, [r7, #12]
+ 275 000e 7B68     		ldr	r3, [r7, #4]
+ 276 0010 764A     		ldr	r2, .L30
+ 277 0012 9342     		cmp	r3, r2
+ 278 0014 2FD0     		beq	.L19
+ 279 0016 7B68     		ldr	r3, [r7, #4]
+ 280 0018 754A     		ldr	r2, .L30+4
+ 281 001a 9342     		cmp	r3, r2
+ 282 001c 2BD0     		beq	.L19
+ 283 001e 7B68     		ldr	r3, [r7, #4]
+ 284 0020 744A     		ldr	r2, .L30+8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 6
+
+
+ 285 0022 9342     		cmp	r3, r2
+ 286 0024 27D0     		beq	.L19
+ 287 0026 7B68     		ldr	r3, [r7, #4]
+ 288 0028 734A     		ldr	r2, .L30+12
+ 289 002a 9342     		cmp	r3, r2
+ 290 002c 23D0     		beq	.L19
+ 291 002e 7B68     		ldr	r3, [r7, #4]
+ 292 0030 724A     		ldr	r2, .L30+16
+ 293 0032 9342     		cmp	r3, r2
+ 294 0034 1FD0     		beq	.L19
+ 295 0036 7B68     		ldr	r3, [r7, #4]
+ 296 0038 714A     		ldr	r2, .L30+20
+ 297 003a 9342     		cmp	r3, r2
+ 298 003c 1BD0     		beq	.L19
+ 299 003e 7B68     		ldr	r3, [r7, #4]
+ 300 0040 704A     		ldr	r2, .L30+24
+ 301 0042 9342     		cmp	r3, r2
+ 302 0044 17D0     		beq	.L19
+ 303 0046 7B68     		ldr	r3, [r7, #4]
+ 304 0048 6F4A     		ldr	r2, .L30+28
+ 305 004a 9342     		cmp	r3, r2
+ 306 004c 13D0     		beq	.L19
+ 307 004e 7B68     		ldr	r3, [r7, #4]
+ 308 0050 6E4A     		ldr	r2, .L30+32
+ 309 0052 9342     		cmp	r3, r2
+ 310 0054 0FD0     		beq	.L19
+ 311 0056 7B68     		ldr	r3, [r7, #4]
+ 312 0058 6D4A     		ldr	r2, .L30+36
+ 313 005a 9342     		cmp	r3, r2
+ 314 005c 0BD0     		beq	.L19
+ 315 005e 7B68     		ldr	r3, [r7, #4]
+ 316 0060 6C4A     		ldr	r2, .L30+40
+ 317 0062 9342     		cmp	r3, r2
+ 318 0064 07D0     		beq	.L19
+ 319 0066 7B68     		ldr	r3, [r7, #4]
+ 320 0068 6B4A     		ldr	r2, .L30+44
+ 321 006a 9342     		cmp	r3, r2
+ 322 006c 03D0     		beq	.L19
+ 323 006e CE21     		movs	r1, #206
+ 324 0070 6A48     		ldr	r0, .L30+48
+ 325 0072 FFF7FEFF 		bl	assert_failed
+ 326              	.L19:
+ 327 0076 3B68     		ldr	r3, [r7]
+ 328 0078 9B68     		ldr	r3, [r3, #8]
+ 329 007a 102B     		cmp	r3, #16
+ 330 007c 07D0     		beq	.L20
+ 331 007e 3B68     		ldr	r3, [r7]
+ 332 0080 9B68     		ldr	r3, [r3, #8]
+ 333 0082 002B     		cmp	r3, #0
+ 334 0084 03D0     		beq	.L20
+ 335 0086 CF21     		movs	r1, #207
+ 336 0088 6448     		ldr	r0, .L30+48
+ 337 008a FFF7FEFF 		bl	assert_failed
+ 338              	.L20:
+ 339 008e 3B68     		ldr	r3, [r7]
+ 340 0090 DB68     		ldr	r3, [r3, #12]
+ 341 0092 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 7
+
+
+ 342 0094 04D0     		beq	.L21
+ 343 0096 3B68     		ldr	r3, [r7]
+ 344 0098 DB68     		ldr	r3, [r3, #12]
+ 345 009a B3F5803F 		cmp	r3, #65536
+ 346 009e 03D3     		bcc	.L22
+ 347              	.L21:
+ 348 00a0 D021     		movs	r1, #208
+ 349 00a2 5E48     		ldr	r0, .L30+48
+ 350 00a4 FFF7FEFF 		bl	assert_failed
+ 351              	.L22:
+ 352 00a8 3B68     		ldr	r3, [r7]
+ 353 00aa 1B69     		ldr	r3, [r3, #16]
+ 354 00ac 402B     		cmp	r3, #64
+ 355 00ae 07D0     		beq	.L23
+ 356 00b0 3B68     		ldr	r3, [r7]
+ 357 00b2 1B69     		ldr	r3, [r3, #16]
+ 358 00b4 002B     		cmp	r3, #0
+ 359 00b6 03D0     		beq	.L23
+ 360 00b8 D121     		movs	r1, #209
+ 361 00ba 5848     		ldr	r0, .L30+48
+ 362 00bc FFF7FEFF 		bl	assert_failed
+ 363              	.L23:
+ 364 00c0 3B68     		ldr	r3, [r7]
+ 365 00c2 5B69     		ldr	r3, [r3, #20]
+ 366 00c4 802B     		cmp	r3, #128
+ 367 00c6 07D0     		beq	.L24
+ 368 00c8 3B68     		ldr	r3, [r7]
+ 369 00ca 5B69     		ldr	r3, [r3, #20]
+ 370 00cc 002B     		cmp	r3, #0
+ 371 00ce 03D0     		beq	.L24
+ 372 00d0 D221     		movs	r1, #210
+ 373 00d2 5248     		ldr	r0, .L30+48
+ 374 00d4 FFF7FEFF 		bl	assert_failed
+ 375              	.L24:
+ 376 00d8 3B68     		ldr	r3, [r7]
+ 377 00da 9B69     		ldr	r3, [r3, #24]
+ 378 00dc 002B     		cmp	r3, #0
+ 379 00de 0DD0     		beq	.L25
+ 380 00e0 3B68     		ldr	r3, [r7]
+ 381 00e2 9B69     		ldr	r3, [r3, #24]
+ 382 00e4 B3F5807F 		cmp	r3, #256
+ 383 00e8 08D0     		beq	.L25
+ 384 00ea 3B68     		ldr	r3, [r7]
+ 385 00ec 9B69     		ldr	r3, [r3, #24]
+ 386 00ee B3F5007F 		cmp	r3, #512
+ 387 00f2 03D0     		beq	.L25
+ 388 00f4 D321     		movs	r1, #211
+ 389 00f6 4948     		ldr	r0, .L30+48
+ 390 00f8 FFF7FEFF 		bl	assert_failed
+ 391              	.L25:
+ 392 00fc 3B68     		ldr	r3, [r7]
+ 393 00fe DB69     		ldr	r3, [r3, #28]
+ 394 0100 002B     		cmp	r3, #0
+ 395 0102 0DD0     		beq	.L26
+ 396 0104 3B68     		ldr	r3, [r7]
+ 397 0106 DB69     		ldr	r3, [r3, #28]
+ 398 0108 B3F5806F 		cmp	r3, #1024
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 8
+
+
+ 399 010c 08D0     		beq	.L26
+ 400 010e 3B68     		ldr	r3, [r7]
+ 401 0110 DB69     		ldr	r3, [r3, #28]
+ 402 0112 B3F5006F 		cmp	r3, #2048
+ 403 0116 03D0     		beq	.L26
+ 404 0118 D421     		movs	r1, #212
+ 405 011a 4048     		ldr	r0, .L30+48
+ 406 011c FFF7FEFF 		bl	assert_failed
+ 407              	.L26:
+ 408 0120 3B68     		ldr	r3, [r7]
+ 409 0122 1B6A     		ldr	r3, [r3, #32]
+ 410 0124 202B     		cmp	r3, #32
+ 411 0126 07D0     		beq	.L27
+ 412 0128 3B68     		ldr	r3, [r7]
+ 413 012a 1B6A     		ldr	r3, [r3, #32]
+ 414 012c 002B     		cmp	r3, #0
+ 415 012e 03D0     		beq	.L27
+ 416 0130 D521     		movs	r1, #213
+ 417 0132 3A48     		ldr	r0, .L30+48
+ 418 0134 FFF7FEFF 		bl	assert_failed
+ 419              	.L27:
+ 420 0138 3B68     		ldr	r3, [r7]
+ 421 013a 5B6A     		ldr	r3, [r3, #36]
+ 422 013c B3F5405F 		cmp	r3, #12288
+ 423 0140 11D0     		beq	.L28
+ 424 0142 3B68     		ldr	r3, [r7]
+ 425 0144 5B6A     		ldr	r3, [r3, #36]
+ 426 0146 B3F5005F 		cmp	r3, #8192
+ 427 014a 0CD0     		beq	.L28
+ 428 014c 3B68     		ldr	r3, [r7]
+ 429 014e 5B6A     		ldr	r3, [r3, #36]
+ 430 0150 B3F5805F 		cmp	r3, #4096
+ 431 0154 07D0     		beq	.L28
+ 432 0156 3B68     		ldr	r3, [r7]
+ 433 0158 5B6A     		ldr	r3, [r3, #36]
+ 434 015a 002B     		cmp	r3, #0
+ 435 015c 03D0     		beq	.L28
+ 436 015e D621     		movs	r1, #214
+ 437 0160 2E48     		ldr	r0, .L30+48
+ 438 0162 FFF7FEFF 		bl	assert_failed
+ 439              	.L28:
+ 440 0166 3B68     		ldr	r3, [r7]
+ 441 0168 9B6A     		ldr	r3, [r3, #40]
+ 442 016a B3F5804F 		cmp	r3, #16384
+ 443 016e 07D0     		beq	.L29
+ 444 0170 3B68     		ldr	r3, [r7]
+ 445 0172 9B6A     		ldr	r3, [r3, #40]
+ 446 0174 002B     		cmp	r3, #0
+ 447 0176 03D0     		beq	.L29
+ 448 0178 D721     		movs	r1, #215
+ 449 017a 2848     		ldr	r0, .L30+48
+ 450 017c FFF7FEFF 		bl	assert_failed
+ 451              	.L29:
+ 452 0180 7B68     		ldr	r3, [r7, #4]
+ 453 0182 1B68     		ldr	r3, [r3]
+ 454 0184 FB60     		str	r3, [r7, #12]
+ 455 0186 FB68     		ldr	r3, [r7, #12]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 9
+
+
+ 456 0188 23F4FF43 		bic	r3, r3, #32640
+ 457 018c 23F07003 		bic	r3, r3, #112
+ 458 0190 FB60     		str	r3, [r7, #12]
+ 459 0192 3B68     		ldr	r3, [r7]
+ 460 0194 9A68     		ldr	r2, [r3, #8]
+ 461 0196 3B68     		ldr	r3, [r7]
+ 462 0198 1B6A     		ldr	r3, [r3, #32]
+ 463 019a 1A43     		orrs	r2, r2, r3
+ 464 019c 3B68     		ldr	r3, [r7]
+ 465 019e 1B69     		ldr	r3, [r3, #16]
+ 466 01a0 1A43     		orrs	r2, r2, r3
+ 467 01a2 3B68     		ldr	r3, [r7]
+ 468 01a4 5B69     		ldr	r3, [r3, #20]
+ 469 01a6 1A43     		orrs	r2, r2, r3
+ 470 01a8 3B68     		ldr	r3, [r7]
+ 471 01aa 9B69     		ldr	r3, [r3, #24]
+ 472 01ac 1A43     		orrs	r2, r2, r3
+ 473 01ae 3B68     		ldr	r3, [r7]
+ 474 01b0 DB69     		ldr	r3, [r3, #28]
+ 475 01b2 1A43     		orrs	r2, r2, r3
+ 476 01b4 3B68     		ldr	r3, [r7]
+ 477 01b6 5B6A     		ldr	r3, [r3, #36]
+ 478 01b8 1A43     		orrs	r2, r2, r3
+ 479 01ba 3B68     		ldr	r3, [r7]
+ 480 01bc 9B6A     		ldr	r3, [r3, #40]
+ 481 01be 1343     		orrs	r3, r3, r2
+ 482 01c0 FA68     		ldr	r2, [r7, #12]
+ 483 01c2 1343     		orrs	r3, r3, r2
+ 484 01c4 FB60     		str	r3, [r7, #12]
+ 485 01c6 7B68     		ldr	r3, [r7, #4]
+ 486 01c8 FA68     		ldr	r2, [r7, #12]
+ 487 01ca 1A60     		str	r2, [r3]
+ 488 01cc 3B68     		ldr	r3, [r7]
+ 489 01ce DA68     		ldr	r2, [r3, #12]
+ 490 01d0 7B68     		ldr	r3, [r7, #4]
+ 491 01d2 5A60     		str	r2, [r3, #4]
+ 492 01d4 3B68     		ldr	r3, [r7]
+ 493 01d6 1A68     		ldr	r2, [r3]
+ 494 01d8 7B68     		ldr	r3, [r7, #4]
+ 495 01da 9A60     		str	r2, [r3, #8]
+ 496 01dc 3B68     		ldr	r3, [r7]
+ 497 01de 5A68     		ldr	r2, [r3, #4]
+ 498 01e0 7B68     		ldr	r3, [r7, #4]
+ 499 01e2 DA60     		str	r2, [r3, #12]
+ 500 01e4 00BF     		nop
+ 501 01e6 1037     		adds	r7, r7, #16
+ 502 01e8 BD46     		mov	sp, r7
+ 503              		@ sp needed
+ 504 01ea 80BD     		pop	{r7, pc}
+ 505              	.L31:
+ 506              		.align	2
+ 507              	.L30:
+ 508 01ec 08000240 		.word	1073872904
+ 509 01f0 1C000240 		.word	1073872924
+ 510 01f4 30000240 		.word	1073872944
+ 511 01f8 44000240 		.word	1073872964
+ 512 01fc 58000240 		.word	1073872984
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 10
+
+
+ 513 0200 6C000240 		.word	1073873004
+ 514 0204 80000240 		.word	1073873024
+ 515 0208 08040240 		.word	1073873928
+ 516 020c 1C040240 		.word	1073873948
+ 517 0210 30040240 		.word	1073873968
+ 518 0214 44040240 		.word	1073873988
+ 519 0218 58040240 		.word	1073874008
+ 520 021c 00000000 		.word	.LC0
+ 522              		.section	.text.DMA_StructInit,"ax",%progbits
+ 523              		.align	1
+ 524              		.global	DMA_StructInit
+ 525              		.syntax unified
+ 526              		.thumb
+ 527              		.thumb_func
+ 529              	DMA_StructInit:
+ 530              		@ args = 0, pretend = 0, frame = 8
+ 531              		@ frame_needed = 1, uses_anonymous_args = 0
+ 532              		@ link register save eliminated.
+ 533 0000 80B4     		push	{r7}
+ 534 0002 83B0     		sub	sp, sp, #12
+ 535 0004 00AF     		add	r7, sp, #0
+ 536 0006 7860     		str	r0, [r7, #4]
+ 537 0008 7B68     		ldr	r3, [r7, #4]
+ 538 000a 0022     		movs	r2, #0
+ 539 000c 1A60     		str	r2, [r3]
+ 540 000e 7B68     		ldr	r3, [r7, #4]
+ 541 0010 0022     		movs	r2, #0
+ 542 0012 5A60     		str	r2, [r3, #4]
+ 543 0014 7B68     		ldr	r3, [r7, #4]
+ 544 0016 0022     		movs	r2, #0
+ 545 0018 9A60     		str	r2, [r3, #8]
+ 546 001a 7B68     		ldr	r3, [r7, #4]
+ 547 001c 0022     		movs	r2, #0
+ 548 001e DA60     		str	r2, [r3, #12]
+ 549 0020 7B68     		ldr	r3, [r7, #4]
+ 550 0022 0022     		movs	r2, #0
+ 551 0024 1A61     		str	r2, [r3, #16]
+ 552 0026 7B68     		ldr	r3, [r7, #4]
+ 553 0028 0022     		movs	r2, #0
+ 554 002a 5A61     		str	r2, [r3, #20]
+ 555 002c 7B68     		ldr	r3, [r7, #4]
+ 556 002e 0022     		movs	r2, #0
+ 557 0030 9A61     		str	r2, [r3, #24]
+ 558 0032 7B68     		ldr	r3, [r7, #4]
+ 559 0034 0022     		movs	r2, #0
+ 560 0036 DA61     		str	r2, [r3, #28]
+ 561 0038 7B68     		ldr	r3, [r7, #4]
+ 562 003a 0022     		movs	r2, #0
+ 563 003c 1A62     		str	r2, [r3, #32]
+ 564 003e 7B68     		ldr	r3, [r7, #4]
+ 565 0040 0022     		movs	r2, #0
+ 566 0042 5A62     		str	r2, [r3, #36]
+ 567 0044 7B68     		ldr	r3, [r7, #4]
+ 568 0046 0022     		movs	r2, #0
+ 569 0048 9A62     		str	r2, [r3, #40]
+ 570 004a 00BF     		nop
+ 571 004c 0C37     		adds	r7, r7, #12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 11
+
+
+ 572 004e BD46     		mov	sp, r7
+ 573              		@ sp needed
+ 574 0050 80BC     		pop	{r7}
+ 575 0052 7047     		bx	lr
+ 577              		.section	.text.DMA_Cmd,"ax",%progbits
+ 578              		.align	1
+ 579              		.global	DMA_Cmd
+ 580              		.syntax unified
+ 581              		.thumb
+ 582              		.thumb_func
+ 584              	DMA_Cmd:
+ 585              		@ args = 0, pretend = 0, frame = 8
+ 586              		@ frame_needed = 1, uses_anonymous_args = 0
+ 587 0000 80B5     		push	{r7, lr}
+ 588 0002 82B0     		sub	sp, sp, #8
+ 589 0004 00AF     		add	r7, sp, #0
+ 590 0006 7860     		str	r0, [r7, #4]
+ 591 0008 0B46     		mov	r3, r1
+ 592 000a FB70     		strb	r3, [r7, #3]
+ 593 000c 7B68     		ldr	r3, [r7, #4]
+ 594 000e 2A4A     		ldr	r2, .L39
+ 595 0010 9342     		cmp	r3, r2
+ 596 0012 30D0     		beq	.L34
+ 597 0014 7B68     		ldr	r3, [r7, #4]
+ 598 0016 294A     		ldr	r2, .L39+4
+ 599 0018 9342     		cmp	r3, r2
+ 600 001a 2CD0     		beq	.L34
+ 601 001c 7B68     		ldr	r3, [r7, #4]
+ 602 001e 284A     		ldr	r2, .L39+8
+ 603 0020 9342     		cmp	r3, r2
+ 604 0022 28D0     		beq	.L34
+ 605 0024 7B68     		ldr	r3, [r7, #4]
+ 606 0026 274A     		ldr	r2, .L39+12
+ 607 0028 9342     		cmp	r3, r2
+ 608 002a 24D0     		beq	.L34
+ 609 002c 7B68     		ldr	r3, [r7, #4]
+ 610 002e 264A     		ldr	r2, .L39+16
+ 611 0030 9342     		cmp	r3, r2
+ 612 0032 20D0     		beq	.L34
+ 613 0034 7B68     		ldr	r3, [r7, #4]
+ 614 0036 254A     		ldr	r2, .L39+20
+ 615 0038 9342     		cmp	r3, r2
+ 616 003a 1CD0     		beq	.L34
+ 617 003c 7B68     		ldr	r3, [r7, #4]
+ 618 003e 244A     		ldr	r2, .L39+24
+ 619 0040 9342     		cmp	r3, r2
+ 620 0042 18D0     		beq	.L34
+ 621 0044 7B68     		ldr	r3, [r7, #4]
+ 622 0046 234A     		ldr	r2, .L39+28
+ 623 0048 9342     		cmp	r3, r2
+ 624 004a 14D0     		beq	.L34
+ 625 004c 7B68     		ldr	r3, [r7, #4]
+ 626 004e 224A     		ldr	r2, .L39+32
+ 627 0050 9342     		cmp	r3, r2
+ 628 0052 10D0     		beq	.L34
+ 629 0054 7B68     		ldr	r3, [r7, #4]
+ 630 0056 214A     		ldr	r2, .L39+36
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 12
+
+
+ 631 0058 9342     		cmp	r3, r2
+ 632 005a 0CD0     		beq	.L34
+ 633 005c 7B68     		ldr	r3, [r7, #4]
+ 634 005e 204A     		ldr	r2, .L39+40
+ 635 0060 9342     		cmp	r3, r2
+ 636 0062 08D0     		beq	.L34
+ 637 0064 7B68     		ldr	r3, [r7, #4]
+ 638 0066 1F4A     		ldr	r2, .L39+44
+ 639 0068 9342     		cmp	r3, r2
+ 640 006a 04D0     		beq	.L34
+ 641 006c 4FF49471 		mov	r1, #296
+ 642 0070 1D48     		ldr	r0, .L39+48
+ 643 0072 FFF7FEFF 		bl	assert_failed
+ 644              	.L34:
+ 645 0076 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 646 0078 002B     		cmp	r3, #0
+ 647 007a 07D0     		beq	.L35
+ 648 007c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 649 007e 012B     		cmp	r3, #1
+ 650 0080 04D0     		beq	.L35
+ 651 0082 40F22911 		movw	r1, #297
+ 652 0086 1848     		ldr	r0, .L39+48
+ 653 0088 FFF7FEFF 		bl	assert_failed
+ 654              	.L35:
+ 655 008c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 656 008e 002B     		cmp	r3, #0
+ 657 0090 06D0     		beq	.L36
+ 658 0092 7B68     		ldr	r3, [r7, #4]
+ 659 0094 1B68     		ldr	r3, [r3]
+ 660 0096 43F00102 		orr	r2, r3, #1
+ 661 009a 7B68     		ldr	r3, [r7, #4]
+ 662 009c 1A60     		str	r2, [r3]
+ 663 009e 06E0     		b	.L38
+ 664              	.L36:
+ 665 00a0 7B68     		ldr	r3, [r7, #4]
+ 666 00a2 1A68     		ldr	r2, [r3]
+ 667 00a4 4FF6FE73 		movw	r3, #65534
+ 668 00a8 1340     		ands	r3, r3, r2
+ 669 00aa 7A68     		ldr	r2, [r7, #4]
+ 670 00ac 1360     		str	r3, [r2]
+ 671              	.L38:
+ 672 00ae 00BF     		nop
+ 673 00b0 0837     		adds	r7, r7, #8
+ 674 00b2 BD46     		mov	sp, r7
+ 675              		@ sp needed
+ 676 00b4 80BD     		pop	{r7, pc}
+ 677              	.L40:
+ 678 00b6 00BF     		.align	2
+ 679              	.L39:
+ 680 00b8 08000240 		.word	1073872904
+ 681 00bc 1C000240 		.word	1073872924
+ 682 00c0 30000240 		.word	1073872944
+ 683 00c4 44000240 		.word	1073872964
+ 684 00c8 58000240 		.word	1073872984
+ 685 00cc 6C000240 		.word	1073873004
+ 686 00d0 80000240 		.word	1073873024
+ 687 00d4 08040240 		.word	1073873928
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 13
+
+
+ 688 00d8 1C040240 		.word	1073873948
+ 689 00dc 30040240 		.word	1073873968
+ 690 00e0 44040240 		.word	1073873988
+ 691 00e4 58040240 		.word	1073874008
+ 692 00e8 00000000 		.word	.LC0
+ 694              		.section	.text.DMA_ITConfig,"ax",%progbits
+ 695              		.align	1
+ 696              		.global	DMA_ITConfig
+ 697              		.syntax unified
+ 698              		.thumb
+ 699              		.thumb_func
+ 701              	DMA_ITConfig:
+ 702              		@ args = 0, pretend = 0, frame = 16
+ 703              		@ frame_needed = 1, uses_anonymous_args = 0
+ 704 0000 80B5     		push	{r7, lr}
+ 705 0002 84B0     		sub	sp, sp, #16
+ 706 0004 00AF     		add	r7, sp, #0
+ 707 0006 F860     		str	r0, [r7, #12]
+ 708 0008 B960     		str	r1, [r7, #8]
+ 709 000a 1346     		mov	r3, r2
+ 710 000c FB71     		strb	r3, [r7, #7]
+ 711 000e FB68     		ldr	r3, [r7, #12]
+ 712 0010 304A     		ldr	r2, .L49
+ 713 0012 9342     		cmp	r3, r2
+ 714 0014 30D0     		beq	.L42
+ 715 0016 FB68     		ldr	r3, [r7, #12]
+ 716 0018 2F4A     		ldr	r2, .L49+4
+ 717 001a 9342     		cmp	r3, r2
+ 718 001c 2CD0     		beq	.L42
+ 719 001e FB68     		ldr	r3, [r7, #12]
+ 720 0020 2E4A     		ldr	r2, .L49+8
+ 721 0022 9342     		cmp	r3, r2
+ 722 0024 28D0     		beq	.L42
+ 723 0026 FB68     		ldr	r3, [r7, #12]
+ 724 0028 2D4A     		ldr	r2, .L49+12
+ 725 002a 9342     		cmp	r3, r2
+ 726 002c 24D0     		beq	.L42
+ 727 002e FB68     		ldr	r3, [r7, #12]
+ 728 0030 2C4A     		ldr	r2, .L49+16
+ 729 0032 9342     		cmp	r3, r2
+ 730 0034 20D0     		beq	.L42
+ 731 0036 FB68     		ldr	r3, [r7, #12]
+ 732 0038 2B4A     		ldr	r2, .L49+20
+ 733 003a 9342     		cmp	r3, r2
+ 734 003c 1CD0     		beq	.L42
+ 735 003e FB68     		ldr	r3, [r7, #12]
+ 736 0040 2A4A     		ldr	r2, .L49+24
+ 737 0042 9342     		cmp	r3, r2
+ 738 0044 18D0     		beq	.L42
+ 739 0046 FB68     		ldr	r3, [r7, #12]
+ 740 0048 294A     		ldr	r2, .L49+28
+ 741 004a 9342     		cmp	r3, r2
+ 742 004c 14D0     		beq	.L42
+ 743 004e FB68     		ldr	r3, [r7, #12]
+ 744 0050 284A     		ldr	r2, .L49+32
+ 745 0052 9342     		cmp	r3, r2
+ 746 0054 10D0     		beq	.L42
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 14
+
+
+ 747 0056 FB68     		ldr	r3, [r7, #12]
+ 748 0058 274A     		ldr	r2, .L49+36
+ 749 005a 9342     		cmp	r3, r2
+ 750 005c 0CD0     		beq	.L42
+ 751 005e FB68     		ldr	r3, [r7, #12]
+ 752 0060 264A     		ldr	r2, .L49+40
+ 753 0062 9342     		cmp	r3, r2
+ 754 0064 08D0     		beq	.L42
+ 755 0066 FB68     		ldr	r3, [r7, #12]
+ 756 0068 254A     		ldr	r2, .L49+44
+ 757 006a 9342     		cmp	r3, r2
+ 758 006c 04D0     		beq	.L42
+ 759 006e 4FF4A471 		mov	r1, #328
+ 760 0072 2448     		ldr	r0, .L49+48
+ 761 0074 FFF7FEFF 		bl	assert_failed
+ 762              	.L42:
+ 763 0078 BB68     		ldr	r3, [r7, #8]
+ 764 007a 23F00E03 		bic	r3, r3, #14
+ 765 007e 002B     		cmp	r3, #0
+ 766 0080 02D1     		bne	.L43
+ 767 0082 BB68     		ldr	r3, [r7, #8]
+ 768 0084 002B     		cmp	r3, #0
+ 769 0086 04D1     		bne	.L44
+ 770              	.L43:
+ 771 0088 40F24911 		movw	r1, #329
+ 772 008c 1D48     		ldr	r0, .L49+48
+ 773 008e FFF7FEFF 		bl	assert_failed
+ 774              	.L44:
+ 775 0092 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 776 0094 002B     		cmp	r3, #0
+ 777 0096 07D0     		beq	.L45
+ 778 0098 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 779 009a 012B     		cmp	r3, #1
+ 780 009c 04D0     		beq	.L45
+ 781 009e 4FF4A571 		mov	r1, #330
+ 782 00a2 1848     		ldr	r0, .L49+48
+ 783 00a4 FFF7FEFF 		bl	assert_failed
+ 784              	.L45:
+ 785 00a8 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 786 00aa 002B     		cmp	r3, #0
+ 787 00ac 06D0     		beq	.L46
+ 788 00ae FB68     		ldr	r3, [r7, #12]
+ 789 00b0 1A68     		ldr	r2, [r3]
+ 790 00b2 BB68     		ldr	r3, [r7, #8]
+ 791 00b4 1A43     		orrs	r2, r2, r3
+ 792 00b6 FB68     		ldr	r3, [r7, #12]
+ 793 00b8 1A60     		str	r2, [r3]
+ 794 00ba 06E0     		b	.L48
+ 795              	.L46:
+ 796 00bc FB68     		ldr	r3, [r7, #12]
+ 797 00be 1A68     		ldr	r2, [r3]
+ 798 00c0 BB68     		ldr	r3, [r7, #8]
+ 799 00c2 DB43     		mvns	r3, r3
+ 800 00c4 1A40     		ands	r2, r2, r3
+ 801 00c6 FB68     		ldr	r3, [r7, #12]
+ 802 00c8 1A60     		str	r2, [r3]
+ 803              	.L48:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 15
+
+
+ 804 00ca 00BF     		nop
+ 805 00cc 1037     		adds	r7, r7, #16
+ 806 00ce BD46     		mov	sp, r7
+ 807              		@ sp needed
+ 808 00d0 80BD     		pop	{r7, pc}
+ 809              	.L50:
+ 810 00d2 00BF     		.align	2
+ 811              	.L49:
+ 812 00d4 08000240 		.word	1073872904
+ 813 00d8 1C000240 		.word	1073872924
+ 814 00dc 30000240 		.word	1073872944
+ 815 00e0 44000240 		.word	1073872964
+ 816 00e4 58000240 		.word	1073872984
+ 817 00e8 6C000240 		.word	1073873004
+ 818 00ec 80000240 		.word	1073873024
+ 819 00f0 08040240 		.word	1073873928
+ 820 00f4 1C040240 		.word	1073873948
+ 821 00f8 30040240 		.word	1073873968
+ 822 00fc 44040240 		.word	1073873988
+ 823 0100 58040240 		.word	1073874008
+ 824 0104 00000000 		.word	.LC0
+ 826              		.section	.text.DMA_SetCurrDataCounter,"ax",%progbits
+ 827              		.align	1
+ 828              		.global	DMA_SetCurrDataCounter
+ 829              		.syntax unified
+ 830              		.thumb
+ 831              		.thumb_func
+ 833              	DMA_SetCurrDataCounter:
+ 834              		@ args = 0, pretend = 0, frame = 8
+ 835              		@ frame_needed = 1, uses_anonymous_args = 0
+ 836 0000 80B5     		push	{r7, lr}
+ 837 0002 82B0     		sub	sp, sp, #8
+ 838 0004 00AF     		add	r7, sp, #0
+ 839 0006 7860     		str	r0, [r7, #4]
+ 840 0008 0B46     		mov	r3, r1
+ 841 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 842 000c 7B68     		ldr	r3, [r7, #4]
+ 843 000e 1D4A     		ldr	r2, .L53
+ 844 0010 9342     		cmp	r3, r2
+ 845 0012 30D0     		beq	.L52
+ 846 0014 7B68     		ldr	r3, [r7, #4]
+ 847 0016 1C4A     		ldr	r2, .L53+4
+ 848 0018 9342     		cmp	r3, r2
+ 849 001a 2CD0     		beq	.L52
+ 850 001c 7B68     		ldr	r3, [r7, #4]
+ 851 001e 1B4A     		ldr	r2, .L53+8
+ 852 0020 9342     		cmp	r3, r2
+ 853 0022 28D0     		beq	.L52
+ 854 0024 7B68     		ldr	r3, [r7, #4]
+ 855 0026 1A4A     		ldr	r2, .L53+12
+ 856 0028 9342     		cmp	r3, r2
+ 857 002a 24D0     		beq	.L52
+ 858 002c 7B68     		ldr	r3, [r7, #4]
+ 859 002e 194A     		ldr	r2, .L53+16
+ 860 0030 9342     		cmp	r3, r2
+ 861 0032 20D0     		beq	.L52
+ 862 0034 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 16
+
+
+ 863 0036 184A     		ldr	r2, .L53+20
+ 864 0038 9342     		cmp	r3, r2
+ 865 003a 1CD0     		beq	.L52
+ 866 003c 7B68     		ldr	r3, [r7, #4]
+ 867 003e 174A     		ldr	r2, .L53+24
+ 868 0040 9342     		cmp	r3, r2
+ 869 0042 18D0     		beq	.L52
+ 870 0044 7B68     		ldr	r3, [r7, #4]
+ 871 0046 164A     		ldr	r2, .L53+28
+ 872 0048 9342     		cmp	r3, r2
+ 873 004a 14D0     		beq	.L52
+ 874 004c 7B68     		ldr	r3, [r7, #4]
+ 875 004e 154A     		ldr	r2, .L53+32
+ 876 0050 9342     		cmp	r3, r2
+ 877 0052 10D0     		beq	.L52
+ 878 0054 7B68     		ldr	r3, [r7, #4]
+ 879 0056 144A     		ldr	r2, .L53+36
+ 880 0058 9342     		cmp	r3, r2
+ 881 005a 0CD0     		beq	.L52
+ 882 005c 7B68     		ldr	r3, [r7, #4]
+ 883 005e 134A     		ldr	r2, .L53+40
+ 884 0060 9342     		cmp	r3, r2
+ 885 0062 08D0     		beq	.L52
+ 886 0064 7B68     		ldr	r3, [r7, #4]
+ 887 0066 124A     		ldr	r2, .L53+44
+ 888 0068 9342     		cmp	r3, r2
+ 889 006a 04D0     		beq	.L52
+ 890 006c 40F26311 		movw	r1, #355
+ 891 0070 1048     		ldr	r0, .L53+48
+ 892 0072 FFF7FEFF 		bl	assert_failed
+ 893              	.L52:
+ 894 0076 7A88     		ldrh	r2, [r7, #2]
+ 895 0078 7B68     		ldr	r3, [r7, #4]
+ 896 007a 5A60     		str	r2, [r3, #4]
+ 897 007c 00BF     		nop
+ 898 007e 0837     		adds	r7, r7, #8
+ 899 0080 BD46     		mov	sp, r7
+ 900              		@ sp needed
+ 901 0082 80BD     		pop	{r7, pc}
+ 902              	.L54:
+ 903              		.align	2
+ 904              	.L53:
+ 905 0084 08000240 		.word	1073872904
+ 906 0088 1C000240 		.word	1073872924
+ 907 008c 30000240 		.word	1073872944
+ 908 0090 44000240 		.word	1073872964
+ 909 0094 58000240 		.word	1073872984
+ 910 0098 6C000240 		.word	1073873004
+ 911 009c 80000240 		.word	1073873024
+ 912 00a0 08040240 		.word	1073873928
+ 913 00a4 1C040240 		.word	1073873948
+ 914 00a8 30040240 		.word	1073873968
+ 915 00ac 44040240 		.word	1073873988
+ 916 00b0 58040240 		.word	1073874008
+ 917 00b4 00000000 		.word	.LC0
+ 919              		.section	.text.DMA_GetCurrDataCounter,"ax",%progbits
+ 920              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 17
+
+
+ 921              		.global	DMA_GetCurrDataCounter
+ 922              		.syntax unified
+ 923              		.thumb
+ 924              		.thumb_func
+ 926              	DMA_GetCurrDataCounter:
+ 927              		@ args = 0, pretend = 0, frame = 8
+ 928              		@ frame_needed = 1, uses_anonymous_args = 0
+ 929 0000 80B5     		push	{r7, lr}
+ 930 0002 82B0     		sub	sp, sp, #8
+ 931 0004 00AF     		add	r7, sp, #0
+ 932 0006 7860     		str	r0, [r7, #4]
+ 933 0008 7B68     		ldr	r3, [r7, #4]
+ 934 000a 1D4A     		ldr	r2, .L58
+ 935 000c 9342     		cmp	r3, r2
+ 936 000e 30D0     		beq	.L56
+ 937 0010 7B68     		ldr	r3, [r7, #4]
+ 938 0012 1C4A     		ldr	r2, .L58+4
+ 939 0014 9342     		cmp	r3, r2
+ 940 0016 2CD0     		beq	.L56
+ 941 0018 7B68     		ldr	r3, [r7, #4]
+ 942 001a 1B4A     		ldr	r2, .L58+8
+ 943 001c 9342     		cmp	r3, r2
+ 944 001e 28D0     		beq	.L56
+ 945 0020 7B68     		ldr	r3, [r7, #4]
+ 946 0022 1A4A     		ldr	r2, .L58+12
+ 947 0024 9342     		cmp	r3, r2
+ 948 0026 24D0     		beq	.L56
+ 949 0028 7B68     		ldr	r3, [r7, #4]
+ 950 002a 194A     		ldr	r2, .L58+16
+ 951 002c 9342     		cmp	r3, r2
+ 952 002e 20D0     		beq	.L56
+ 953 0030 7B68     		ldr	r3, [r7, #4]
+ 954 0032 184A     		ldr	r2, .L58+20
+ 955 0034 9342     		cmp	r3, r2
+ 956 0036 1CD0     		beq	.L56
+ 957 0038 7B68     		ldr	r3, [r7, #4]
+ 958 003a 174A     		ldr	r2, .L58+24
+ 959 003c 9342     		cmp	r3, r2
+ 960 003e 18D0     		beq	.L56
+ 961 0040 7B68     		ldr	r3, [r7, #4]
+ 962 0042 164A     		ldr	r2, .L58+28
+ 963 0044 9342     		cmp	r3, r2
+ 964 0046 14D0     		beq	.L56
+ 965 0048 7B68     		ldr	r3, [r7, #4]
+ 966 004a 154A     		ldr	r2, .L58+32
+ 967 004c 9342     		cmp	r3, r2
+ 968 004e 10D0     		beq	.L56
+ 969 0050 7B68     		ldr	r3, [r7, #4]
+ 970 0052 144A     		ldr	r2, .L58+36
+ 971 0054 9342     		cmp	r3, r2
+ 972 0056 0CD0     		beq	.L56
+ 973 0058 7B68     		ldr	r3, [r7, #4]
+ 974 005a 134A     		ldr	r2, .L58+40
+ 975 005c 9342     		cmp	r3, r2
+ 976 005e 08D0     		beq	.L56
+ 977 0060 7B68     		ldr	r3, [r7, #4]
+ 978 0062 124A     		ldr	r2, .L58+44
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 18
+
+
+ 979 0064 9342     		cmp	r3, r2
+ 980 0066 04D0     		beq	.L56
+ 981 0068 40F27511 		movw	r1, #373
+ 982 006c 1048     		ldr	r0, .L58+48
+ 983 006e FFF7FEFF 		bl	assert_failed
+ 984              	.L56:
+ 985 0072 7B68     		ldr	r3, [r7, #4]
+ 986 0074 5B68     		ldr	r3, [r3, #4]
+ 987 0076 9BB2     		uxth	r3, r3
+ 988 0078 1846     		mov	r0, r3
+ 989 007a 0837     		adds	r7, r7, #8
+ 990 007c BD46     		mov	sp, r7
+ 991              		@ sp needed
+ 992 007e 80BD     		pop	{r7, pc}
+ 993              	.L59:
+ 994              		.align	2
+ 995              	.L58:
+ 996 0080 08000240 		.word	1073872904
+ 997 0084 1C000240 		.word	1073872924
+ 998 0088 30000240 		.word	1073872944
+ 999 008c 44000240 		.word	1073872964
+ 1000 0090 58000240 		.word	1073872984
+ 1001 0094 6C000240 		.word	1073873004
+ 1002 0098 80000240 		.word	1073873024
+ 1003 009c 08040240 		.word	1073873928
+ 1004 00a0 1C040240 		.word	1073873948
+ 1005 00a4 30040240 		.word	1073873968
+ 1006 00a8 44040240 		.word	1073873988
+ 1007 00ac 58040240 		.word	1073874008
+ 1008 00b0 00000000 		.word	.LC0
+ 1010              		.section	.text.DMA_GetFlagStatus,"ax",%progbits
+ 1011              		.align	1
+ 1012              		.global	DMA_GetFlagStatus
+ 1013              		.syntax unified
+ 1014              		.thumb
+ 1015              		.thumb_func
+ 1017              	DMA_GetFlagStatus:
+ 1018              		@ args = 0, pretend = 0, frame = 16
+ 1019              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1020 0000 80B5     		push	{r7, lr}
+ 1021 0002 84B0     		sub	sp, sp, #16
+ 1022 0004 00AF     		add	r7, sp, #0
+ 1023 0006 7860     		str	r0, [r7, #4]
+ 1024 0008 0023     		movs	r3, #0
+ 1025 000a FB73     		strb	r3, [r7, #15]
+ 1026 000c 0023     		movs	r3, #0
+ 1027 000e BB60     		str	r3, [r7, #8]
+ 1028 0010 7B68     		ldr	r3, [r7, #4]
+ 1029 0012 012B     		cmp	r3, #1
+ 1030 0014 00F0CA80 		beq	.L61
+ 1031 0018 7B68     		ldr	r3, [r7, #4]
+ 1032 001a 022B     		cmp	r3, #2
+ 1033 001c 00F0C680 		beq	.L61
+ 1034 0020 7B68     		ldr	r3, [r7, #4]
+ 1035 0022 042B     		cmp	r3, #4
+ 1036 0024 00F0C280 		beq	.L61
+ 1037 0028 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 19
+
+
+ 1038 002a 082B     		cmp	r3, #8
+ 1039 002c 00F0BE80 		beq	.L61
+ 1040 0030 7B68     		ldr	r3, [r7, #4]
+ 1041 0032 102B     		cmp	r3, #16
+ 1042 0034 00F0BA80 		beq	.L61
+ 1043 0038 7B68     		ldr	r3, [r7, #4]
+ 1044 003a 202B     		cmp	r3, #32
+ 1045 003c 00F0B680 		beq	.L61
+ 1046 0040 7B68     		ldr	r3, [r7, #4]
+ 1047 0042 402B     		cmp	r3, #64
+ 1048 0044 00F0B280 		beq	.L61
+ 1049 0048 7B68     		ldr	r3, [r7, #4]
+ 1050 004a 802B     		cmp	r3, #128
+ 1051 004c 00F0AE80 		beq	.L61
+ 1052 0050 7B68     		ldr	r3, [r7, #4]
+ 1053 0052 B3F5807F 		cmp	r3, #256
+ 1054 0056 00F0A980 		beq	.L61
+ 1055 005a 7B68     		ldr	r3, [r7, #4]
+ 1056 005c B3F5007F 		cmp	r3, #512
+ 1057 0060 00F0A480 		beq	.L61
+ 1058 0064 7B68     		ldr	r3, [r7, #4]
+ 1059 0066 B3F5806F 		cmp	r3, #1024
+ 1060 006a 00F09F80 		beq	.L61
+ 1061 006e 7B68     		ldr	r3, [r7, #4]
+ 1062 0070 B3F5006F 		cmp	r3, #2048
+ 1063 0074 00F09A80 		beq	.L61
+ 1064 0078 7B68     		ldr	r3, [r7, #4]
+ 1065 007a B3F5805F 		cmp	r3, #4096
+ 1066 007e 00F09580 		beq	.L61
+ 1067 0082 7B68     		ldr	r3, [r7, #4]
+ 1068 0084 B3F5005F 		cmp	r3, #8192
+ 1069 0088 00F09080 		beq	.L61
+ 1070 008c 7B68     		ldr	r3, [r7, #4]
+ 1071 008e B3F5804F 		cmp	r3, #16384
+ 1072 0092 00F08B80 		beq	.L61
+ 1073 0096 7B68     		ldr	r3, [r7, #4]
+ 1074 0098 B3F5004F 		cmp	r3, #32768
+ 1075 009c 00F08680 		beq	.L61
+ 1076 00a0 7B68     		ldr	r3, [r7, #4]
+ 1077 00a2 B3F5803F 		cmp	r3, #65536
+ 1078 00a6 00F08180 		beq	.L61
+ 1079 00aa 7B68     		ldr	r3, [r7, #4]
+ 1080 00ac B3F5003F 		cmp	r3, #131072
+ 1081 00b0 7CD0     		beq	.L61
+ 1082 00b2 7B68     		ldr	r3, [r7, #4]
+ 1083 00b4 B3F5802F 		cmp	r3, #262144
+ 1084 00b8 78D0     		beq	.L61
+ 1085 00ba 7B68     		ldr	r3, [r7, #4]
+ 1086 00bc B3F5002F 		cmp	r3, #524288
+ 1087 00c0 74D0     		beq	.L61
+ 1088 00c2 7B68     		ldr	r3, [r7, #4]
+ 1089 00c4 B3F5801F 		cmp	r3, #1048576
+ 1090 00c8 70D0     		beq	.L61
+ 1091 00ca 7B68     		ldr	r3, [r7, #4]
+ 1092 00cc B3F5001F 		cmp	r3, #2097152
+ 1093 00d0 6CD0     		beq	.L61
+ 1094 00d2 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 20
+
+
+ 1095 00d4 B3F5800F 		cmp	r3, #4194304
+ 1096 00d8 68D0     		beq	.L61
+ 1097 00da 7B68     		ldr	r3, [r7, #4]
+ 1098 00dc B3F5000F 		cmp	r3, #8388608
+ 1099 00e0 64D0     		beq	.L61
+ 1100 00e2 7B68     		ldr	r3, [r7, #4]
+ 1101 00e4 B3F1807F 		cmp	r3, #16777216
+ 1102 00e8 60D0     		beq	.L61
+ 1103 00ea 7B68     		ldr	r3, [r7, #4]
+ 1104 00ec B3F1007F 		cmp	r3, #33554432
+ 1105 00f0 5CD0     		beq	.L61
+ 1106 00f2 7B68     		ldr	r3, [r7, #4]
+ 1107 00f4 B3F1806F 		cmp	r3, #67108864
+ 1108 00f8 58D0     		beq	.L61
+ 1109 00fa 7B68     		ldr	r3, [r7, #4]
+ 1110 00fc B3F1006F 		cmp	r3, #134217728
+ 1111 0100 54D0     		beq	.L61
+ 1112 0102 7B68     		ldr	r3, [r7, #4]
+ 1113 0104 374A     		ldr	r2, .L67
+ 1114 0106 9342     		cmp	r3, r2
+ 1115 0108 50D0     		beq	.L61
+ 1116 010a 7B68     		ldr	r3, [r7, #4]
+ 1117 010c 364A     		ldr	r2, .L67+4
+ 1118 010e 9342     		cmp	r3, r2
+ 1119 0110 4CD0     		beq	.L61
+ 1120 0112 7B68     		ldr	r3, [r7, #4]
+ 1121 0114 354A     		ldr	r2, .L67+8
+ 1122 0116 9342     		cmp	r3, r2
+ 1123 0118 48D0     		beq	.L61
+ 1124 011a 7B68     		ldr	r3, [r7, #4]
+ 1125 011c 344A     		ldr	r2, .L67+12
+ 1126 011e 9342     		cmp	r3, r2
+ 1127 0120 44D0     		beq	.L61
+ 1128 0122 7B68     		ldr	r3, [r7, #4]
+ 1129 0124 334A     		ldr	r2, .L67+16
+ 1130 0126 9342     		cmp	r3, r2
+ 1131 0128 40D0     		beq	.L61
+ 1132 012a 7B68     		ldr	r3, [r7, #4]
+ 1133 012c 324A     		ldr	r2, .L67+20
+ 1134 012e 9342     		cmp	r3, r2
+ 1135 0130 3CD0     		beq	.L61
+ 1136 0132 7B68     		ldr	r3, [r7, #4]
+ 1137 0134 314A     		ldr	r2, .L67+24
+ 1138 0136 9342     		cmp	r3, r2
+ 1139 0138 38D0     		beq	.L61
+ 1140 013a 7B68     		ldr	r3, [r7, #4]
+ 1141 013c 304A     		ldr	r2, .L67+28
+ 1142 013e 9342     		cmp	r3, r2
+ 1143 0140 34D0     		beq	.L61
+ 1144 0142 7B68     		ldr	r3, [r7, #4]
+ 1145 0144 2F4A     		ldr	r2, .L67+32
+ 1146 0146 9342     		cmp	r3, r2
+ 1147 0148 30D0     		beq	.L61
+ 1148 014a 7B68     		ldr	r3, [r7, #4]
+ 1149 014c 2E4A     		ldr	r2, .L67+36
+ 1150 014e 9342     		cmp	r3, r2
+ 1151 0150 2CD0     		beq	.L61
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 21
+
+
+ 1152 0152 7B68     		ldr	r3, [r7, #4]
+ 1153 0154 2D4A     		ldr	r2, .L67+40
+ 1154 0156 9342     		cmp	r3, r2
+ 1155 0158 28D0     		beq	.L61
+ 1156 015a 7B68     		ldr	r3, [r7, #4]
+ 1157 015c 2C4A     		ldr	r2, .L67+44
+ 1158 015e 9342     		cmp	r3, r2
+ 1159 0160 24D0     		beq	.L61
+ 1160 0162 7B68     		ldr	r3, [r7, #4]
+ 1161 0164 B3F1102F 		cmp	r3, #268439552
+ 1162 0168 20D0     		beq	.L61
+ 1163 016a 7B68     		ldr	r3, [r7, #4]
+ 1164 016c 294A     		ldr	r2, .L67+48
+ 1165 016e 9342     		cmp	r3, r2
+ 1166 0170 1CD0     		beq	.L61
+ 1167 0172 7B68     		ldr	r3, [r7, #4]
+ 1168 0174 284A     		ldr	r2, .L67+52
+ 1169 0176 9342     		cmp	r3, r2
+ 1170 0178 18D0     		beq	.L61
+ 1171 017a 7B68     		ldr	r3, [r7, #4]
+ 1172 017c 274A     		ldr	r2, .L67+56
+ 1173 017e 9342     		cmp	r3, r2
+ 1174 0180 14D0     		beq	.L61
+ 1175 0182 7B68     		ldr	r3, [r7, #4]
+ 1176 0184 264A     		ldr	r2, .L67+60
+ 1177 0186 9342     		cmp	r3, r2
+ 1178 0188 10D0     		beq	.L61
+ 1179 018a 7B68     		ldr	r3, [r7, #4]
+ 1180 018c 254A     		ldr	r2, .L67+64
+ 1181 018e 9342     		cmp	r3, r2
+ 1182 0190 0CD0     		beq	.L61
+ 1183 0192 7B68     		ldr	r3, [r7, #4]
+ 1184 0194 244A     		ldr	r2, .L67+68
+ 1185 0196 9342     		cmp	r3, r2
+ 1186 0198 08D0     		beq	.L61
+ 1187 019a 7B68     		ldr	r3, [r7, #4]
+ 1188 019c 234A     		ldr	r2, .L67+72
+ 1189 019e 9342     		cmp	r3, r2
+ 1190 01a0 04D0     		beq	.L61
+ 1191 01a2 4FF4DB71 		mov	r1, #438
+ 1192 01a6 2248     		ldr	r0, .L67+76
+ 1193 01a8 FFF7FEFF 		bl	assert_failed
+ 1194              	.L61:
+ 1195 01ac 7B68     		ldr	r3, [r7, #4]
+ 1196 01ae 03F08053 		and	r3, r3, #268435456
+ 1197 01b2 002B     		cmp	r3, #0
+ 1198 01b4 03D0     		beq	.L62
+ 1199 01b6 1F4B     		ldr	r3, .L67+80
+ 1200 01b8 1B68     		ldr	r3, [r3]
+ 1201 01ba BB60     		str	r3, [r7, #8]
+ 1202 01bc 02E0     		b	.L63
+ 1203              	.L62:
+ 1204 01be 1E4B     		ldr	r3, .L67+84
+ 1205 01c0 1B68     		ldr	r3, [r3]
+ 1206 01c2 BB60     		str	r3, [r7, #8]
+ 1207              	.L63:
+ 1208 01c4 BA68     		ldr	r2, [r7, #8]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 22
+
+
+ 1209 01c6 7B68     		ldr	r3, [r7, #4]
+ 1210 01c8 1340     		ands	r3, r3, r2
+ 1211 01ca 002B     		cmp	r3, #0
+ 1212 01cc 02D0     		beq	.L64
+ 1213 01ce 0123     		movs	r3, #1
+ 1214 01d0 FB73     		strb	r3, [r7, #15]
+ 1215 01d2 01E0     		b	.L65
+ 1216              	.L64:
+ 1217 01d4 0023     		movs	r3, #0
+ 1218 01d6 FB73     		strb	r3, [r7, #15]
+ 1219              	.L65:
+ 1220 01d8 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1221 01da 1846     		mov	r0, r3
+ 1222 01dc 1037     		adds	r7, r7, #16
+ 1223 01de BD46     		mov	sp, r7
+ 1224              		@ sp needed
+ 1225 01e0 80BD     		pop	{r7, pc}
+ 1226              	.L68:
+ 1227 01e2 00BF     		.align	2
+ 1228              	.L67:
+ 1229 01e4 01000010 		.word	268435457
+ 1230 01e8 02000010 		.word	268435458
+ 1231 01ec 04000010 		.word	268435460
+ 1232 01f0 08000010 		.word	268435464
+ 1233 01f4 10000010 		.word	268435472
+ 1234 01f8 20000010 		.word	268435488
+ 1235 01fc 40000010 		.word	268435520
+ 1236 0200 80000010 		.word	268435584
+ 1237 0204 00010010 		.word	268435712
+ 1238 0208 00020010 		.word	268435968
+ 1239 020c 00040010 		.word	268436480
+ 1240 0210 00080010 		.word	268437504
+ 1241 0214 00200010 		.word	268443648
+ 1242 0218 00400010 		.word	268451840
+ 1243 021c 00800010 		.word	268468224
+ 1244 0220 00000110 		.word	268500992
+ 1245 0224 00000210 		.word	268566528
+ 1246 0228 00000410 		.word	268697600
+ 1247 022c 00000810 		.word	268959744
+ 1248 0230 00000000 		.word	.LC0
+ 1249 0234 00040240 		.word	1073873920
+ 1250 0238 00000240 		.word	1073872896
+ 1252              		.section	.text.DMA_ClearFlag,"ax",%progbits
+ 1253              		.align	1
+ 1254              		.global	DMA_ClearFlag
+ 1255              		.syntax unified
+ 1256              		.thumb
+ 1257              		.thumb_func
+ 1259              	DMA_ClearFlag:
+ 1260              		@ args = 0, pretend = 0, frame = 8
+ 1261              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1262 0000 80B5     		push	{r7, lr}
+ 1263 0002 82B0     		sub	sp, sp, #8
+ 1264 0004 00AF     		add	r7, sp, #0
+ 1265 0006 7860     		str	r0, [r7, #4]
+ 1266 0008 7B68     		ldr	r3, [r7, #4]
+ 1267 000a B3F1805F 		cmp	r3, #268435456
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 23
+
+
+ 1268 000e 04D3     		bcc	.L70
+ 1269 0010 7A68     		ldr	r2, [r7, #4]
+ 1270 0012 0E4B     		ldr	r3, .L76
+ 1271 0014 1340     		ands	r3, r3, r2
+ 1272 0016 002B     		cmp	r3, #0
+ 1273 0018 02D1     		bne	.L71
+ 1274              	.L70:
+ 1275 001a 7B68     		ldr	r3, [r7, #4]
+ 1276 001c 002B     		cmp	r3, #0
+ 1277 001e 04D1     		bne	.L72
+ 1278              	.L71:
+ 1279 0020 40F20D21 		movw	r1, #525
+ 1280 0024 0A48     		ldr	r0, .L76+4
+ 1281 0026 FFF7FEFF 		bl	assert_failed
+ 1282              	.L72:
+ 1283 002a 7B68     		ldr	r3, [r7, #4]
+ 1284 002c 03F08053 		and	r3, r3, #268435456
+ 1285 0030 002B     		cmp	r3, #0
+ 1286 0032 03D0     		beq	.L73
+ 1287 0034 074A     		ldr	r2, .L76+8
+ 1288 0036 7B68     		ldr	r3, [r7, #4]
+ 1289 0038 5360     		str	r3, [r2, #4]
+ 1290 003a 02E0     		b	.L75
+ 1291              	.L73:
+ 1292 003c 064A     		ldr	r2, .L76+12
+ 1293 003e 7B68     		ldr	r3, [r7, #4]
+ 1294 0040 5360     		str	r3, [r2, #4]
+ 1295              	.L75:
+ 1296 0042 00BF     		nop
+ 1297 0044 0837     		adds	r7, r7, #8
+ 1298 0046 BD46     		mov	sp, r7
+ 1299              		@ sp needed
+ 1300 0048 80BD     		pop	{r7, pc}
+ 1301              	.L77:
+ 1302 004a 00BF     		.align	2
+ 1303              	.L76:
+ 1304 004c 0000F0EF 		.word	-269484032
+ 1305 0050 00000000 		.word	.LC0
+ 1306 0054 00040240 		.word	1073873920
+ 1307 0058 00000240 		.word	1073872896
+ 1309              		.section	.text.DMA_GetITStatus,"ax",%progbits
+ 1310              		.align	1
+ 1311              		.global	DMA_GetITStatus
+ 1312              		.syntax unified
+ 1313              		.thumb
+ 1314              		.thumb_func
+ 1316              	DMA_GetITStatus:
+ 1317              		@ args = 0, pretend = 0, frame = 16
+ 1318              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1319 0000 80B5     		push	{r7, lr}
+ 1320 0002 84B0     		sub	sp, sp, #16
+ 1321 0004 00AF     		add	r7, sp, #0
+ 1322 0006 7860     		str	r0, [r7, #4]
+ 1323 0008 0023     		movs	r3, #0
+ 1324 000a FB73     		strb	r3, [r7, #15]
+ 1325 000c 0023     		movs	r3, #0
+ 1326 000e BB60     		str	r3, [r7, #8]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 24
+
+
+ 1327 0010 7B68     		ldr	r3, [r7, #4]
+ 1328 0012 012B     		cmp	r3, #1
+ 1329 0014 00F0CA80 		beq	.L79
+ 1330 0018 7B68     		ldr	r3, [r7, #4]
+ 1331 001a 022B     		cmp	r3, #2
+ 1332 001c 00F0C680 		beq	.L79
+ 1333 0020 7B68     		ldr	r3, [r7, #4]
+ 1334 0022 042B     		cmp	r3, #4
+ 1335 0024 00F0C280 		beq	.L79
+ 1336 0028 7B68     		ldr	r3, [r7, #4]
+ 1337 002a 082B     		cmp	r3, #8
+ 1338 002c 00F0BE80 		beq	.L79
+ 1339 0030 7B68     		ldr	r3, [r7, #4]
+ 1340 0032 102B     		cmp	r3, #16
+ 1341 0034 00F0BA80 		beq	.L79
+ 1342 0038 7B68     		ldr	r3, [r7, #4]
+ 1343 003a 202B     		cmp	r3, #32
+ 1344 003c 00F0B680 		beq	.L79
+ 1345 0040 7B68     		ldr	r3, [r7, #4]
+ 1346 0042 402B     		cmp	r3, #64
+ 1347 0044 00F0B280 		beq	.L79
+ 1348 0048 7B68     		ldr	r3, [r7, #4]
+ 1349 004a 802B     		cmp	r3, #128
+ 1350 004c 00F0AE80 		beq	.L79
+ 1351 0050 7B68     		ldr	r3, [r7, #4]
+ 1352 0052 B3F5807F 		cmp	r3, #256
+ 1353 0056 00F0A980 		beq	.L79
+ 1354 005a 7B68     		ldr	r3, [r7, #4]
+ 1355 005c B3F5007F 		cmp	r3, #512
+ 1356 0060 00F0A480 		beq	.L79
+ 1357 0064 7B68     		ldr	r3, [r7, #4]
+ 1358 0066 B3F5806F 		cmp	r3, #1024
+ 1359 006a 00F09F80 		beq	.L79
+ 1360 006e 7B68     		ldr	r3, [r7, #4]
+ 1361 0070 B3F5006F 		cmp	r3, #2048
+ 1362 0074 00F09A80 		beq	.L79
+ 1363 0078 7B68     		ldr	r3, [r7, #4]
+ 1364 007a B3F5805F 		cmp	r3, #4096
+ 1365 007e 00F09580 		beq	.L79
+ 1366 0082 7B68     		ldr	r3, [r7, #4]
+ 1367 0084 B3F5005F 		cmp	r3, #8192
+ 1368 0088 00F09080 		beq	.L79
+ 1369 008c 7B68     		ldr	r3, [r7, #4]
+ 1370 008e B3F5804F 		cmp	r3, #16384
+ 1371 0092 00F08B80 		beq	.L79
+ 1372 0096 7B68     		ldr	r3, [r7, #4]
+ 1373 0098 B3F5004F 		cmp	r3, #32768
+ 1374 009c 00F08680 		beq	.L79
+ 1375 00a0 7B68     		ldr	r3, [r7, #4]
+ 1376 00a2 B3F5803F 		cmp	r3, #65536
+ 1377 00a6 00F08180 		beq	.L79
+ 1378 00aa 7B68     		ldr	r3, [r7, #4]
+ 1379 00ac B3F5003F 		cmp	r3, #131072
+ 1380 00b0 7CD0     		beq	.L79
+ 1381 00b2 7B68     		ldr	r3, [r7, #4]
+ 1382 00b4 B3F5802F 		cmp	r3, #262144
+ 1383 00b8 78D0     		beq	.L79
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 25
+
+
+ 1384 00ba 7B68     		ldr	r3, [r7, #4]
+ 1385 00bc B3F5002F 		cmp	r3, #524288
+ 1386 00c0 74D0     		beq	.L79
+ 1387 00c2 7B68     		ldr	r3, [r7, #4]
+ 1388 00c4 B3F5801F 		cmp	r3, #1048576
+ 1389 00c8 70D0     		beq	.L79
+ 1390 00ca 7B68     		ldr	r3, [r7, #4]
+ 1391 00cc B3F5001F 		cmp	r3, #2097152
+ 1392 00d0 6CD0     		beq	.L79
+ 1393 00d2 7B68     		ldr	r3, [r7, #4]
+ 1394 00d4 B3F5800F 		cmp	r3, #4194304
+ 1395 00d8 68D0     		beq	.L79
+ 1396 00da 7B68     		ldr	r3, [r7, #4]
+ 1397 00dc B3F5000F 		cmp	r3, #8388608
+ 1398 00e0 64D0     		beq	.L79
+ 1399 00e2 7B68     		ldr	r3, [r7, #4]
+ 1400 00e4 B3F1807F 		cmp	r3, #16777216
+ 1401 00e8 60D0     		beq	.L79
+ 1402 00ea 7B68     		ldr	r3, [r7, #4]
+ 1403 00ec B3F1007F 		cmp	r3, #33554432
+ 1404 00f0 5CD0     		beq	.L79
+ 1405 00f2 7B68     		ldr	r3, [r7, #4]
+ 1406 00f4 B3F1806F 		cmp	r3, #67108864
+ 1407 00f8 58D0     		beq	.L79
+ 1408 00fa 7B68     		ldr	r3, [r7, #4]
+ 1409 00fc B3F1006F 		cmp	r3, #134217728
+ 1410 0100 54D0     		beq	.L79
+ 1411 0102 7B68     		ldr	r3, [r7, #4]
+ 1412 0104 374A     		ldr	r2, .L85
+ 1413 0106 9342     		cmp	r3, r2
+ 1414 0108 50D0     		beq	.L79
+ 1415 010a 7B68     		ldr	r3, [r7, #4]
+ 1416 010c 364A     		ldr	r2, .L85+4
+ 1417 010e 9342     		cmp	r3, r2
+ 1418 0110 4CD0     		beq	.L79
+ 1419 0112 7B68     		ldr	r3, [r7, #4]
+ 1420 0114 354A     		ldr	r2, .L85+8
+ 1421 0116 9342     		cmp	r3, r2
+ 1422 0118 48D0     		beq	.L79
+ 1423 011a 7B68     		ldr	r3, [r7, #4]
+ 1424 011c 344A     		ldr	r2, .L85+12
+ 1425 011e 9342     		cmp	r3, r2
+ 1426 0120 44D0     		beq	.L79
+ 1427 0122 7B68     		ldr	r3, [r7, #4]
+ 1428 0124 334A     		ldr	r2, .L85+16
+ 1429 0126 9342     		cmp	r3, r2
+ 1430 0128 40D0     		beq	.L79
+ 1431 012a 7B68     		ldr	r3, [r7, #4]
+ 1432 012c 324A     		ldr	r2, .L85+20
+ 1433 012e 9342     		cmp	r3, r2
+ 1434 0130 3CD0     		beq	.L79
+ 1435 0132 7B68     		ldr	r3, [r7, #4]
+ 1436 0134 314A     		ldr	r2, .L85+24
+ 1437 0136 9342     		cmp	r3, r2
+ 1438 0138 38D0     		beq	.L79
+ 1439 013a 7B68     		ldr	r3, [r7, #4]
+ 1440 013c 304A     		ldr	r2, .L85+28
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 26
+
+
+ 1441 013e 9342     		cmp	r3, r2
+ 1442 0140 34D0     		beq	.L79
+ 1443 0142 7B68     		ldr	r3, [r7, #4]
+ 1444 0144 2F4A     		ldr	r2, .L85+32
+ 1445 0146 9342     		cmp	r3, r2
+ 1446 0148 30D0     		beq	.L79
+ 1447 014a 7B68     		ldr	r3, [r7, #4]
+ 1448 014c 2E4A     		ldr	r2, .L85+36
+ 1449 014e 9342     		cmp	r3, r2
+ 1450 0150 2CD0     		beq	.L79
+ 1451 0152 7B68     		ldr	r3, [r7, #4]
+ 1452 0154 2D4A     		ldr	r2, .L85+40
+ 1453 0156 9342     		cmp	r3, r2
+ 1454 0158 28D0     		beq	.L79
+ 1455 015a 7B68     		ldr	r3, [r7, #4]
+ 1456 015c 2C4A     		ldr	r2, .L85+44
+ 1457 015e 9342     		cmp	r3, r2
+ 1458 0160 24D0     		beq	.L79
+ 1459 0162 7B68     		ldr	r3, [r7, #4]
+ 1460 0164 B3F1102F 		cmp	r3, #268439552
+ 1461 0168 20D0     		beq	.L79
+ 1462 016a 7B68     		ldr	r3, [r7, #4]
+ 1463 016c 294A     		ldr	r2, .L85+48
+ 1464 016e 9342     		cmp	r3, r2
+ 1465 0170 1CD0     		beq	.L79
+ 1466 0172 7B68     		ldr	r3, [r7, #4]
+ 1467 0174 284A     		ldr	r2, .L85+52
+ 1468 0176 9342     		cmp	r3, r2
+ 1469 0178 18D0     		beq	.L79
+ 1470 017a 7B68     		ldr	r3, [r7, #4]
+ 1471 017c 274A     		ldr	r2, .L85+56
+ 1472 017e 9342     		cmp	r3, r2
+ 1473 0180 14D0     		beq	.L79
+ 1474 0182 7B68     		ldr	r3, [r7, #4]
+ 1475 0184 264A     		ldr	r2, .L85+60
+ 1476 0186 9342     		cmp	r3, r2
+ 1477 0188 10D0     		beq	.L79
+ 1478 018a 7B68     		ldr	r3, [r7, #4]
+ 1479 018c 254A     		ldr	r2, .L85+64
+ 1480 018e 9342     		cmp	r3, r2
+ 1481 0190 0CD0     		beq	.L79
+ 1482 0192 7B68     		ldr	r3, [r7, #4]
+ 1483 0194 244A     		ldr	r2, .L85+68
+ 1484 0196 9342     		cmp	r3, r2
+ 1485 0198 08D0     		beq	.L79
+ 1486 019a 7B68     		ldr	r3, [r7, #4]
+ 1487 019c 234A     		ldr	r2, .L85+72
+ 1488 019e 9342     		cmp	r3, r2
+ 1489 01a0 04D0     		beq	.L79
+ 1490 01a2 4FF41671 		mov	r1, #600
+ 1491 01a6 2248     		ldr	r0, .L85+76
+ 1492 01a8 FFF7FEFF 		bl	assert_failed
+ 1493              	.L79:
+ 1494 01ac 7B68     		ldr	r3, [r7, #4]
+ 1495 01ae 03F08053 		and	r3, r3, #268435456
+ 1496 01b2 002B     		cmp	r3, #0
+ 1497 01b4 03D0     		beq	.L80
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 27
+
+
+ 1498 01b6 1F4B     		ldr	r3, .L85+80
+ 1499 01b8 1B68     		ldr	r3, [r3]
+ 1500 01ba BB60     		str	r3, [r7, #8]
+ 1501 01bc 02E0     		b	.L81
+ 1502              	.L80:
+ 1503 01be 1E4B     		ldr	r3, .L85+84
+ 1504 01c0 1B68     		ldr	r3, [r3]
+ 1505 01c2 BB60     		str	r3, [r7, #8]
+ 1506              	.L81:
+ 1507 01c4 BA68     		ldr	r2, [r7, #8]
+ 1508 01c6 7B68     		ldr	r3, [r7, #4]
+ 1509 01c8 1340     		ands	r3, r3, r2
+ 1510 01ca 002B     		cmp	r3, #0
+ 1511 01cc 02D0     		beq	.L82
+ 1512 01ce 0123     		movs	r3, #1
+ 1513 01d0 FB73     		strb	r3, [r7, #15]
+ 1514 01d2 01E0     		b	.L83
+ 1515              	.L82:
+ 1516 01d4 0023     		movs	r3, #0
+ 1517 01d6 FB73     		strb	r3, [r7, #15]
+ 1518              	.L83:
+ 1519 01d8 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1520 01da 1846     		mov	r0, r3
+ 1521 01dc 1037     		adds	r7, r7, #16
+ 1522 01de BD46     		mov	sp, r7
+ 1523              		@ sp needed
+ 1524 01e0 80BD     		pop	{r7, pc}
+ 1525              	.L86:
+ 1526 01e2 00BF     		.align	2
+ 1527              	.L85:
+ 1528 01e4 01000010 		.word	268435457
+ 1529 01e8 02000010 		.word	268435458
+ 1530 01ec 04000010 		.word	268435460
+ 1531 01f0 08000010 		.word	268435464
+ 1532 01f4 10000010 		.word	268435472
+ 1533 01f8 20000010 		.word	268435488
+ 1534 01fc 40000010 		.word	268435520
+ 1535 0200 80000010 		.word	268435584
+ 1536 0204 00010010 		.word	268435712
+ 1537 0208 00020010 		.word	268435968
+ 1538 020c 00040010 		.word	268436480
+ 1539 0210 00080010 		.word	268437504
+ 1540 0214 00200010 		.word	268443648
+ 1541 0218 00400010 		.word	268451840
+ 1542 021c 00800010 		.word	268468224
+ 1543 0220 00000110 		.word	268500992
+ 1544 0224 00000210 		.word	268566528
+ 1545 0228 00000410 		.word	268697600
+ 1546 022c 00000810 		.word	268959744
+ 1547 0230 00000000 		.word	.LC0
+ 1548 0234 00040240 		.word	1073873920
+ 1549 0238 00000240 		.word	1073872896
+ 1551              		.section	.text.DMA_ClearITPendingBit,"ax",%progbits
+ 1552              		.align	1
+ 1553              		.global	DMA_ClearITPendingBit
+ 1554              		.syntax unified
+ 1555              		.thumb
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 28
+
+
+ 1556              		.thumb_func
+ 1558              	DMA_ClearITPendingBit:
+ 1559              		@ args = 0, pretend = 0, frame = 8
+ 1560              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1561 0000 80B5     		push	{r7, lr}
+ 1562 0002 82B0     		sub	sp, sp, #8
+ 1563 0004 00AF     		add	r7, sp, #0
+ 1564 0006 7860     		str	r0, [r7, #4]
+ 1565 0008 7B68     		ldr	r3, [r7, #4]
+ 1566 000a B3F1805F 		cmp	r3, #268435456
+ 1567 000e 04D3     		bcc	.L88
+ 1568 0010 7A68     		ldr	r2, [r7, #4]
+ 1569 0012 0E4B     		ldr	r3, .L94
+ 1570 0014 1340     		ands	r3, r3, r2
+ 1571 0016 002B     		cmp	r3, #0
+ 1572 0018 02D1     		bne	.L89
+ 1573              	.L88:
+ 1574 001a 7B68     		ldr	r3, [r7, #4]
+ 1575 001c 002B     		cmp	r3, #0
+ 1576 001e 04D1     		bne	.L90
+ 1577              	.L89:
+ 1578 0020 40F2AE21 		movw	r1, #686
+ 1579 0024 0A48     		ldr	r0, .L94+4
+ 1580 0026 FFF7FEFF 		bl	assert_failed
+ 1581              	.L90:
+ 1582 002a 7B68     		ldr	r3, [r7, #4]
+ 1583 002c 03F08053 		and	r3, r3, #268435456
+ 1584 0030 002B     		cmp	r3, #0
+ 1585 0032 03D0     		beq	.L91
+ 1586 0034 074A     		ldr	r2, .L94+8
+ 1587 0036 7B68     		ldr	r3, [r7, #4]
+ 1588 0038 5360     		str	r3, [r2, #4]
+ 1589 003a 02E0     		b	.L93
+ 1590              	.L91:
+ 1591 003c 064A     		ldr	r2, .L94+12
+ 1592 003e 7B68     		ldr	r3, [r7, #4]
+ 1593 0040 5360     		str	r3, [r2, #4]
+ 1594              	.L93:
+ 1595 0042 00BF     		nop
+ 1596 0044 0837     		adds	r7, r7, #8
+ 1597 0046 BD46     		mov	sp, r7
+ 1598              		@ sp needed
+ 1599 0048 80BD     		pop	{r7, pc}
+ 1600              	.L95:
+ 1601 004a 00BF     		.align	2
+ 1602              	.L94:
+ 1603 004c 0000F0EF 		.word	-269484032
+ 1604 0050 00000000 		.word	.LC0
+ 1605 0054 00040240 		.word	1073873920
+ 1606 0058 00000240 		.word	1073872896
+ 1608              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s 			page 29
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_dma.c
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:20     .text.DMA_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:26     .text.DMA_DeInit:00000000 DMA_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:242    .text.DMA_DeInit:000001a4 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:259    .text.DMA_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:265    .text.DMA_Init:00000000 DMA_Init
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:508    .text.DMA_Init:000001ec $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:523    .text.DMA_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:529    .text.DMA_StructInit:00000000 DMA_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:578    .text.DMA_Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:584    .text.DMA_Cmd:00000000 DMA_Cmd
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:680    .text.DMA_Cmd:000000b8 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:695    .text.DMA_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:701    .text.DMA_ITConfig:00000000 DMA_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:812    .text.DMA_ITConfig:000000d4 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:827    .text.DMA_SetCurrDataCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:833    .text.DMA_SetCurrDataCounter:00000000 DMA_SetCurrDataCounter
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:905    .text.DMA_SetCurrDataCounter:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:920    .text.DMA_GetCurrDataCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:926    .text.DMA_GetCurrDataCounter:00000000 DMA_GetCurrDataCounter
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:996    .text.DMA_GetCurrDataCounter:00000080 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1011   .text.DMA_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1017   .text.DMA_GetFlagStatus:00000000 DMA_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1229   .text.DMA_GetFlagStatus:000001e4 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1253   .text.DMA_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1259   .text.DMA_ClearFlag:00000000 DMA_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1304   .text.DMA_ClearFlag:0000004c $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1310   .text.DMA_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1316   .text.DMA_GetITStatus:00000000 DMA_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1528   .text.DMA_GetITStatus:000001e4 $d
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1552   .text.DMA_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1558   .text.DMA_ClearITPendingBit:00000000 DMA_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccEvGL1F.s:1603   .text.DMA_ClearITPendingBit:0000004c $d
+
+UNDEFINED SYMBOLS
+assert_failed

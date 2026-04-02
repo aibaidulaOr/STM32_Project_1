@@ -1,0 +1,213 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"main.cpp"
+  14              		.text
+  15              		.section	.bss._ZZ4mainE13last_led_time,"aw",%nobits
+  16              		.align	2
+  19              	_ZZ4mainE13last_led_time:
+  20 0000 00000000 		.space	4
+  21              		.section	.rodata
+  22              		.align	2
+  23              	.LC0:
+  24 0000 4400     		.ascii	"D\000"
+  25              		.section	.text.main,"ax",%progbits
+  26              		.align	1
+  27              		.global	main
+  28              		.syntax unified
+  29              		.thumb
+  30              		.thumb_func
+  32              	main:
+  33              		@ args = 0, pretend = 0, frame = 16
+  34              		@ frame_needed = 1, uses_anonymous_args = 0
+  35 0000 80B5     		push	{r7, lr}
+  36 0002 84B0     		sub	sp, sp, #16
+  37 0004 00AF     		add	r7, sp, #0
+  38 0006 FFF7FEFF 		bl	SystemInit
+  39 000a FFF7FEFF 		bl	_Z18SysTick_Timer_Initv
+  40 000e FFF7FEFF 		bl	_Z11USART2_Initv
+  41 0012 FFF7FEFF 		bl	_Z11USART3_Initv
+  42 0016 FFF7FEFF 		bl	_Z21GPIO_Configuration_13v
+  43 001a 4FF4FA73 		mov	r3, #500
+  44 001e BB60     		str	r3, [r7, #8]
+  45 0020 0023     		movs	r3, #0
+  46 0022 FB73     		strb	r3, [r7, #15]
+  47              	.L5:
+  48 0024 FFF7FEFF 		bl	_Z14Get_SysTick_MSv
+  49 0028 7860     		str	r0, [r7, #4]
+  50 002a 164B     		ldr	r3, .L6
+  51 002c 1B68     		ldr	r3, [r3]
+  52 002e 7A68     		ldr	r2, [r7, #4]
+  53 0030 D31A     		subs	r3, r2, r3
+  54 0032 B3F5FA7F 		cmp	r3, #500
+  55 0036 06D3     		bcc	.L2
+  56 0038 124A     		ldr	r2, .L6
+  57 003a 7B68     		ldr	r3, [r7, #4]
+  58 003c 1360     		str	r3, [r2]
+  59 003e FB7B     		ldrb	r3, [r7, #15]
+  60 0040 83F00103 		eor	r3, r3, #1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s 			page 2
+
+
+  61 0044 FB73     		strb	r3, [r7, #15]
+  62              	.L2:
+  63 0046 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+  64 0048 002B     		cmp	r3, #0
+  65 004a 10D0     		beq	.L3
+  66 004c 4FF40051 		mov	r1, #8192
+  67 0050 0D48     		ldr	r0, .L6+4
+  68 0052 FFF7FEFF 		bl	GPIO_SetBits
+  69 0056 4FF40041 		mov	r1, #32768
+  70 005a 0B48     		ldr	r0, .L6+4
+  71 005c FFF7FEFF 		bl	GPIO_ResetBits
+  72 0060 0A48     		ldr	r0, .L6+8
+  73 0062 FFF7FEFF 		bl	_Z17USART2_SendStringPKc
+  74 0066 0948     		ldr	r0, .L6+8
+  75 0068 FFF7FEFF 		bl	_Z17USART3_SendStringPKc
+  76 006c DAE7     		b	.L5
+  77              	.L3:
+  78 006e 4FF40051 		mov	r1, #8192
+  79 0072 0548     		ldr	r0, .L6+4
+  80 0074 FFF7FEFF 		bl	GPIO_ResetBits
+  81 0078 4FF40041 		mov	r1, #32768
+  82 007c 0248     		ldr	r0, .L6+4
+  83 007e FFF7FEFF 		bl	GPIO_SetBits
+  84 0082 CFE7     		b	.L5
+  85              	.L7:
+  86              		.align	2
+  87              	.L6:
+  88 0084 00000000 		.word	_ZZ4mainE13last_led_time
+  89 0088 00100140 		.word	1073811456
+  90 008c 00000000 		.word	.LC0
+  92              		.section	.text._Z21GPIO_Configuration_13v,"ax",%progbits
+  93              		.align	1
+  94              		.global	_Z21GPIO_Configuration_13v
+  95              		.syntax unified
+  96              		.thumb
+  97              		.thumb_func
+  99              	_Z21GPIO_Configuration_13v:
+ 100              		@ args = 0, pretend = 0, frame = 8
+ 101              		@ frame_needed = 1, uses_anonymous_args = 0
+ 102 0000 80B5     		push	{r7, lr}
+ 103 0002 82B0     		sub	sp, sp, #8
+ 104 0004 00AF     		add	r7, sp, #0
+ 105 0006 0121     		movs	r1, #1
+ 106 0008 1020     		movs	r0, #16
+ 107 000a FFF7FEFF 		bl	RCC_APB2PeriphClockCmd
+ 108 000e 0023     		movs	r3, #0
+ 109 0010 7B60     		str	r3, [r7, #4]
+ 110 0012 4FF42043 		mov	r3, #40960
+ 111 0016 BB80     		strh	r3, [r7, #4]	@ movhi
+ 112 0018 1023     		movs	r3, #16
+ 113 001a FB71     		strb	r3, [r7, #7]
+ 114 001c 0223     		movs	r3, #2
+ 115 001e BB71     		strb	r3, [r7, #6]
+ 116 0020 3B1D     		adds	r3, r7, #4
+ 117 0022 1946     		mov	r1, r3
+ 118 0024 0548     		ldr	r0, .L9
+ 119 0026 FFF7FEFF 		bl	GPIO_Init
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s 			page 3
+
+
+ 120 002a 4FF40051 		mov	r1, #8192
+ 121 002e 0348     		ldr	r0, .L9
+ 122 0030 FFF7FEFF 		bl	GPIO_SetBits
+ 123 0034 00BF     		nop
+ 124 0036 0837     		adds	r7, r7, #8
+ 125 0038 BD46     		mov	sp, r7
+ 126              		@ sp needed
+ 127 003a 80BD     		pop	{r7, pc}
+ 128              	.L10:
+ 129              		.align	2
+ 130              	.L9:
+ 131 003c 00100140 		.word	1073811456
+ 133              		.section	.text._Z8delay_msm,"ax",%progbits
+ 134              		.align	1
+ 135              		.global	_Z8delay_msm
+ 136              		.syntax unified
+ 137              		.thumb
+ 138              		.thumb_func
+ 140              	_Z8delay_msm:
+ 141              		@ args = 0, pretend = 0, frame = 16
+ 142              		@ frame_needed = 1, uses_anonymous_args = 0
+ 143              		@ link register save eliminated.
+ 144 0000 80B4     		push	{r7}
+ 145 0002 85B0     		sub	sp, sp, #20
+ 146 0004 00AF     		add	r7, sp, #0
+ 147 0006 7860     		str	r0, [r7, #4]
+ 148 0008 0023     		movs	r3, #0
+ 149 000a FB60     		str	r3, [r7, #12]
+ 150 000c 0DE0     		b	.L12
+ 151              	.L15:
+ 152 000e 0023     		movs	r3, #0
+ 153 0010 BB60     		str	r3, [r7, #8]
+ 154 0012 02E0     		b	.L13
+ 155              	.L14:
+ 156 0014 BB68     		ldr	r3, [r7, #8]
+ 157 0016 0133     		adds	r3, r3, #1
+ 158 0018 BB60     		str	r3, [r7, #8]
+ 159              	.L13:
+ 160 001a BB68     		ldr	r3, [r7, #8]
+ 161 001c 42F20F72 		movw	r2, #9999
+ 162 0020 9342     		cmp	r3, r2
+ 163 0022 F7D9     		bls	.L14
+ 164 0024 FB68     		ldr	r3, [r7, #12]
+ 165 0026 0133     		adds	r3, r3, #1
+ 166 0028 FB60     		str	r3, [r7, #12]
+ 167              	.L12:
+ 168 002a FA68     		ldr	r2, [r7, #12]
+ 169 002c 7B68     		ldr	r3, [r7, #4]
+ 170 002e 9A42     		cmp	r2, r3
+ 171 0030 EDD3     		bcc	.L15
+ 172 0032 00BF     		nop
+ 173 0034 00BF     		nop
+ 174 0036 1437     		adds	r7, r7, #20
+ 175 0038 BD46     		mov	sp, r7
+ 176              		@ sp needed
+ 177 003a 80BC     		pop	{r7}
+ 178 003c 7047     		bx	lr
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s 			page 4
+
+
+ 180              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s 			page 5
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 main.cpp
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:16     .bss._ZZ4mainE13last_led_time:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:19     .bss._ZZ4mainE13last_led_time:00000000 _ZZ4mainE13last_led_time
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:22     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:26     .text.main:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:32     .text.main:00000000 main
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:99     .text._Z21GPIO_Configuration_13v:00000000 _Z21GPIO_Configuration_13v
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:88     .text.main:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:93     .text._Z21GPIO_Configuration_13v:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:131    .text._Z21GPIO_Configuration_13v:0000003c $d
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:134    .text._Z8delay_msm:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccqNFXpL.s:140    .text._Z8delay_msm:00000000 _Z8delay_msm
+
+UNDEFINED SYMBOLS
+SystemInit
+_Z18SysTick_Timer_Initv
+_Z11USART2_Initv
+_Z11USART3_Initv
+_Z14Get_SysTick_MSv
+GPIO_SetBits
+GPIO_ResetBits
+_Z17USART2_SendStringPKc
+_Z17USART3_SendStringPKc
+RCC_APB2PeriphClockCmd
+GPIO_Init

@@ -1,0 +1,337 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"USART3.cpp"
+  14              		.text
+  15              		.section	.text._Z11USART3_Initv,"ax",%progbits
+  16              		.align	1
+  17              		.global	_Z11USART3_Initv
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	_Z11USART3_Initv:
+  23              		@ args = 0, pretend = 0, frame = 24
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25 0000 80B5     		push	{r7, lr}
+  26 0002 86B0     		sub	sp, sp, #24
+  27 0004 00AF     		add	r7, sp, #0
+  28 0006 0023     		movs	r3, #0
+  29 0008 3B61     		str	r3, [r7, #16]
+  30 000a 3B46     		mov	r3, r7
+  31 000c 0022     		movs	r2, #0
+  32 000e 1A60     		str	r2, [r3]
+  33 0010 5A60     		str	r2, [r3, #4]
+  34 0012 9A60     		str	r2, [r3, #8]
+  35 0014 DA60     		str	r2, [r3, #12]
+  36 0016 0021     		movs	r1, #0
+  37 0018 0120     		movs	r0, #1
+  38 001a FFF7FEFF 		bl	RCC_APB1PeriphClockCmd
+  39 001e 0121     		movs	r1, #1
+  40 0020 0120     		movs	r0, #1
+  41 0022 FFF7FEFF 		bl	RCC_APB2PeriphClockCmd
+  42 0026 0121     		movs	r1, #1
+  43 0028 0820     		movs	r0, #8
+  44 002a FFF7FEFF 		bl	RCC_APB2PeriphClockCmd
+  45 002e 0121     		movs	r1, #1
+  46 0030 4FF48020 		mov	r0, #262144
+  47 0034 FFF7FEFF 		bl	RCC_APB1PeriphClockCmd
+  48 0038 4FF48063 		mov	r3, #1024
+  49 003c 3B82     		strh	r3, [r7, #16]	@ movhi
+  50 003e 1823     		movs	r3, #24
+  51 0040 FB74     		strb	r3, [r7, #19]
+  52 0042 0323     		movs	r3, #3
+  53 0044 BB74     		strb	r3, [r7, #18]
+  54 0046 07F11003 		add	r3, r7, #16
+  55 004a 1946     		mov	r1, r3
+  56 004c 1B48     		ldr	r0, .L4
+  57 004e FFF7FEFF 		bl	GPIO_Init
+  58 0052 4FF40063 		mov	r3, #2048
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 2
+
+
+  59 0056 3B82     		strh	r3, [r7, #16]	@ movhi
+  60 0058 0423     		movs	r3, #4
+  61 005a FB74     		strb	r3, [r7, #19]
+  62 005c 07F11003 		add	r3, r7, #16
+  63 0060 1946     		mov	r1, r3
+  64 0062 1648     		ldr	r0, .L4
+  65 0064 FFF7FEFF 		bl	GPIO_Init
+  66 0068 4FF41653 		mov	r3, #9600
+  67 006c 3B60     		str	r3, [r7]
+  68 006e 0023     		movs	r3, #0
+  69 0070 BB80     		strh	r3, [r7, #4]	@ movhi
+  70 0072 0023     		movs	r3, #0
+  71 0074 FB80     		strh	r3, [r7, #6]	@ movhi
+  72 0076 0023     		movs	r3, #0
+  73 0078 3B81     		strh	r3, [r7, #8]	@ movhi
+  74 007a 0023     		movs	r3, #0
+  75 007c BB81     		strh	r3, [r7, #12]	@ movhi
+  76 007e 0C23     		movs	r3, #12
+  77 0080 7B81     		strh	r3, [r7, #10]	@ movhi
+  78 0082 3B46     		mov	r3, r7
+  79 0084 1946     		mov	r1, r3
+  80 0086 0E48     		ldr	r0, .L4+4
+  81 0088 FFF7FEFF 		bl	USART_Init
+  82 008c 0121     		movs	r1, #1
+  83 008e 0C48     		ldr	r0, .L4+4
+  84 0090 FFF7FEFF 		bl	USART_Cmd
+  85 0094 0023     		movs	r3, #0
+  86 0096 7B61     		str	r3, [r7, #20]
+  87 0098 00E0     		b	.L2
+  88              	.L3:
+  89              		.syntax unified
+  90              	@ 44 "APP/src/USART3.cpp" 1
+  91 009a 00BF     		nop
+  92              	@ 0 "" 2
+  93              		.thumb
+  94              		.syntax unified
+  95              	.L2:
+  96 009c 7B69     		ldr	r3, [r7, #20]
+  97 009e 5A1C     		adds	r2, r3, #1
+  98 00a0 7A61     		str	r2, [r7, #20]
+  99 00a2 632B     		cmp	r3, #99
+ 100 00a4 94BF     		ite	ls
+ 101 00a6 0123     		movls	r3, #1
+ 102 00a8 0023     		movhi	r3, #0
+ 103 00aa DBB2     		uxtb	r3, r3
+ 104 00ac 002B     		cmp	r3, #0
+ 105 00ae F4D1     		bne	.L3
+ 106 00b0 00BF     		nop
+ 107 00b2 00BF     		nop
+ 108 00b4 1837     		adds	r7, r7, #24
+ 109 00b6 BD46     		mov	sp, r7
+ 110              		@ sp needed
+ 111 00b8 80BD     		pop	{r7, pc}
+ 112              	.L5:
+ 113 00ba 00BF     		.align	2
+ 114              	.L4:
+ 115 00bc 000C0140 		.word	1073810432
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 3
+
+
+ 116 00c0 00480040 		.word	1073760256
+ 118              		.section	.text._Z15USART3_SendByteh,"ax",%progbits
+ 119              		.align	1
+ 120              		.global	_Z15USART3_SendByteh
+ 121              		.syntax unified
+ 122              		.thumb
+ 123              		.thumb_func
+ 125              	_Z15USART3_SendByteh:
+ 126              		@ args = 0, pretend = 0, frame = 16
+ 127              		@ frame_needed = 1, uses_anonymous_args = 0
+ 128 0000 80B5     		push	{r7, lr}
+ 129 0002 84B0     		sub	sp, sp, #16
+ 130 0004 00AF     		add	r7, sp, #0
+ 131 0006 0346     		mov	r3, r0
+ 132 0008 FB71     		strb	r3, [r7, #7]
+ 133 000a 41F28833 		movw	r3, #5000
+ 134 000e FB60     		str	r3, [r7, #12]
+ 135 0010 06E0     		b	.L7
+ 136              	.L10:
+ 137 0012 FB68     		ldr	r3, [r7, #12]
+ 138 0014 013B     		subs	r3, r3, #1
+ 139 0016 FB60     		str	r3, [r7, #12]
+ 140 0018 FB68     		ldr	r3, [r7, #12]
+ 141 001a 002B     		cmp	r3, #0
+ 142 001c 2AD0     		beq	.L14
+ 143              		.syntax unified
+ 144              	@ 55 "APP/src/USART3.cpp" 1
+ 145 001e 00BF     		nop
+ 146              	@ 0 "" 2
+ 147              		.thumb
+ 148              		.syntax unified
+ 149              	.L7:
+ 150 0020 8021     		movs	r1, #128
+ 151 0022 1748     		ldr	r0, .L16
+ 152 0024 FFF7FEFF 		bl	USART_GetFlagStatus
+ 153 0028 0346     		mov	r3, r0
+ 154 002a 002B     		cmp	r3, #0
+ 155 002c 0CBF     		ite	eq
+ 156 002e 0123     		moveq	r3, #1
+ 157 0030 0023     		movne	r3, #0
+ 158 0032 DBB2     		uxtb	r3, r3
+ 159 0034 002B     		cmp	r3, #0
+ 160 0036 ECD1     		bne	.L10
+ 161 0038 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 162 003a 9BB2     		uxth	r3, r3
+ 163 003c 1946     		mov	r1, r3
+ 164 003e 1048     		ldr	r0, .L16
+ 165 0040 FFF7FEFF 		bl	USART_SendData
+ 166 0044 41F28833 		movw	r3, #5000
+ 167 0048 FB60     		str	r3, [r7, #12]
+ 168 004a 06E0     		b	.L11
+ 169              	.L13:
+ 170 004c FB68     		ldr	r3, [r7, #12]
+ 171 004e 013B     		subs	r3, r3, #1
+ 172 0050 FB60     		str	r3, [r7, #12]
+ 173 0052 FB68     		ldr	r3, [r7, #12]
+ 174 0054 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 4
+
+
+ 175 0056 0FD0     		beq	.L15
+ 176              		.syntax unified
+ 177              	@ 66 "APP/src/USART3.cpp" 1
+ 178 0058 00BF     		nop
+ 179              	@ 0 "" 2
+ 180              		.thumb
+ 181              		.syntax unified
+ 182              	.L11:
+ 183 005a 4021     		movs	r1, #64
+ 184 005c 0848     		ldr	r0, .L16
+ 185 005e FFF7FEFF 		bl	USART_GetFlagStatus
+ 186 0062 0346     		mov	r3, r0
+ 187 0064 002B     		cmp	r3, #0
+ 188 0066 0CBF     		ite	eq
+ 189 0068 0123     		moveq	r3, #1
+ 190 006a 0023     		movne	r3, #0
+ 191 006c DBB2     		uxtb	r3, r3
+ 192 006e 002B     		cmp	r3, #0
+ 193 0070 ECD1     		bne	.L13
+ 194 0072 02E0     		b	.L6
+ 195              	.L14:
+ 196 0074 00BF     		nop
+ 197 0076 00E0     		b	.L6
+ 198              	.L15:
+ 199 0078 00BF     		nop
+ 200              	.L6:
+ 201 007a 1037     		adds	r7, r7, #16
+ 202 007c BD46     		mov	sp, r7
+ 203              		@ sp needed
+ 204 007e 80BD     		pop	{r7, pc}
+ 205              	.L17:
+ 206              		.align	2
+ 207              	.L16:
+ 208 0080 00480040 		.word	1073760256
+ 210              		.section	.text._Z17USART3_SendStringPKc,"ax",%progbits
+ 211              		.align	1
+ 212              		.global	_Z17USART3_SendStringPKc
+ 213              		.syntax unified
+ 214              		.thumb
+ 215              		.thumb_func
+ 217              	_Z17USART3_SendStringPKc:
+ 218              		@ args = 0, pretend = 0, frame = 8
+ 219              		@ frame_needed = 1, uses_anonymous_args = 0
+ 220 0000 80B5     		push	{r7, lr}
+ 221 0002 82B0     		sub	sp, sp, #8
+ 222 0004 00AF     		add	r7, sp, #0
+ 223 0006 7860     		str	r0, [r7, #4]
+ 224 0008 07E0     		b	.L19
+ 225              	.L20:
+ 226 000a 7B68     		ldr	r3, [r7, #4]
+ 227 000c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 228 000e 1846     		mov	r0, r3
+ 229 0010 FFF7FEFF 		bl	_Z15USART3_SendByteh
+ 230 0014 7B68     		ldr	r3, [r7, #4]
+ 231 0016 0133     		adds	r3, r3, #1
+ 232 0018 7B60     		str	r3, [r7, #4]
+ 233              	.L19:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 5
+
+
+ 234 001a 7B68     		ldr	r3, [r7, #4]
+ 235 001c 1B78     		ldrb	r3, [r3]	@ zero_extendqisi2
+ 236 001e 002B     		cmp	r3, #0
+ 237 0020 F3D1     		bne	.L20
+ 238 0022 00BF     		nop
+ 239 0024 00BF     		nop
+ 240 0026 0837     		adds	r7, r7, #8
+ 241 0028 BD46     		mov	sp, r7
+ 242              		@ sp needed
+ 243 002a 80BD     		pop	{r7, pc}
+ 245              		.section	.text._Z18USART3_ReceiveBytem,"ax",%progbits
+ 246              		.align	1
+ 247              		.global	_Z18USART3_ReceiveBytem
+ 248              		.syntax unified
+ 249              		.thumb
+ 250              		.thumb_func
+ 252              	_Z18USART3_ReceiveBytem:
+ 253              		@ args = 0, pretend = 0, frame = 16
+ 254              		@ frame_needed = 1, uses_anonymous_args = 0
+ 255 0000 80B5     		push	{r7, lr}
+ 256 0002 84B0     		sub	sp, sp, #16
+ 257 0004 00AF     		add	r7, sp, #0
+ 258 0006 7860     		str	r0, [r7, #4]
+ 259 0008 0023     		movs	r3, #0
+ 260 000a FB60     		str	r3, [r7, #12]
+ 261 000c 0CE0     		b	.L22
+ 262              	.L24:
+ 263 000e FB68     		ldr	r3, [r7, #12]
+ 264 0010 0133     		adds	r3, r3, #1
+ 265 0012 FB60     		str	r3, [r7, #12]
+ 266 0014 7B68     		ldr	r3, [r7, #4]
+ 267 0016 4FF47A72 		mov	r2, #1000
+ 268 001a 02FB03F3 		mul	r3, r2, r3
+ 269 001e FA68     		ldr	r2, [r7, #12]
+ 270 0020 9A42     		cmp	r2, r3
+ 271 0022 01D9     		bls	.L22
+ 272 0024 FF23     		movs	r3, #255
+ 273 0026 10E0     		b	.L23
+ 274              	.L22:
+ 275 0028 2021     		movs	r1, #32
+ 276 002a 0A48     		ldr	r0, .L25
+ 277 002c FFF7FEFF 		bl	USART_GetFlagStatus
+ 278 0030 0346     		mov	r3, r0
+ 279 0032 002B     		cmp	r3, #0
+ 280 0034 0CBF     		ite	eq
+ 281 0036 0123     		moveq	r3, #1
+ 282 0038 0023     		movne	r3, #0
+ 283 003a DBB2     		uxtb	r3, r3
+ 284 003c 002B     		cmp	r3, #0
+ 285 003e E6D1     		bne	.L24
+ 286 0040 0448     		ldr	r0, .L25
+ 287 0042 FFF7FEFF 		bl	USART_ReceiveData
+ 288 0046 0346     		mov	r3, r0
+ 289 0048 DBB2     		uxtb	r3, r3
+ 290              	.L23:
+ 291 004a 1846     		mov	r0, r3
+ 292 004c 1037     		adds	r7, r7, #16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 6
+
+
+ 293 004e BD46     		mov	sp, r7
+ 294              		@ sp needed
+ 295 0050 80BD     		pop	{r7, pc}
+ 296              	.L26:
+ 297 0052 00BF     		.align	2
+ 298              	.L25:
+ 299 0054 00480040 		.word	1073760256
+ 301              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s 			page 7
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 USART3.cpp
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:16     .text._Z11USART3_Initv:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:22     .text._Z11USART3_Initv:00000000 _Z11USART3_Initv
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:115    .text._Z11USART3_Initv:000000bc $d
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:119    .text._Z15USART3_SendByteh:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:125    .text._Z15USART3_SendByteh:00000000 _Z15USART3_SendByteh
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:208    .text._Z15USART3_SendByteh:00000080 $d
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:211    .text._Z17USART3_SendStringPKc:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:217    .text._Z17USART3_SendStringPKc:00000000 _Z17USART3_SendStringPKc
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:246    .text._Z18USART3_ReceiveBytem:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:252    .text._Z18USART3_ReceiveBytem:00000000 _Z18USART3_ReceiveBytem
+C:\Users\aibai\AppData\Local\Temp\ccyJ1QBD.s:299    .text._Z18USART3_ReceiveBytem:00000054 $d
+
+UNDEFINED SYMBOLS
+RCC_APB1PeriphClockCmd
+RCC_APB2PeriphClockCmd
+GPIO_Init
+USART_Init
+USART_Cmd
+USART_GetFlagStatus
+USART_SendData
+USART_ReceiveData

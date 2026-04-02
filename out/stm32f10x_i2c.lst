@@ -1,0 +1,2890 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_i2c.c"
+  14              		.text
+  15              		.section	.rodata
+  16              		.align	2
+  17              	.LC0:
+  18 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_i2c.c\000"
+  18      6572732F 
+  18      53544D33 
+  18      32463178 
+  18      785F4841 
+  19              		.section	.text.I2C_DeInit,"ax",%progbits
+  20              		.align	1
+  21              		.global	I2C_DeInit
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	I2C_DeInit:
+  27              		@ args = 0, pretend = 0, frame = 8
+  28              		@ frame_needed = 1, uses_anonymous_args = 0
+  29 0000 80B5     		push	{r7, lr}
+  30 0002 82B0     		sub	sp, sp, #8
+  31 0004 00AF     		add	r7, sp, #0
+  32 0006 7860     		str	r0, [r7, #4]
+  33 0008 7B68     		ldr	r3, [r7, #4]
+  34 000a 144A     		ldr	r2, .L6
+  35 000c 9342     		cmp	r3, r2
+  36 000e 07D0     		beq	.L2
+  37 0010 7B68     		ldr	r3, [r7, #4]
+  38 0012 134A     		ldr	r2, .L6+4
+  39 0014 9342     		cmp	r3, r2
+  40 0016 03D0     		beq	.L2
+  41 0018 A421     		movs	r1, #164
+  42 001a 1248     		ldr	r0, .L6+8
+  43 001c FFF7FEFF 		bl	assert_failed
+  44              	.L2:
+  45 0020 7B68     		ldr	r3, [r7, #4]
+  46 0022 0E4A     		ldr	r2, .L6
+  47 0024 9342     		cmp	r3, r2
+  48 0026 0AD1     		bne	.L3
+  49 0028 0121     		movs	r1, #1
+  50 002a 4FF40010 		mov	r0, #2097152
+  51 002e FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  52 0032 0021     		movs	r1, #0
+  53 0034 4FF40010 		mov	r0, #2097152
+  54 0038 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 2
+
+
+  55 003c 09E0     		b	.L5
+  56              	.L3:
+  57 003e 0121     		movs	r1, #1
+  58 0040 4FF48000 		mov	r0, #4194304
+  59 0044 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  60 0048 0021     		movs	r1, #0
+  61 004a 4FF48000 		mov	r0, #4194304
+  62 004e FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  63              	.L5:
+  64 0052 00BF     		nop
+  65 0054 0837     		adds	r7, r7, #8
+  66 0056 BD46     		mov	sp, r7
+  67              		@ sp needed
+  68 0058 80BD     		pop	{r7, pc}
+  69              	.L7:
+  70 005a 00BF     		.align	2
+  71              	.L6:
+  72 005c 00540040 		.word	1073763328
+  73 0060 00580040 		.word	1073764352
+  74 0064 00000000 		.word	.LC0
+  76              		.section	.text.I2C_Init,"ax",%progbits
+  77              		.align	1
+  78              		.global	I2C_Init
+  79              		.syntax unified
+  80              		.thumb
+  81              		.thumb_func
+  83              	I2C_Init:
+  84              		@ args = 0, pretend = 0, frame = 40
+  85              		@ frame_needed = 1, uses_anonymous_args = 0
+  86 0000 80B5     		push	{r7, lr}
+  87 0002 8AB0     		sub	sp, sp, #40
+  88 0004 00AF     		add	r7, sp, #0
+  89 0006 7860     		str	r0, [r7, #4]
+  90 0008 3960     		str	r1, [r7]
+  91 000a 0023     		movs	r3, #0
+  92 000c FB84     		strh	r3, [r7, #38]	@ movhi
+  93 000e 0023     		movs	r3, #0
+  94 0010 7B84     		strh	r3, [r7, #34]	@ movhi
+  95 0012 0423     		movs	r3, #4
+  96 0014 BB84     		strh	r3, [r7, #36]	@ movhi
+  97 0016 854B     		ldr	r3, .L23
+  98 0018 FB61     		str	r3, [r7, #28]
+  99 001a 7B68     		ldr	r3, [r7, #4]
+ 100 001c 844A     		ldr	r2, .L23+4
+ 101 001e 9342     		cmp	r3, r2
+ 102 0020 07D0     		beq	.L9
+ 103 0022 7B68     		ldr	r3, [r7, #4]
+ 104 0024 834A     		ldr	r2, .L23+8
+ 105 0026 9342     		cmp	r3, r2
+ 106 0028 03D0     		beq	.L9
+ 107 002a C521     		movs	r1, #197
+ 108 002c 8248     		ldr	r0, .L23+12
+ 109 002e FFF7FEFF 		bl	assert_failed
+ 110              	.L9:
+ 111 0032 3B68     		ldr	r3, [r7]
+ 112 0034 1B68     		ldr	r3, [r3]
+ 113 0036 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 3
+
+
+ 114 0038 04D0     		beq	.L10
+ 115 003a 3B68     		ldr	r3, [r7]
+ 116 003c 1B68     		ldr	r3, [r3]
+ 117 003e 7F4A     		ldr	r2, .L23+16
+ 118 0040 9342     		cmp	r3, r2
+ 119 0042 03D9     		bls	.L11
+ 120              	.L10:
+ 121 0044 C621     		movs	r1, #198
+ 122 0046 7C48     		ldr	r0, .L23+12
+ 123 0048 FFF7FEFF 		bl	assert_failed
+ 124              	.L11:
+ 125 004c 3B68     		ldr	r3, [r7]
+ 126 004e 9B88     		ldrh	r3, [r3, #4]
+ 127 0050 002B     		cmp	r3, #0
+ 128 0052 0BD0     		beq	.L12
+ 129 0054 3B68     		ldr	r3, [r7]
+ 130 0056 9B88     		ldrh	r3, [r3, #4]
+ 131 0058 022B     		cmp	r3, #2
+ 132 005a 07D0     		beq	.L12
+ 133 005c 3B68     		ldr	r3, [r7]
+ 134 005e 9B88     		ldrh	r3, [r3, #4]
+ 135 0060 0A2B     		cmp	r3, #10
+ 136 0062 03D0     		beq	.L12
+ 137 0064 C721     		movs	r1, #199
+ 138 0066 7448     		ldr	r0, .L23+12
+ 139 0068 FFF7FEFF 		bl	assert_failed
+ 140              	.L12:
+ 141 006c 3B68     		ldr	r3, [r7]
+ 142 006e DB88     		ldrh	r3, [r3, #6]
+ 143 0070 B3F5804F 		cmp	r3, #16384
+ 144 0074 09D0     		beq	.L13
+ 145 0076 3B68     		ldr	r3, [r7]
+ 146 0078 DB88     		ldrh	r3, [r3, #6]
+ 147 007a 4BF6FF72 		movw	r2, #49151
+ 148 007e 9342     		cmp	r3, r2
+ 149 0080 03D0     		beq	.L13
+ 150 0082 C821     		movs	r1, #200
+ 151 0084 6C48     		ldr	r0, .L23+12
+ 152 0086 FFF7FEFF 		bl	assert_failed
+ 153              	.L13:
+ 154 008a 3B68     		ldr	r3, [r7]
+ 155 008c 1B89     		ldrh	r3, [r3, #8]
+ 156 008e B3F5806F 		cmp	r3, #1024
+ 157 0092 03D3     		bcc	.L14
+ 158 0094 C921     		movs	r1, #201
+ 159 0096 6848     		ldr	r0, .L23+12
+ 160 0098 FFF7FEFF 		bl	assert_failed
+ 161              	.L14:
+ 162 009c 3B68     		ldr	r3, [r7]
+ 163 009e 5B89     		ldrh	r3, [r3, #10]
+ 164 00a0 B3F5806F 		cmp	r3, #1024
+ 165 00a4 07D0     		beq	.L15
+ 166 00a6 3B68     		ldr	r3, [r7]
+ 167 00a8 5B89     		ldrh	r3, [r3, #10]
+ 168 00aa 002B     		cmp	r3, #0
+ 169 00ac 03D0     		beq	.L15
+ 170 00ae CA21     		movs	r1, #202
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 4
+
+
+ 171 00b0 6148     		ldr	r0, .L23+12
+ 172 00b2 FFF7FEFF 		bl	assert_failed
+ 173              	.L15:
+ 174 00b6 3B68     		ldr	r3, [r7]
+ 175 00b8 9B89     		ldrh	r3, [r3, #12]
+ 176 00ba B3F5804F 		cmp	r3, #16384
+ 177 00be 08D0     		beq	.L16
+ 178 00c0 3B68     		ldr	r3, [r7]
+ 179 00c2 9B89     		ldrh	r3, [r3, #12]
+ 180 00c4 B3F5404F 		cmp	r3, #49152
+ 181 00c8 03D0     		beq	.L16
+ 182 00ca CB21     		movs	r1, #203
+ 183 00cc 5A48     		ldr	r0, .L23+12
+ 184 00ce FFF7FEFF 		bl	assert_failed
+ 185              	.L16:
+ 186 00d2 7B68     		ldr	r3, [r7, #4]
+ 187 00d4 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 188 00d6 FB84     		strh	r3, [r7, #38]	@ movhi
+ 189 00d8 FB8C     		ldrh	r3, [r7, #38]	@ movhi
+ 190 00da 23F03F03 		bic	r3, r3, #63
+ 191 00de FB84     		strh	r3, [r7, #38]	@ movhi
+ 192 00e0 07F10803 		add	r3, r7, #8
+ 193 00e4 1846     		mov	r0, r3
+ 194 00e6 FFF7FEFF 		bl	RCC_GetClocksFreq
+ 195 00ea 3B69     		ldr	r3, [r7, #16]
+ 196 00ec FB61     		str	r3, [r7, #28]
+ 197 00ee FB69     		ldr	r3, [r7, #28]
+ 198 00f0 534A     		ldr	r2, .L23+20
+ 199 00f2 A2FB0323 		umull	r2, r3, r2, r3
+ 200 00f6 9B0C     		lsrs	r3, r3, #18
+ 201 00f8 7B84     		strh	r3, [r7, #34]	@ movhi
+ 202 00fa FA8C     		ldrh	r2, [r7, #38]	@ movhi
+ 203 00fc 7B8C     		ldrh	r3, [r7, #34]	@ movhi
+ 204 00fe 1343     		orrs	r3, r3, r2
+ 205 0100 FB84     		strh	r3, [r7, #38]	@ movhi
+ 206 0102 7B68     		ldr	r3, [r7, #4]
+ 207 0104 FA8C     		ldrh	r2, [r7, #38]	@ movhi
+ 208 0106 9A80     		strh	r2, [r3, #4]	@ movhi
+ 209 0108 7B68     		ldr	r3, [r7, #4]
+ 210 010a 1B88     		ldrh	r3, [r3]	@ movhi
+ 211 010c 9BB2     		uxth	r3, r3
+ 212 010e 23F00103 		bic	r3, r3, #1
+ 213 0112 9AB2     		uxth	r2, r3
+ 214 0114 7B68     		ldr	r3, [r7, #4]
+ 215 0116 1A80     		strh	r2, [r3]	@ movhi
+ 216 0118 0023     		movs	r3, #0
+ 217 011a FB84     		strh	r3, [r7, #38]	@ movhi
+ 218 011c 3B68     		ldr	r3, [r7]
+ 219 011e 1B68     		ldr	r3, [r3]
+ 220 0120 484A     		ldr	r2, .L23+24
+ 221 0122 9342     		cmp	r3, r2
+ 222 0124 15D8     		bhi	.L17
+ 223 0126 3B68     		ldr	r3, [r7]
+ 224 0128 1B68     		ldr	r3, [r3]
+ 225 012a 5B00     		lsls	r3, r3, #1
+ 226 012c FA69     		ldr	r2, [r7, #28]
+ 227 012e B2FBF3F3 		udiv	r3, r2, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 5
+
+
+ 228 0132 BB84     		strh	r3, [r7, #36]	@ movhi
+ 229 0134 BB8C     		ldrh	r3, [r7, #36]
+ 230 0136 032B     		cmp	r3, #3
+ 231 0138 01D8     		bhi	.L18
+ 232 013a 0423     		movs	r3, #4
+ 233 013c BB84     		strh	r3, [r7, #36]	@ movhi
+ 234              	.L18:
+ 235 013e FA8C     		ldrh	r2, [r7, #38]	@ movhi
+ 236 0140 BB8C     		ldrh	r3, [r7, #36]	@ movhi
+ 237 0142 1343     		orrs	r3, r3, r2
+ 238 0144 FB84     		strh	r3, [r7, #38]	@ movhi
+ 239 0146 7B8C     		ldrh	r3, [r7, #34]	@ movhi
+ 240 0148 0133     		adds	r3, r3, #1
+ 241 014a 9AB2     		uxth	r2, r3
+ 242 014c 7B68     		ldr	r3, [r7, #4]
+ 243 014e 1A84     		strh	r2, [r3, #32]	@ movhi
+ 244 0150 40E0     		b	.L19
+ 245              	.L17:
+ 246 0152 3B68     		ldr	r3, [r7]
+ 247 0154 DB88     		ldrh	r3, [r3, #6]
+ 248 0156 4BF6FF72 		movw	r2, #49151
+ 249 015a 9342     		cmp	r3, r2
+ 250 015c 09D1     		bne	.L20
+ 251 015e 3B68     		ldr	r3, [r7]
+ 252 0160 1A68     		ldr	r2, [r3]
+ 253 0162 1346     		mov	r3, r2
+ 254 0164 5B00     		lsls	r3, r3, #1
+ 255 0166 1344     		add	r3, r3, r2
+ 256 0168 FA69     		ldr	r2, [r7, #28]
+ 257 016a B2FBF3F3 		udiv	r3, r2, r3
+ 258 016e BB84     		strh	r3, [r7, #36]	@ movhi
+ 259 0170 0EE0     		b	.L21
+ 260              	.L20:
+ 261 0172 3B68     		ldr	r3, [r7]
+ 262 0174 1A68     		ldr	r2, [r3]
+ 263 0176 1346     		mov	r3, r2
+ 264 0178 9B00     		lsls	r3, r3, #2
+ 265 017a 1344     		add	r3, r3, r2
+ 266 017c 9A00     		lsls	r2, r3, #2
+ 267 017e 1344     		add	r3, r3, r2
+ 268 0180 FA69     		ldr	r2, [r7, #28]
+ 269 0182 B2FBF3F3 		udiv	r3, r2, r3
+ 270 0186 BB84     		strh	r3, [r7, #36]	@ movhi
+ 271 0188 BB8C     		ldrh	r3, [r7, #36]	@ movhi
+ 272 018a 43F48043 		orr	r3, r3, #16384
+ 273 018e BB84     		strh	r3, [r7, #36]	@ movhi
+ 274              	.L21:
+ 275 0190 BB8C     		ldrh	r3, [r7, #36]
+ 276 0192 C3F30B03 		ubfx	r3, r3, #0, #12
+ 277 0196 002B     		cmp	r3, #0
+ 278 0198 03D1     		bne	.L22
+ 279 019a BB8C     		ldrh	r3, [r7, #36]	@ movhi
+ 280 019c 43F00103 		orr	r3, r3, #1
+ 281 01a0 BB84     		strh	r3, [r7, #36]	@ movhi
+ 282              	.L22:
+ 283 01a2 BA8C     		ldrh	r2, [r7, #36]	@ movhi
+ 284 01a4 FB8C     		ldrh	r3, [r7, #38]	@ movhi
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 6
+
+
+ 285 01a6 1343     		orrs	r3, r3, r2
+ 286 01a8 9BB2     		uxth	r3, r3
+ 287 01aa 6FEA4343 		mvn	r3, r3, lsl #17
+ 288 01ae 6FEA5343 		mvn	r3, r3, lsr #17
+ 289 01b2 FB84     		strh	r3, [r7, #38]	@ movhi
+ 290 01b4 7B8C     		ldrh	r3, [r7, #34]
+ 291 01b6 4FF49672 		mov	r2, #300
+ 292 01ba 02FB03F3 		mul	r3, r2, r3
+ 293 01be 224A     		ldr	r2, .L23+28
+ 294 01c0 82FB0312 		smull	r1, r2, r2, r3
+ 295 01c4 9211     		asrs	r2, r2, #6
+ 296 01c6 DB17     		asrs	r3, r3, #31
+ 297 01c8 D31A     		subs	r3, r2, r3
+ 298 01ca 9BB2     		uxth	r3, r3
+ 299 01cc 0133     		adds	r3, r3, #1
+ 300 01ce 9AB2     		uxth	r2, r3
+ 301 01d0 7B68     		ldr	r3, [r7, #4]
+ 302 01d2 1A84     		strh	r2, [r3, #32]	@ movhi
+ 303              	.L19:
+ 304 01d4 7B68     		ldr	r3, [r7, #4]
+ 305 01d6 FA8C     		ldrh	r2, [r7, #38]	@ movhi
+ 306 01d8 9A83     		strh	r2, [r3, #28]	@ movhi
+ 307 01da 7B68     		ldr	r3, [r7, #4]
+ 308 01dc 1B88     		ldrh	r3, [r3]	@ movhi
+ 309 01de 9BB2     		uxth	r3, r3
+ 310 01e0 43F00103 		orr	r3, r3, #1
+ 311 01e4 9AB2     		uxth	r2, r3
+ 312 01e6 7B68     		ldr	r3, [r7, #4]
+ 313 01e8 1A80     		strh	r2, [r3]	@ movhi
+ 314 01ea 7B68     		ldr	r3, [r7, #4]
+ 315 01ec 1B88     		ldrh	r3, [r3]	@ movhi
+ 316 01ee FB84     		strh	r3, [r7, #38]	@ movhi
+ 317 01f0 FB8C     		ldrh	r3, [r7, #38]	@ movhi
+ 318 01f2 23F48163 		bic	r3, r3, #1032
+ 319 01f6 23F00203 		bic	r3, r3, #2
+ 320 01fa FB84     		strh	r3, [r7, #38]	@ movhi
+ 321 01fc 3B68     		ldr	r3, [r7]
+ 322 01fe 9A88     		ldrh	r2, [r3, #4]
+ 323 0200 3B68     		ldr	r3, [r7]
+ 324 0202 5B89     		ldrh	r3, [r3, #10]
+ 325 0204 1343     		orrs	r3, r3, r2
+ 326 0206 9AB2     		uxth	r2, r3
+ 327 0208 FB8C     		ldrh	r3, [r7, #38]	@ movhi
+ 328 020a 1343     		orrs	r3, r3, r2
+ 329 020c FB84     		strh	r3, [r7, #38]	@ movhi
+ 330 020e 7B68     		ldr	r3, [r7, #4]
+ 331 0210 FA8C     		ldrh	r2, [r7, #38]	@ movhi
+ 332 0212 1A80     		strh	r2, [r3]	@ movhi
+ 333 0214 3B68     		ldr	r3, [r7]
+ 334 0216 9A89     		ldrh	r2, [r3, #12]
+ 335 0218 3B68     		ldr	r3, [r7]
+ 336 021a 1B89     		ldrh	r3, [r3, #8]
+ 337 021c 1343     		orrs	r3, r3, r2
+ 338 021e 9AB2     		uxth	r2, r3
+ 339 0220 7B68     		ldr	r3, [r7, #4]
+ 340 0222 1A81     		strh	r2, [r3, #8]	@ movhi
+ 341 0224 00BF     		nop
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 7
+
+
+ 342 0226 2837     		adds	r7, r7, #40
+ 343 0228 BD46     		mov	sp, r7
+ 344              		@ sp needed
+ 345 022a 80BD     		pop	{r7, pc}
+ 346              	.L24:
+ 347              		.align	2
+ 348              	.L23:
+ 349 022c 00127A00 		.word	8000000
+ 350 0230 00540040 		.word	1073763328
+ 351 0234 00580040 		.word	1073764352
+ 352 0238 00000000 		.word	.LC0
+ 353 023c 801A0600 		.word	400000
+ 354 0240 83DE1B43 		.word	1125899907
+ 355 0244 A0860100 		.word	100000
+ 356 0248 D34D6210 		.word	274877907
+ 358              		.section	.text.I2C_StructInit,"ax",%progbits
+ 359              		.align	1
+ 360              		.global	I2C_StructInit
+ 361              		.syntax unified
+ 362              		.thumb
+ 363              		.thumb_func
+ 365              	I2C_StructInit:
+ 366              		@ args = 0, pretend = 0, frame = 8
+ 367              		@ frame_needed = 1, uses_anonymous_args = 0
+ 368              		@ link register save eliminated.
+ 369 0000 80B4     		push	{r7}
+ 370 0002 83B0     		sub	sp, sp, #12
+ 371 0004 00AF     		add	r7, sp, #0
+ 372 0006 7860     		str	r0, [r7, #4]
+ 373 0008 7B68     		ldr	r3, [r7, #4]
+ 374 000a 41F28832 		movw	r2, #5000
+ 375 000e 1A60     		str	r2, [r3]
+ 376 0010 7B68     		ldr	r3, [r7, #4]
+ 377 0012 0022     		movs	r2, #0
+ 378 0014 9A80     		strh	r2, [r3, #4]	@ movhi
+ 379 0016 7B68     		ldr	r3, [r7, #4]
+ 380 0018 4BF6FF72 		movw	r2, #49151
+ 381 001c DA80     		strh	r2, [r3, #6]	@ movhi
+ 382 001e 7B68     		ldr	r3, [r7, #4]
+ 383 0020 0022     		movs	r2, #0
+ 384 0022 1A81     		strh	r2, [r3, #8]	@ movhi
+ 385 0024 7B68     		ldr	r3, [r7, #4]
+ 386 0026 0022     		movs	r2, #0
+ 387 0028 5A81     		strh	r2, [r3, #10]	@ movhi
+ 388 002a 7B68     		ldr	r3, [r7, #4]
+ 389 002c 4FF48042 		mov	r2, #16384
+ 390 0030 9A81     		strh	r2, [r3, #12]	@ movhi
+ 391 0032 00BF     		nop
+ 392 0034 0C37     		adds	r7, r7, #12
+ 393 0036 BD46     		mov	sp, r7
+ 394              		@ sp needed
+ 395 0038 80BC     		pop	{r7}
+ 396 003a 7047     		bx	lr
+ 398              		.section	.text.I2C_Cmd,"ax",%progbits
+ 399              		.align	1
+ 400              		.global	I2C_Cmd
+ 401              		.syntax unified
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 8
+
+
+ 402              		.thumb
+ 403              		.thumb_func
+ 405              	I2C_Cmd:
+ 406              		@ args = 0, pretend = 0, frame = 8
+ 407              		@ frame_needed = 1, uses_anonymous_args = 0
+ 408 0000 80B5     		push	{r7, lr}
+ 409 0002 82B0     		sub	sp, sp, #8
+ 410 0004 00AF     		add	r7, sp, #0
+ 411 0006 7860     		str	r0, [r7, #4]
+ 412 0008 0B46     		mov	r3, r1
+ 413 000a FB70     		strb	r3, [r7, #3]
+ 414 000c 7B68     		ldr	r3, [r7, #4]
+ 415 000e 174A     		ldr	r2, .L32
+ 416 0010 9342     		cmp	r3, r2
+ 417 0012 08D0     		beq	.L27
+ 418 0014 7B68     		ldr	r3, [r7, #4]
+ 419 0016 164A     		ldr	r2, .L32+4
+ 420 0018 9342     		cmp	r3, r2
+ 421 001a 04D0     		beq	.L27
+ 422 001c 4FF4A271 		mov	r1, #324
+ 423 0020 1448     		ldr	r0, .L32+8
+ 424 0022 FFF7FEFF 		bl	assert_failed
+ 425              	.L27:
+ 426 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 427 0028 002B     		cmp	r3, #0
+ 428 002a 07D0     		beq	.L28
+ 429 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 430 002e 012B     		cmp	r3, #1
+ 431 0030 04D0     		beq	.L28
+ 432 0032 40F24511 		movw	r1, #325
+ 433 0036 0F48     		ldr	r0, .L32+8
+ 434 0038 FFF7FEFF 		bl	assert_failed
+ 435              	.L28:
+ 436 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 437 003e 002B     		cmp	r3, #0
+ 438 0040 08D0     		beq	.L29
+ 439 0042 7B68     		ldr	r3, [r7, #4]
+ 440 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 441 0046 9BB2     		uxth	r3, r3
+ 442 0048 43F00103 		orr	r3, r3, #1
+ 443 004c 9AB2     		uxth	r2, r3
+ 444 004e 7B68     		ldr	r3, [r7, #4]
+ 445 0050 1A80     		strh	r2, [r3]	@ movhi
+ 446 0052 07E0     		b	.L31
+ 447              	.L29:
+ 448 0054 7B68     		ldr	r3, [r7, #4]
+ 449 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 450 0058 9BB2     		uxth	r3, r3
+ 451 005a 23F00103 		bic	r3, r3, #1
+ 452 005e 9AB2     		uxth	r2, r3
+ 453 0060 7B68     		ldr	r3, [r7, #4]
+ 454 0062 1A80     		strh	r2, [r3]	@ movhi
+ 455              	.L31:
+ 456 0064 00BF     		nop
+ 457 0066 0837     		adds	r7, r7, #8
+ 458 0068 BD46     		mov	sp, r7
+ 459              		@ sp needed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 9
+
+
+ 460 006a 80BD     		pop	{r7, pc}
+ 461              	.L33:
+ 462              		.align	2
+ 463              	.L32:
+ 464 006c 00540040 		.word	1073763328
+ 465 0070 00580040 		.word	1073764352
+ 466 0074 00000000 		.word	.LC0
+ 468              		.section	.text.I2C_DMACmd,"ax",%progbits
+ 469              		.align	1
+ 470              		.global	I2C_DMACmd
+ 471              		.syntax unified
+ 472              		.thumb
+ 473              		.thumb_func
+ 475              	I2C_DMACmd:
+ 476              		@ args = 0, pretend = 0, frame = 8
+ 477              		@ frame_needed = 1, uses_anonymous_args = 0
+ 478 0000 80B5     		push	{r7, lr}
+ 479 0002 82B0     		sub	sp, sp, #8
+ 480 0004 00AF     		add	r7, sp, #0
+ 481 0006 7860     		str	r0, [r7, #4]
+ 482 0008 0B46     		mov	r3, r1
+ 483 000a FB70     		strb	r3, [r7, #3]
+ 484 000c 7B68     		ldr	r3, [r7, #4]
+ 485 000e 174A     		ldr	r2, .L40
+ 486 0010 9342     		cmp	r3, r2
+ 487 0012 08D0     		beq	.L35
+ 488 0014 7B68     		ldr	r3, [r7, #4]
+ 489 0016 164A     		ldr	r2, .L40+4
+ 490 0018 9342     		cmp	r3, r2
+ 491 001a 04D0     		beq	.L35
+ 492 001c 4FF4AE71 		mov	r1, #348
+ 493 0020 1448     		ldr	r0, .L40+8
+ 494 0022 FFF7FEFF 		bl	assert_failed
+ 495              	.L35:
+ 496 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 497 0028 002B     		cmp	r3, #0
+ 498 002a 07D0     		beq	.L36
+ 499 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 500 002e 012B     		cmp	r3, #1
+ 501 0030 04D0     		beq	.L36
+ 502 0032 40F25D11 		movw	r1, #349
+ 503 0036 0F48     		ldr	r0, .L40+8
+ 504 0038 FFF7FEFF 		bl	assert_failed
+ 505              	.L36:
+ 506 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 507 003e 002B     		cmp	r3, #0
+ 508 0040 08D0     		beq	.L37
+ 509 0042 7B68     		ldr	r3, [r7, #4]
+ 510 0044 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 511 0046 9BB2     		uxth	r3, r3
+ 512 0048 43F40063 		orr	r3, r3, #2048
+ 513 004c 9AB2     		uxth	r2, r3
+ 514 004e 7B68     		ldr	r3, [r7, #4]
+ 515 0050 9A80     		strh	r2, [r3, #4]	@ movhi
+ 516 0052 07E0     		b	.L39
+ 517              	.L37:
+ 518 0054 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 10
+
+
+ 519 0056 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 520 0058 9BB2     		uxth	r3, r3
+ 521 005a 23F40063 		bic	r3, r3, #2048
+ 522 005e 9AB2     		uxth	r2, r3
+ 523 0060 7B68     		ldr	r3, [r7, #4]
+ 524 0062 9A80     		strh	r2, [r3, #4]	@ movhi
+ 525              	.L39:
+ 526 0064 00BF     		nop
+ 527 0066 0837     		adds	r7, r7, #8
+ 528 0068 BD46     		mov	sp, r7
+ 529              		@ sp needed
+ 530 006a 80BD     		pop	{r7, pc}
+ 531              	.L41:
+ 532              		.align	2
+ 533              	.L40:
+ 534 006c 00540040 		.word	1073763328
+ 535 0070 00580040 		.word	1073764352
+ 536 0074 00000000 		.word	.LC0
+ 538              		.section	.text.I2C_DMALastTransferCmd,"ax",%progbits
+ 539              		.align	1
+ 540              		.global	I2C_DMALastTransferCmd
+ 541              		.syntax unified
+ 542              		.thumb
+ 543              		.thumb_func
+ 545              	I2C_DMALastTransferCmd:
+ 546              		@ args = 0, pretend = 0, frame = 8
+ 547              		@ frame_needed = 1, uses_anonymous_args = 0
+ 548 0000 80B5     		push	{r7, lr}
+ 549 0002 82B0     		sub	sp, sp, #8
+ 550 0004 00AF     		add	r7, sp, #0
+ 551 0006 7860     		str	r0, [r7, #4]
+ 552 0008 0B46     		mov	r3, r1
+ 553 000a FB70     		strb	r3, [r7, #3]
+ 554 000c 7B68     		ldr	r3, [r7, #4]
+ 555 000e 174A     		ldr	r2, .L48
+ 556 0010 9342     		cmp	r3, r2
+ 557 0012 08D0     		beq	.L43
+ 558 0014 7B68     		ldr	r3, [r7, #4]
+ 559 0016 164A     		ldr	r2, .L48+4
+ 560 0018 9342     		cmp	r3, r2
+ 561 001a 04D0     		beq	.L43
+ 562 001c 4FF4BA71 		mov	r1, #372
+ 563 0020 1448     		ldr	r0, .L48+8
+ 564 0022 FFF7FEFF 		bl	assert_failed
+ 565              	.L43:
+ 566 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 567 0028 002B     		cmp	r3, #0
+ 568 002a 07D0     		beq	.L44
+ 569 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 570 002e 012B     		cmp	r3, #1
+ 571 0030 04D0     		beq	.L44
+ 572 0032 40F27511 		movw	r1, #373
+ 573 0036 0F48     		ldr	r0, .L48+8
+ 574 0038 FFF7FEFF 		bl	assert_failed
+ 575              	.L44:
+ 576 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 577 003e 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 11
+
+
+ 578 0040 08D0     		beq	.L45
+ 579 0042 7B68     		ldr	r3, [r7, #4]
+ 580 0044 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 581 0046 9BB2     		uxth	r3, r3
+ 582 0048 43F48053 		orr	r3, r3, #4096
+ 583 004c 9AB2     		uxth	r2, r3
+ 584 004e 7B68     		ldr	r3, [r7, #4]
+ 585 0050 9A80     		strh	r2, [r3, #4]	@ movhi
+ 586 0052 07E0     		b	.L47
+ 587              	.L45:
+ 588 0054 7B68     		ldr	r3, [r7, #4]
+ 589 0056 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 590 0058 9BB2     		uxth	r3, r3
+ 591 005a 23F48053 		bic	r3, r3, #4096
+ 592 005e 9AB2     		uxth	r2, r3
+ 593 0060 7B68     		ldr	r3, [r7, #4]
+ 594 0062 9A80     		strh	r2, [r3, #4]	@ movhi
+ 595              	.L47:
+ 596 0064 00BF     		nop
+ 597 0066 0837     		adds	r7, r7, #8
+ 598 0068 BD46     		mov	sp, r7
+ 599              		@ sp needed
+ 600 006a 80BD     		pop	{r7, pc}
+ 601              	.L49:
+ 602              		.align	2
+ 603              	.L48:
+ 604 006c 00540040 		.word	1073763328
+ 605 0070 00580040 		.word	1073764352
+ 606 0074 00000000 		.word	.LC0
+ 608              		.section	.text.I2C_GenerateSTART,"ax",%progbits
+ 609              		.align	1
+ 610              		.global	I2C_GenerateSTART
+ 611              		.syntax unified
+ 612              		.thumb
+ 613              		.thumb_func
+ 615              	I2C_GenerateSTART:
+ 616              		@ args = 0, pretend = 0, frame = 8
+ 617              		@ frame_needed = 1, uses_anonymous_args = 0
+ 618 0000 80B5     		push	{r7, lr}
+ 619 0002 82B0     		sub	sp, sp, #8
+ 620 0004 00AF     		add	r7, sp, #0
+ 621 0006 7860     		str	r0, [r7, #4]
+ 622 0008 0B46     		mov	r3, r1
+ 623 000a FB70     		strb	r3, [r7, #3]
+ 624 000c 7B68     		ldr	r3, [r7, #4]
+ 625 000e 174A     		ldr	r2, .L56
+ 626 0010 9342     		cmp	r3, r2
+ 627 0012 08D0     		beq	.L51
+ 628 0014 7B68     		ldr	r3, [r7, #4]
+ 629 0016 164A     		ldr	r2, .L56+4
+ 630 0018 9342     		cmp	r3, r2
+ 631 001a 04D0     		beq	.L51
+ 632 001c 4FF4C671 		mov	r1, #396
+ 633 0020 1448     		ldr	r0, .L56+8
+ 634 0022 FFF7FEFF 		bl	assert_failed
+ 635              	.L51:
+ 636 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 12
+
+
+ 637 0028 002B     		cmp	r3, #0
+ 638 002a 07D0     		beq	.L52
+ 639 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 640 002e 012B     		cmp	r3, #1
+ 641 0030 04D0     		beq	.L52
+ 642 0032 40F28D11 		movw	r1, #397
+ 643 0036 0F48     		ldr	r0, .L56+8
+ 644 0038 FFF7FEFF 		bl	assert_failed
+ 645              	.L52:
+ 646 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 647 003e 002B     		cmp	r3, #0
+ 648 0040 08D0     		beq	.L53
+ 649 0042 7B68     		ldr	r3, [r7, #4]
+ 650 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 651 0046 9BB2     		uxth	r3, r3
+ 652 0048 43F48073 		orr	r3, r3, #256
+ 653 004c 9AB2     		uxth	r2, r3
+ 654 004e 7B68     		ldr	r3, [r7, #4]
+ 655 0050 1A80     		strh	r2, [r3]	@ movhi
+ 656 0052 07E0     		b	.L55
+ 657              	.L53:
+ 658 0054 7B68     		ldr	r3, [r7, #4]
+ 659 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 660 0058 9BB2     		uxth	r3, r3
+ 661 005a 23F48073 		bic	r3, r3, #256
+ 662 005e 9AB2     		uxth	r2, r3
+ 663 0060 7B68     		ldr	r3, [r7, #4]
+ 664 0062 1A80     		strh	r2, [r3]	@ movhi
+ 665              	.L55:
+ 666 0064 00BF     		nop
+ 667 0066 0837     		adds	r7, r7, #8
+ 668 0068 BD46     		mov	sp, r7
+ 669              		@ sp needed
+ 670 006a 80BD     		pop	{r7, pc}
+ 671              	.L57:
+ 672              		.align	2
+ 673              	.L56:
+ 674 006c 00540040 		.word	1073763328
+ 675 0070 00580040 		.word	1073764352
+ 676 0074 00000000 		.word	.LC0
+ 678              		.section	.text.I2C_GenerateSTOP,"ax",%progbits
+ 679              		.align	1
+ 680              		.global	I2C_GenerateSTOP
+ 681              		.syntax unified
+ 682              		.thumb
+ 683              		.thumb_func
+ 685              	I2C_GenerateSTOP:
+ 686              		@ args = 0, pretend = 0, frame = 8
+ 687              		@ frame_needed = 1, uses_anonymous_args = 0
+ 688 0000 80B5     		push	{r7, lr}
+ 689 0002 82B0     		sub	sp, sp, #8
+ 690 0004 00AF     		add	r7, sp, #0
+ 691 0006 7860     		str	r0, [r7, #4]
+ 692 0008 0B46     		mov	r3, r1
+ 693 000a FB70     		strb	r3, [r7, #3]
+ 694 000c 7B68     		ldr	r3, [r7, #4]
+ 695 000e 174A     		ldr	r2, .L64
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 13
+
+
+ 696 0010 9342     		cmp	r3, r2
+ 697 0012 08D0     		beq	.L59
+ 698 0014 7B68     		ldr	r3, [r7, #4]
+ 699 0016 164A     		ldr	r2, .L64+4
+ 700 0018 9342     		cmp	r3, r2
+ 701 001a 04D0     		beq	.L59
+ 702 001c 4FF4D271 		mov	r1, #420
+ 703 0020 1448     		ldr	r0, .L64+8
+ 704 0022 FFF7FEFF 		bl	assert_failed
+ 705              	.L59:
+ 706 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 707 0028 002B     		cmp	r3, #0
+ 708 002a 07D0     		beq	.L60
+ 709 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 710 002e 012B     		cmp	r3, #1
+ 711 0030 04D0     		beq	.L60
+ 712 0032 40F2A511 		movw	r1, #421
+ 713 0036 0F48     		ldr	r0, .L64+8
+ 714 0038 FFF7FEFF 		bl	assert_failed
+ 715              	.L60:
+ 716 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 717 003e 002B     		cmp	r3, #0
+ 718 0040 08D0     		beq	.L61
+ 719 0042 7B68     		ldr	r3, [r7, #4]
+ 720 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 721 0046 9BB2     		uxth	r3, r3
+ 722 0048 43F40073 		orr	r3, r3, #512
+ 723 004c 9AB2     		uxth	r2, r3
+ 724 004e 7B68     		ldr	r3, [r7, #4]
+ 725 0050 1A80     		strh	r2, [r3]	@ movhi
+ 726 0052 07E0     		b	.L63
+ 727              	.L61:
+ 728 0054 7B68     		ldr	r3, [r7, #4]
+ 729 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 730 0058 9BB2     		uxth	r3, r3
+ 731 005a 23F40073 		bic	r3, r3, #512
+ 732 005e 9AB2     		uxth	r2, r3
+ 733 0060 7B68     		ldr	r3, [r7, #4]
+ 734 0062 1A80     		strh	r2, [r3]	@ movhi
+ 735              	.L63:
+ 736 0064 00BF     		nop
+ 737 0066 0837     		adds	r7, r7, #8
+ 738 0068 BD46     		mov	sp, r7
+ 739              		@ sp needed
+ 740 006a 80BD     		pop	{r7, pc}
+ 741              	.L65:
+ 742              		.align	2
+ 743              	.L64:
+ 744 006c 00540040 		.word	1073763328
+ 745 0070 00580040 		.word	1073764352
+ 746 0074 00000000 		.word	.LC0
+ 748              		.section	.text.I2C_AcknowledgeConfig,"ax",%progbits
+ 749              		.align	1
+ 750              		.global	I2C_AcknowledgeConfig
+ 751              		.syntax unified
+ 752              		.thumb
+ 753              		.thumb_func
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 14
+
+
+ 755              	I2C_AcknowledgeConfig:
+ 756              		@ args = 0, pretend = 0, frame = 8
+ 757              		@ frame_needed = 1, uses_anonymous_args = 0
+ 758 0000 80B5     		push	{r7, lr}
+ 759 0002 82B0     		sub	sp, sp, #8
+ 760 0004 00AF     		add	r7, sp, #0
+ 761 0006 7860     		str	r0, [r7, #4]
+ 762 0008 0B46     		mov	r3, r1
+ 763 000a FB70     		strb	r3, [r7, #3]
+ 764 000c 7B68     		ldr	r3, [r7, #4]
+ 765 000e 174A     		ldr	r2, .L72
+ 766 0010 9342     		cmp	r3, r2
+ 767 0012 08D0     		beq	.L67
+ 768 0014 7B68     		ldr	r3, [r7, #4]
+ 769 0016 164A     		ldr	r2, .L72+4
+ 770 0018 9342     		cmp	r3, r2
+ 771 001a 04D0     		beq	.L67
+ 772 001c 4FF4DE71 		mov	r1, #444
+ 773 0020 1448     		ldr	r0, .L72+8
+ 774 0022 FFF7FEFF 		bl	assert_failed
+ 775              	.L67:
+ 776 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 777 0028 002B     		cmp	r3, #0
+ 778 002a 07D0     		beq	.L68
+ 779 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 780 002e 012B     		cmp	r3, #1
+ 781 0030 04D0     		beq	.L68
+ 782 0032 40F2BD11 		movw	r1, #445
+ 783 0036 0F48     		ldr	r0, .L72+8
+ 784 0038 FFF7FEFF 		bl	assert_failed
+ 785              	.L68:
+ 786 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 787 003e 002B     		cmp	r3, #0
+ 788 0040 08D0     		beq	.L69
+ 789 0042 7B68     		ldr	r3, [r7, #4]
+ 790 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 791 0046 9BB2     		uxth	r3, r3
+ 792 0048 43F48063 		orr	r3, r3, #1024
+ 793 004c 9AB2     		uxth	r2, r3
+ 794 004e 7B68     		ldr	r3, [r7, #4]
+ 795 0050 1A80     		strh	r2, [r3]	@ movhi
+ 796 0052 07E0     		b	.L71
+ 797              	.L69:
+ 798 0054 7B68     		ldr	r3, [r7, #4]
+ 799 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 800 0058 9BB2     		uxth	r3, r3
+ 801 005a 23F48063 		bic	r3, r3, #1024
+ 802 005e 9AB2     		uxth	r2, r3
+ 803 0060 7B68     		ldr	r3, [r7, #4]
+ 804 0062 1A80     		strh	r2, [r3]	@ movhi
+ 805              	.L71:
+ 806 0064 00BF     		nop
+ 807 0066 0837     		adds	r7, r7, #8
+ 808 0068 BD46     		mov	sp, r7
+ 809              		@ sp needed
+ 810 006a 80BD     		pop	{r7, pc}
+ 811              	.L73:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 15
+
+
+ 812              		.align	2
+ 813              	.L72:
+ 814 006c 00540040 		.word	1073763328
+ 815 0070 00580040 		.word	1073764352
+ 816 0074 00000000 		.word	.LC0
+ 818              		.section	.text.I2C_OwnAddress2Config,"ax",%progbits
+ 819              		.align	1
+ 820              		.global	I2C_OwnAddress2Config
+ 821              		.syntax unified
+ 822              		.thumb
+ 823              		.thumb_func
+ 825              	I2C_OwnAddress2Config:
+ 826              		@ args = 0, pretend = 0, frame = 16
+ 827              		@ frame_needed = 1, uses_anonymous_args = 0
+ 828 0000 80B5     		push	{r7, lr}
+ 829 0002 84B0     		sub	sp, sp, #16
+ 830 0004 00AF     		add	r7, sp, #0
+ 831 0006 7860     		str	r0, [r7, #4]
+ 832 0008 0B46     		mov	r3, r1
+ 833 000a FB70     		strb	r3, [r7, #3]
+ 834 000c 0023     		movs	r3, #0
+ 835 000e FB81     		strh	r3, [r7, #14]	@ movhi
+ 836 0010 7B68     		ldr	r3, [r7, #4]
+ 837 0012 124A     		ldr	r2, .L76
+ 838 0014 9342     		cmp	r3, r2
+ 839 0016 08D0     		beq	.L75
+ 840 0018 7B68     		ldr	r3, [r7, #4]
+ 841 001a 114A     		ldr	r2, .L76+4
+ 842 001c 9342     		cmp	r3, r2
+ 843 001e 04D0     		beq	.L75
+ 844 0020 40F2D511 		movw	r1, #469
+ 845 0024 0F48     		ldr	r0, .L76+8
+ 846 0026 FFF7FEFF 		bl	assert_failed
+ 847              	.L75:
+ 848 002a 7B68     		ldr	r3, [r7, #4]
+ 849 002c 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 850 002e FB81     		strh	r3, [r7, #14]	@ movhi
+ 851 0030 FB89     		ldrh	r3, [r7, #14]	@ movhi
+ 852 0032 23F0FE03 		bic	r3, r3, #254
+ 853 0036 FB81     		strh	r3, [r7, #14]	@ movhi
+ 854 0038 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 855 003a 1BB2     		sxth	r3, r3
+ 856 003c 03F0FE03 		and	r3, r3, #254
+ 857 0040 1AB2     		sxth	r2, r3
+ 858 0042 B7F90E30 		ldrsh	r3, [r7, #14]
+ 859 0046 1343     		orrs	r3, r3, r2
+ 860 0048 1BB2     		sxth	r3, r3
+ 861 004a FB81     		strh	r3, [r7, #14]	@ movhi
+ 862 004c 7B68     		ldr	r3, [r7, #4]
+ 863 004e FA89     		ldrh	r2, [r7, #14]	@ movhi
+ 864 0050 9A81     		strh	r2, [r3, #12]	@ movhi
+ 865 0052 00BF     		nop
+ 866 0054 1037     		adds	r7, r7, #16
+ 867 0056 BD46     		mov	sp, r7
+ 868              		@ sp needed
+ 869 0058 80BD     		pop	{r7, pc}
+ 870              	.L77:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 16
+
+
+ 871 005a 00BF     		.align	2
+ 872              	.L76:
+ 873 005c 00540040 		.word	1073763328
+ 874 0060 00580040 		.word	1073764352
+ 875 0064 00000000 		.word	.LC0
+ 877              		.section	.text.I2C_DualAddressCmd,"ax",%progbits
+ 878              		.align	1
+ 879              		.global	I2C_DualAddressCmd
+ 880              		.syntax unified
+ 881              		.thumb
+ 882              		.thumb_func
+ 884              	I2C_DualAddressCmd:
+ 885              		@ args = 0, pretend = 0, frame = 8
+ 886              		@ frame_needed = 1, uses_anonymous_args = 0
+ 887 0000 80B5     		push	{r7, lr}
+ 888 0002 82B0     		sub	sp, sp, #8
+ 889 0004 00AF     		add	r7, sp, #0
+ 890 0006 7860     		str	r0, [r7, #4]
+ 891 0008 0B46     		mov	r3, r1
+ 892 000a FB70     		strb	r3, [r7, #3]
+ 893 000c 7B68     		ldr	r3, [r7, #4]
+ 894 000e 174A     		ldr	r2, .L84
+ 895 0010 9342     		cmp	r3, r2
+ 896 0012 08D0     		beq	.L79
+ 897 0014 7B68     		ldr	r3, [r7, #4]
+ 898 0016 164A     		ldr	r2, .L84+4
+ 899 0018 9342     		cmp	r3, r2
+ 900 001a 04D0     		beq	.L79
+ 901 001c 4FF4F771 		mov	r1, #494
+ 902 0020 1448     		ldr	r0, .L84+8
+ 903 0022 FFF7FEFF 		bl	assert_failed
+ 904              	.L79:
+ 905 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 906 0028 002B     		cmp	r3, #0
+ 907 002a 07D0     		beq	.L80
+ 908 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 909 002e 012B     		cmp	r3, #1
+ 910 0030 04D0     		beq	.L80
+ 911 0032 40F2EF11 		movw	r1, #495
+ 912 0036 0F48     		ldr	r0, .L84+8
+ 913 0038 FFF7FEFF 		bl	assert_failed
+ 914              	.L80:
+ 915 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 916 003e 002B     		cmp	r3, #0
+ 917 0040 08D0     		beq	.L81
+ 918 0042 7B68     		ldr	r3, [r7, #4]
+ 919 0044 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 920 0046 9BB2     		uxth	r3, r3
+ 921 0048 43F00103 		orr	r3, r3, #1
+ 922 004c 9AB2     		uxth	r2, r3
+ 923 004e 7B68     		ldr	r3, [r7, #4]
+ 924 0050 9A81     		strh	r2, [r3, #12]	@ movhi
+ 925 0052 07E0     		b	.L83
+ 926              	.L81:
+ 927 0054 7B68     		ldr	r3, [r7, #4]
+ 928 0056 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 929 0058 9BB2     		uxth	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 17
+
+
+ 930 005a 23F00103 		bic	r3, r3, #1
+ 931 005e 9AB2     		uxth	r2, r3
+ 932 0060 7B68     		ldr	r3, [r7, #4]
+ 933 0062 9A81     		strh	r2, [r3, #12]	@ movhi
+ 934              	.L83:
+ 935 0064 00BF     		nop
+ 936 0066 0837     		adds	r7, r7, #8
+ 937 0068 BD46     		mov	sp, r7
+ 938              		@ sp needed
+ 939 006a 80BD     		pop	{r7, pc}
+ 940              	.L85:
+ 941              		.align	2
+ 942              	.L84:
+ 943 006c 00540040 		.word	1073763328
+ 944 0070 00580040 		.word	1073764352
+ 945 0074 00000000 		.word	.LC0
+ 947              		.section	.text.I2C_GeneralCallCmd,"ax",%progbits
+ 948              		.align	1
+ 949              		.global	I2C_GeneralCallCmd
+ 950              		.syntax unified
+ 951              		.thumb
+ 952              		.thumb_func
+ 954              	I2C_GeneralCallCmd:
+ 955              		@ args = 0, pretend = 0, frame = 8
+ 956              		@ frame_needed = 1, uses_anonymous_args = 0
+ 957 0000 80B5     		push	{r7, lr}
+ 958 0002 82B0     		sub	sp, sp, #8
+ 959 0004 00AF     		add	r7, sp, #0
+ 960 0006 7860     		str	r0, [r7, #4]
+ 961 0008 0B46     		mov	r3, r1
+ 962 000a FB70     		strb	r3, [r7, #3]
+ 963 000c 7B68     		ldr	r3, [r7, #4]
+ 964 000e 174A     		ldr	r2, .L92
+ 965 0010 9342     		cmp	r3, r2
+ 966 0012 08D0     		beq	.L87
+ 967 0014 7B68     		ldr	r3, [r7, #4]
+ 968 0016 164A     		ldr	r2, .L92+4
+ 969 0018 9342     		cmp	r3, r2
+ 970 001a 04D0     		beq	.L87
+ 971 001c 40F20621 		movw	r1, #518
+ 972 0020 1448     		ldr	r0, .L92+8
+ 973 0022 FFF7FEFF 		bl	assert_failed
+ 974              	.L87:
+ 975 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 976 0028 002B     		cmp	r3, #0
+ 977 002a 07D0     		beq	.L88
+ 978 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 979 002e 012B     		cmp	r3, #1
+ 980 0030 04D0     		beq	.L88
+ 981 0032 40F20721 		movw	r1, #519
+ 982 0036 0F48     		ldr	r0, .L92+8
+ 983 0038 FFF7FEFF 		bl	assert_failed
+ 984              	.L88:
+ 985 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 986 003e 002B     		cmp	r3, #0
+ 987 0040 08D0     		beq	.L89
+ 988 0042 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 18
+
+
+ 989 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 990 0046 9BB2     		uxth	r3, r3
+ 991 0048 43F04003 		orr	r3, r3, #64
+ 992 004c 9AB2     		uxth	r2, r3
+ 993 004e 7B68     		ldr	r3, [r7, #4]
+ 994 0050 1A80     		strh	r2, [r3]	@ movhi
+ 995 0052 07E0     		b	.L91
+ 996              	.L89:
+ 997 0054 7B68     		ldr	r3, [r7, #4]
+ 998 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 999 0058 9BB2     		uxth	r3, r3
+ 1000 005a 23F04003 		bic	r3, r3, #64
+ 1001 005e 9AB2     		uxth	r2, r3
+ 1002 0060 7B68     		ldr	r3, [r7, #4]
+ 1003 0062 1A80     		strh	r2, [r3]	@ movhi
+ 1004              	.L91:
+ 1005 0064 00BF     		nop
+ 1006 0066 0837     		adds	r7, r7, #8
+ 1007 0068 BD46     		mov	sp, r7
+ 1008              		@ sp needed
+ 1009 006a 80BD     		pop	{r7, pc}
+ 1010              	.L93:
+ 1011              		.align	2
+ 1012              	.L92:
+ 1013 006c 00540040 		.word	1073763328
+ 1014 0070 00580040 		.word	1073764352
+ 1015 0074 00000000 		.word	.LC0
+ 1017              		.section	.text.I2C_ITConfig,"ax",%progbits
+ 1018              		.align	1
+ 1019              		.global	I2C_ITConfig
+ 1020              		.syntax unified
+ 1021              		.thumb
+ 1022              		.thumb_func
+ 1024              	I2C_ITConfig:
+ 1025              		@ args = 0, pretend = 0, frame = 8
+ 1026              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1027 0000 80B5     		push	{r7, lr}
+ 1028 0002 82B0     		sub	sp, sp, #8
+ 1029 0004 00AF     		add	r7, sp, #0
+ 1030 0006 7860     		str	r0, [r7, #4]
+ 1031 0008 0B46     		mov	r3, r1
+ 1032 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1033 000c 1346     		mov	r3, r2
+ 1034 000e 7B70     		strb	r3, [r7, #1]
+ 1035 0010 7B68     		ldr	r3, [r7, #4]
+ 1036 0012 1F4A     		ldr	r2, .L102
+ 1037 0014 9342     		cmp	r3, r2
+ 1038 0016 08D0     		beq	.L95
+ 1039 0018 7B68     		ldr	r3, [r7, #4]
+ 1040 001a 1E4A     		ldr	r2, .L102+4
+ 1041 001c 9342     		cmp	r3, r2
+ 1042 001e 04D0     		beq	.L95
+ 1043 0020 40F22321 		movw	r1, #547
+ 1044 0024 1C48     		ldr	r0, .L102+8
+ 1045 0026 FFF7FEFF 		bl	assert_failed
+ 1046              	.L95:
+ 1047 002a 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 19
+
+
+ 1048 002c 002B     		cmp	r3, #0
+ 1049 002e 07D0     		beq	.L96
+ 1050 0030 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 1051 0032 012B     		cmp	r3, #1
+ 1052 0034 04D0     		beq	.L96
+ 1053 0036 4FF40971 		mov	r1, #548
+ 1054 003a 1748     		ldr	r0, .L102+8
+ 1055 003c FFF7FEFF 		bl	assert_failed
+ 1056              	.L96:
+ 1057 0040 7A88     		ldrh	r2, [r7, #2]
+ 1058 0042 4FF6FF03 		movw	r3, #63743
+ 1059 0046 1340     		ands	r3, r3, r2
+ 1060 0048 002B     		cmp	r3, #0
+ 1061 004a 02D1     		bne	.L97
+ 1062 004c 7B88     		ldrh	r3, [r7, #2]
+ 1063 004e 002B     		cmp	r3, #0
+ 1064 0050 04D1     		bne	.L98
+ 1065              	.L97:
+ 1066 0052 40F22521 		movw	r1, #549
+ 1067 0056 1048     		ldr	r0, .L102+8
+ 1068 0058 FFF7FEFF 		bl	assert_failed
+ 1069              	.L98:
+ 1070 005c 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 1071 005e 002B     		cmp	r3, #0
+ 1072 0060 08D0     		beq	.L99
+ 1073 0062 7B68     		ldr	r3, [r7, #4]
+ 1074 0064 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 1075 0066 9AB2     		uxth	r2, r3
+ 1076 0068 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1077 006a 1343     		orrs	r3, r3, r2
+ 1078 006c 9AB2     		uxth	r2, r3
+ 1079 006e 7B68     		ldr	r3, [r7, #4]
+ 1080 0070 9A80     		strh	r2, [r3, #4]	@ movhi
+ 1081 0072 09E0     		b	.L101
+ 1082              	.L99:
+ 1083 0074 7B68     		ldr	r3, [r7, #4]
+ 1084 0076 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 1085 0078 9AB2     		uxth	r2, r3
+ 1086 007a 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1087 007c DB43     		mvns	r3, r3
+ 1088 007e 9BB2     		uxth	r3, r3
+ 1089 0080 1340     		ands	r3, r3, r2
+ 1090 0082 9AB2     		uxth	r2, r3
+ 1091 0084 7B68     		ldr	r3, [r7, #4]
+ 1092 0086 9A80     		strh	r2, [r3, #4]	@ movhi
+ 1093              	.L101:
+ 1094 0088 00BF     		nop
+ 1095 008a 0837     		adds	r7, r7, #8
+ 1096 008c BD46     		mov	sp, r7
+ 1097              		@ sp needed
+ 1098 008e 80BD     		pop	{r7, pc}
+ 1099              	.L103:
+ 1100              		.align	2
+ 1101              	.L102:
+ 1102 0090 00540040 		.word	1073763328
+ 1103 0094 00580040 		.word	1073764352
+ 1104 0098 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 20
+
+
+ 1106              		.section	.text.I2C_SendData,"ax",%progbits
+ 1107              		.align	1
+ 1108              		.global	I2C_SendData
+ 1109              		.syntax unified
+ 1110              		.thumb
+ 1111              		.thumb_func
+ 1113              	I2C_SendData:
+ 1114              		@ args = 0, pretend = 0, frame = 8
+ 1115              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1116 0000 80B5     		push	{r7, lr}
+ 1117 0002 82B0     		sub	sp, sp, #8
+ 1118 0004 00AF     		add	r7, sp, #0
+ 1119 0006 7860     		str	r0, [r7, #4]
+ 1120 0008 0B46     		mov	r3, r1
+ 1121 000a FB70     		strb	r3, [r7, #3]
+ 1122 000c 7B68     		ldr	r3, [r7, #4]
+ 1123 000e 0A4A     		ldr	r2, .L106
+ 1124 0010 9342     		cmp	r3, r2
+ 1125 0012 08D0     		beq	.L105
+ 1126 0014 7B68     		ldr	r3, [r7, #4]
+ 1127 0016 094A     		ldr	r2, .L106+4
+ 1128 0018 9342     		cmp	r3, r2
+ 1129 001a 04D0     		beq	.L105
+ 1130 001c 4FF40F71 		mov	r1, #572
+ 1131 0020 0748     		ldr	r0, .L106+8
+ 1132 0022 FFF7FEFF 		bl	assert_failed
+ 1133              	.L105:
+ 1134 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1135 0028 9AB2     		uxth	r2, r3
+ 1136 002a 7B68     		ldr	r3, [r7, #4]
+ 1137 002c 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1138 002e 00BF     		nop
+ 1139 0030 0837     		adds	r7, r7, #8
+ 1140 0032 BD46     		mov	sp, r7
+ 1141              		@ sp needed
+ 1142 0034 80BD     		pop	{r7, pc}
+ 1143              	.L107:
+ 1144 0036 00BF     		.align	2
+ 1145              	.L106:
+ 1146 0038 00540040 		.word	1073763328
+ 1147 003c 00580040 		.word	1073764352
+ 1148 0040 00000000 		.word	.LC0
+ 1150              		.section	.text.I2C_ReceiveData,"ax",%progbits
+ 1151              		.align	1
+ 1152              		.global	I2C_ReceiveData
+ 1153              		.syntax unified
+ 1154              		.thumb
+ 1155              		.thumb_func
+ 1157              	I2C_ReceiveData:
+ 1158              		@ args = 0, pretend = 0, frame = 8
+ 1159              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1160 0000 80B5     		push	{r7, lr}
+ 1161 0002 82B0     		sub	sp, sp, #8
+ 1162 0004 00AF     		add	r7, sp, #0
+ 1163 0006 7860     		str	r0, [r7, #4]
+ 1164 0008 7B68     		ldr	r3, [r7, #4]
+ 1165 000a 0A4A     		ldr	r2, .L111
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 21
+
+
+ 1166 000c 9342     		cmp	r3, r2
+ 1167 000e 08D0     		beq	.L109
+ 1168 0010 7B68     		ldr	r3, [r7, #4]
+ 1169 0012 094A     		ldr	r2, .L111+4
+ 1170 0014 9342     		cmp	r3, r2
+ 1171 0016 04D0     		beq	.L109
+ 1172 0018 40F24921 		movw	r1, #585
+ 1173 001c 0748     		ldr	r0, .L111+8
+ 1174 001e FFF7FEFF 		bl	assert_failed
+ 1175              	.L109:
+ 1176 0022 7B68     		ldr	r3, [r7, #4]
+ 1177 0024 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1178 0026 9BB2     		uxth	r3, r3
+ 1179 0028 DBB2     		uxtb	r3, r3
+ 1180 002a 1846     		mov	r0, r3
+ 1181 002c 0837     		adds	r7, r7, #8
+ 1182 002e BD46     		mov	sp, r7
+ 1183              		@ sp needed
+ 1184 0030 80BD     		pop	{r7, pc}
+ 1185              	.L112:
+ 1186 0032 00BF     		.align	2
+ 1187              	.L111:
+ 1188 0034 00540040 		.word	1073763328
+ 1189 0038 00580040 		.word	1073764352
+ 1190 003c 00000000 		.word	.LC0
+ 1192              		.section	.text.I2C_Send7bitAddress,"ax",%progbits
+ 1193              		.align	1
+ 1194              		.global	I2C_Send7bitAddress
+ 1195              		.syntax unified
+ 1196              		.thumb
+ 1197              		.thumb_func
+ 1199              	I2C_Send7bitAddress:
+ 1200              		@ args = 0, pretend = 0, frame = 8
+ 1201              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1202 0000 80B5     		push	{r7, lr}
+ 1203 0002 82B0     		sub	sp, sp, #8
+ 1204 0004 00AF     		add	r7, sp, #0
+ 1205 0006 7860     		str	r0, [r7, #4]
+ 1206 0008 0B46     		mov	r3, r1
+ 1207 000a FB70     		strb	r3, [r7, #3]
+ 1208 000c 1346     		mov	r3, r2
+ 1209 000e BB70     		strb	r3, [r7, #2]
+ 1210 0010 7B68     		ldr	r3, [r7, #4]
+ 1211 0012 154A     		ldr	r2, .L118
+ 1212 0014 9342     		cmp	r3, r2
+ 1213 0016 08D0     		beq	.L114
+ 1214 0018 7B68     		ldr	r3, [r7, #4]
+ 1215 001a 144A     		ldr	r2, .L118+4
+ 1216 001c 9342     		cmp	r3, r2
+ 1217 001e 04D0     		beq	.L114
+ 1218 0020 40F25B21 		movw	r1, #603
+ 1219 0024 1248     		ldr	r0, .L118+8
+ 1220 0026 FFF7FEFF 		bl	assert_failed
+ 1221              	.L114:
+ 1222 002a BB78     		ldrb	r3, [r7, #2]	@ zero_extendqisi2
+ 1223 002c 002B     		cmp	r3, #0
+ 1224 002e 07D0     		beq	.L115
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 22
+
+
+ 1225 0030 BB78     		ldrb	r3, [r7, #2]	@ zero_extendqisi2
+ 1226 0032 012B     		cmp	r3, #1
+ 1227 0034 04D0     		beq	.L115
+ 1228 0036 4FF41771 		mov	r1, #604
+ 1229 003a 0D48     		ldr	r0, .L118+8
+ 1230 003c FFF7FEFF 		bl	assert_failed
+ 1231              	.L115:
+ 1232 0040 BB78     		ldrb	r3, [r7, #2]	@ zero_extendqisi2
+ 1233 0042 002B     		cmp	r3, #0
+ 1234 0044 04D0     		beq	.L116
+ 1235 0046 FB78     		ldrb	r3, [r7, #3]
+ 1236 0048 43F00103 		orr	r3, r3, #1
+ 1237 004c FB70     		strb	r3, [r7, #3]
+ 1238 004e 03E0     		b	.L117
+ 1239              	.L116:
+ 1240 0050 FB78     		ldrb	r3, [r7, #3]
+ 1241 0052 23F00103 		bic	r3, r3, #1
+ 1242 0056 FB70     		strb	r3, [r7, #3]
+ 1243              	.L117:
+ 1244 0058 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1245 005a 9AB2     		uxth	r2, r3
+ 1246 005c 7B68     		ldr	r3, [r7, #4]
+ 1247 005e 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1248 0060 00BF     		nop
+ 1249 0062 0837     		adds	r7, r7, #8
+ 1250 0064 BD46     		mov	sp, r7
+ 1251              		@ sp needed
+ 1252 0066 80BD     		pop	{r7, pc}
+ 1253              	.L119:
+ 1254              		.align	2
+ 1255              	.L118:
+ 1256 0068 00540040 		.word	1073763328
+ 1257 006c 00580040 		.word	1073764352
+ 1258 0070 00000000 		.word	.LC0
+ 1260              		.section	.text.I2C_ReadRegister,"ax",%progbits
+ 1261              		.align	1
+ 1262              		.global	I2C_ReadRegister
+ 1263              		.syntax unified
+ 1264              		.thumb
+ 1265              		.thumb_func
+ 1267              	I2C_ReadRegister:
+ 1268              		@ args = 0, pretend = 0, frame = 16
+ 1269              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1270 0000 80B5     		push	{r7, lr}
+ 1271 0002 84B0     		sub	sp, sp, #16
+ 1272 0004 00AF     		add	r7, sp, #0
+ 1273 0006 7860     		str	r0, [r7, #4]
+ 1274 0008 0B46     		mov	r3, r1
+ 1275 000a FB70     		strb	r3, [r7, #3]
+ 1276 000c 0023     		movs	r3, #0
+ 1277 000e FB60     		str	r3, [r7, #12]
+ 1278 0010 7B68     		ldr	r3, [r7, #4]
+ 1279 0012 1C4A     		ldr	r2, .L124
+ 1280 0014 9342     		cmp	r3, r2
+ 1281 0016 08D0     		beq	.L121
+ 1282 0018 7B68     		ldr	r3, [r7, #4]
+ 1283 001a 1B4A     		ldr	r2, .L124+4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 23
+
+
+ 1284 001c 9342     		cmp	r3, r2
+ 1285 001e 04D0     		beq	.L121
+ 1286 0020 4FF42071 		mov	r1, #640
+ 1287 0024 1948     		ldr	r0, .L124+8
+ 1288 0026 FFF7FEFF 		bl	assert_failed
+ 1289              	.L121:
+ 1290 002a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1291 002c 002B     		cmp	r3, #0
+ 1292 002e 1CD0     		beq	.L122
+ 1293 0030 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1294 0032 042B     		cmp	r3, #4
+ 1295 0034 19D0     		beq	.L122
+ 1296 0036 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1297 0038 082B     		cmp	r3, #8
+ 1298 003a 16D0     		beq	.L122
+ 1299 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1300 003e 0C2B     		cmp	r3, #12
+ 1301 0040 13D0     		beq	.L122
+ 1302 0042 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1303 0044 102B     		cmp	r3, #16
+ 1304 0046 10D0     		beq	.L122
+ 1305 0048 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1306 004a 142B     		cmp	r3, #20
+ 1307 004c 0DD0     		beq	.L122
+ 1308 004e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1309 0050 182B     		cmp	r3, #24
+ 1310 0052 0AD0     		beq	.L122
+ 1311 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1312 0056 1C2B     		cmp	r3, #28
+ 1313 0058 07D0     		beq	.L122
+ 1314 005a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1315 005c 202B     		cmp	r3, #32
+ 1316 005e 04D0     		beq	.L122
+ 1317 0060 40F28121 		movw	r1, #641
+ 1318 0064 0948     		ldr	r0, .L124+8
+ 1319 0066 FFF7FEFF 		bl	assert_failed
+ 1320              	.L122:
+ 1321 006a 7B68     		ldr	r3, [r7, #4]
+ 1322 006c FB60     		str	r3, [r7, #12]
+ 1323 006e FA78     		ldrb	r2, [r7, #3]	@ zero_extendqisi2
+ 1324 0070 FB68     		ldr	r3, [r7, #12]
+ 1325 0072 1344     		add	r3, r3, r2
+ 1326 0074 FB60     		str	r3, [r7, #12]
+ 1327 0076 FB68     		ldr	r3, [r7, #12]
+ 1328 0078 1B88     		ldrh	r3, [r3]	@ movhi
+ 1329 007a 9BB2     		uxth	r3, r3
+ 1330 007c 1846     		mov	r0, r3
+ 1331 007e 1037     		adds	r7, r7, #16
+ 1332 0080 BD46     		mov	sp, r7
+ 1333              		@ sp needed
+ 1334 0082 80BD     		pop	{r7, pc}
+ 1335              	.L125:
+ 1336              		.align	2
+ 1337              	.L124:
+ 1338 0084 00540040 		.word	1073763328
+ 1339 0088 00580040 		.word	1073764352
+ 1340 008c 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 24
+
+
+ 1342              		.section	.text.I2C_SoftwareResetCmd,"ax",%progbits
+ 1343              		.align	1
+ 1344              		.global	I2C_SoftwareResetCmd
+ 1345              		.syntax unified
+ 1346              		.thumb
+ 1347              		.thumb_func
+ 1349              	I2C_SoftwareResetCmd:
+ 1350              		@ args = 0, pretend = 0, frame = 8
+ 1351              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1352 0000 80B5     		push	{r7, lr}
+ 1353 0002 82B0     		sub	sp, sp, #8
+ 1354 0004 00AF     		add	r7, sp, #0
+ 1355 0006 7860     		str	r0, [r7, #4]
+ 1356 0008 0B46     		mov	r3, r1
+ 1357 000a FB70     		strb	r3, [r7, #3]
+ 1358 000c 7B68     		ldr	r3, [r7, #4]
+ 1359 000e 184A     		ldr	r2, .L132
+ 1360 0010 9342     		cmp	r3, r2
+ 1361 0012 08D0     		beq	.L127
+ 1362 0014 7B68     		ldr	r3, [r7, #4]
+ 1363 0016 174A     		ldr	r2, .L132+4
+ 1364 0018 9342     		cmp	r3, r2
+ 1365 001a 04D0     		beq	.L127
+ 1366 001c 4FF42571 		mov	r1, #660
+ 1367 0020 1548     		ldr	r0, .L132+8
+ 1368 0022 FFF7FEFF 		bl	assert_failed
+ 1369              	.L127:
+ 1370 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1371 0028 002B     		cmp	r3, #0
+ 1372 002a 07D0     		beq	.L128
+ 1373 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1374 002e 012B     		cmp	r3, #1
+ 1375 0030 04D0     		beq	.L128
+ 1376 0032 40F29521 		movw	r1, #661
+ 1377 0036 1048     		ldr	r0, .L132+8
+ 1378 0038 FFF7FEFF 		bl	assert_failed
+ 1379              	.L128:
+ 1380 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1381 003e 002B     		cmp	r3, #0
+ 1382 0040 0AD0     		beq	.L129
+ 1383 0042 7B68     		ldr	r3, [r7, #4]
+ 1384 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 1385 0046 9BB2     		uxth	r3, r3
+ 1386 0048 6FEA4343 		mvn	r3, r3, lsl #17
+ 1387 004c 6FEA5343 		mvn	r3, r3, lsr #17
+ 1388 0050 9AB2     		uxth	r2, r3
+ 1389 0052 7B68     		ldr	r3, [r7, #4]
+ 1390 0054 1A80     		strh	r2, [r3]	@ movhi
+ 1391 0056 07E0     		b	.L131
+ 1392              	.L129:
+ 1393 0058 7B68     		ldr	r3, [r7, #4]
+ 1394 005a 1B88     		ldrh	r3, [r3]	@ movhi
+ 1395 005c 9BB2     		uxth	r3, r3
+ 1396 005e C3F30E03 		ubfx	r3, r3, #0, #15
+ 1397 0062 9AB2     		uxth	r2, r3
+ 1398 0064 7B68     		ldr	r3, [r7, #4]
+ 1399 0066 1A80     		strh	r2, [r3]	@ movhi
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 25
+
+
+ 1400              	.L131:
+ 1401 0068 00BF     		nop
+ 1402 006a 0837     		adds	r7, r7, #8
+ 1403 006c BD46     		mov	sp, r7
+ 1404              		@ sp needed
+ 1405 006e 80BD     		pop	{r7, pc}
+ 1406              	.L133:
+ 1407              		.align	2
+ 1408              	.L132:
+ 1409 0070 00540040 		.word	1073763328
+ 1410 0074 00580040 		.word	1073764352
+ 1411 0078 00000000 		.word	.LC0
+ 1413              		.section	.text.I2C_NACKPositionConfig,"ax",%progbits
+ 1414              		.align	1
+ 1415              		.global	I2C_NACKPositionConfig
+ 1416              		.syntax unified
+ 1417              		.thumb
+ 1418              		.thumb_func
+ 1420              	I2C_NACKPositionConfig:
+ 1421              		@ args = 0, pretend = 0, frame = 8
+ 1422              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1423 0000 80B5     		push	{r7, lr}
+ 1424 0002 82B0     		sub	sp, sp, #8
+ 1425 0004 00AF     		add	r7, sp, #0
+ 1426 0006 7860     		str	r0, [r7, #4]
+ 1427 0008 0B46     		mov	r3, r1
+ 1428 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1429 000c 7B68     		ldr	r3, [r7, #4]
+ 1430 000e 194A     		ldr	r2, .L140
+ 1431 0010 9342     		cmp	r3, r2
+ 1432 0012 08D0     		beq	.L135
+ 1433 0014 7B68     		ldr	r3, [r7, #4]
+ 1434 0016 184A     		ldr	r2, .L140+4
+ 1435 0018 9342     		cmp	r3, r2
+ 1436 001a 04D0     		beq	.L135
+ 1437 001c 40F2BA21 		movw	r1, #698
+ 1438 0020 1648     		ldr	r0, .L140+8
+ 1439 0022 FFF7FEFF 		bl	assert_failed
+ 1440              	.L135:
+ 1441 0026 7B88     		ldrh	r3, [r7, #2]
+ 1442 0028 B3F5006F 		cmp	r3, #2048
+ 1443 002c 09D0     		beq	.L136
+ 1444 002e 7B88     		ldrh	r3, [r7, #2]
+ 1445 0030 4FF2FF72 		movw	r2, #63487
+ 1446 0034 9342     		cmp	r3, r2
+ 1447 0036 04D0     		beq	.L136
+ 1448 0038 40F2BB21 		movw	r1, #699
+ 1449 003c 0F48     		ldr	r0, .L140+8
+ 1450 003e FFF7FEFF 		bl	assert_failed
+ 1451              	.L136:
+ 1452 0042 7B88     		ldrh	r3, [r7, #2]
+ 1453 0044 B3F5006F 		cmp	r3, #2048
+ 1454 0048 08D1     		bne	.L137
+ 1455 004a 7B68     		ldr	r3, [r7, #4]
+ 1456 004c 1B88     		ldrh	r3, [r3]	@ movhi
+ 1457 004e 9BB2     		uxth	r3, r3
+ 1458 0050 43F40063 		orr	r3, r3, #2048
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 26
+
+
+ 1459 0054 9AB2     		uxth	r2, r3
+ 1460 0056 7B68     		ldr	r3, [r7, #4]
+ 1461 0058 1A80     		strh	r2, [r3]	@ movhi
+ 1462 005a 07E0     		b	.L139
+ 1463              	.L137:
+ 1464 005c 7B68     		ldr	r3, [r7, #4]
+ 1465 005e 1B88     		ldrh	r3, [r3]	@ movhi
+ 1466 0060 9BB2     		uxth	r3, r3
+ 1467 0062 23F40063 		bic	r3, r3, #2048
+ 1468 0066 9AB2     		uxth	r2, r3
+ 1469 0068 7B68     		ldr	r3, [r7, #4]
+ 1470 006a 1A80     		strh	r2, [r3]	@ movhi
+ 1471              	.L139:
+ 1472 006c 00BF     		nop
+ 1473 006e 0837     		adds	r7, r7, #8
+ 1474 0070 BD46     		mov	sp, r7
+ 1475              		@ sp needed
+ 1476 0072 80BD     		pop	{r7, pc}
+ 1477              	.L141:
+ 1478              		.align	2
+ 1479              	.L140:
+ 1480 0074 00540040 		.word	1073763328
+ 1481 0078 00580040 		.word	1073764352
+ 1482 007c 00000000 		.word	.LC0
+ 1484              		.section	.text.I2C_SMBusAlertConfig,"ax",%progbits
+ 1485              		.align	1
+ 1486              		.global	I2C_SMBusAlertConfig
+ 1487              		.syntax unified
+ 1488              		.thumb
+ 1489              		.thumb_func
+ 1491              	I2C_SMBusAlertConfig:
+ 1492              		@ args = 0, pretend = 0, frame = 8
+ 1493              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1494 0000 80B5     		push	{r7, lr}
+ 1495 0002 82B0     		sub	sp, sp, #8
+ 1496 0004 00AF     		add	r7, sp, #0
+ 1497 0006 7860     		str	r0, [r7, #4]
+ 1498 0008 0B46     		mov	r3, r1
+ 1499 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1500 000c 7B68     		ldr	r3, [r7, #4]
+ 1501 000e 194A     		ldr	r2, .L148
+ 1502 0010 9342     		cmp	r3, r2
+ 1503 0012 08D0     		beq	.L143
+ 1504 0014 7B68     		ldr	r3, [r7, #4]
+ 1505 0016 184A     		ldr	r2, .L148+4
+ 1506 0018 9342     		cmp	r3, r2
+ 1507 001a 04D0     		beq	.L143
+ 1508 001c 40F2D621 		movw	r1, #726
+ 1509 0020 1648     		ldr	r0, .L148+8
+ 1510 0022 FFF7FEFF 		bl	assert_failed
+ 1511              	.L143:
+ 1512 0026 7B88     		ldrh	r3, [r7, #2]
+ 1513 0028 B3F5005F 		cmp	r3, #8192
+ 1514 002c 09D0     		beq	.L144
+ 1515 002e 7B88     		ldrh	r3, [r7, #2]
+ 1516 0030 4DF6FF72 		movw	r2, #57343
+ 1517 0034 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 27
+
+
+ 1518 0036 04D0     		beq	.L144
+ 1519 0038 40F2D721 		movw	r1, #727
+ 1520 003c 0F48     		ldr	r0, .L148+8
+ 1521 003e FFF7FEFF 		bl	assert_failed
+ 1522              	.L144:
+ 1523 0042 7B88     		ldrh	r3, [r7, #2]
+ 1524 0044 B3F5005F 		cmp	r3, #8192
+ 1525 0048 08D1     		bne	.L145
+ 1526 004a 7B68     		ldr	r3, [r7, #4]
+ 1527 004c 1B88     		ldrh	r3, [r3]	@ movhi
+ 1528 004e 9BB2     		uxth	r3, r3
+ 1529 0050 43F40053 		orr	r3, r3, #8192
+ 1530 0054 9AB2     		uxth	r2, r3
+ 1531 0056 7B68     		ldr	r3, [r7, #4]
+ 1532 0058 1A80     		strh	r2, [r3]	@ movhi
+ 1533 005a 07E0     		b	.L147
+ 1534              	.L145:
+ 1535 005c 7B68     		ldr	r3, [r7, #4]
+ 1536 005e 1B88     		ldrh	r3, [r3]	@ movhi
+ 1537 0060 9BB2     		uxth	r3, r3
+ 1538 0062 23F40053 		bic	r3, r3, #8192
+ 1539 0066 9AB2     		uxth	r2, r3
+ 1540 0068 7B68     		ldr	r3, [r7, #4]
+ 1541 006a 1A80     		strh	r2, [r3]	@ movhi
+ 1542              	.L147:
+ 1543 006c 00BF     		nop
+ 1544 006e 0837     		adds	r7, r7, #8
+ 1545 0070 BD46     		mov	sp, r7
+ 1546              		@ sp needed
+ 1547 0072 80BD     		pop	{r7, pc}
+ 1548              	.L149:
+ 1549              		.align	2
+ 1550              	.L148:
+ 1551 0074 00540040 		.word	1073763328
+ 1552 0078 00580040 		.word	1073764352
+ 1553 007c 00000000 		.word	.LC0
+ 1555              		.section	.text.I2C_TransmitPEC,"ax",%progbits
+ 1556              		.align	1
+ 1557              		.global	I2C_TransmitPEC
+ 1558              		.syntax unified
+ 1559              		.thumb
+ 1560              		.thumb_func
+ 1562              	I2C_TransmitPEC:
+ 1563              		@ args = 0, pretend = 0, frame = 8
+ 1564              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1565 0000 80B5     		push	{r7, lr}
+ 1566 0002 82B0     		sub	sp, sp, #8
+ 1567 0004 00AF     		add	r7, sp, #0
+ 1568 0006 7860     		str	r0, [r7, #4]
+ 1569 0008 0B46     		mov	r3, r1
+ 1570 000a FB70     		strb	r3, [r7, #3]
+ 1571 000c 7B68     		ldr	r3, [r7, #4]
+ 1572 000e 174A     		ldr	r2, .L156
+ 1573 0010 9342     		cmp	r3, r2
+ 1574 0012 08D0     		beq	.L151
+ 1575 0014 7B68     		ldr	r3, [r7, #4]
+ 1576 0016 164A     		ldr	r2, .L156+4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 28
+
+
+ 1577 0018 9342     		cmp	r3, r2
+ 1578 001a 04D0     		beq	.L151
+ 1579 001c 40F2EE21 		movw	r1, #750
+ 1580 0020 1448     		ldr	r0, .L156+8
+ 1581 0022 FFF7FEFF 		bl	assert_failed
+ 1582              	.L151:
+ 1583 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1584 0028 002B     		cmp	r3, #0
+ 1585 002a 07D0     		beq	.L152
+ 1586 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1587 002e 012B     		cmp	r3, #1
+ 1588 0030 04D0     		beq	.L152
+ 1589 0032 40F2EF21 		movw	r1, #751
+ 1590 0036 0F48     		ldr	r0, .L156+8
+ 1591 0038 FFF7FEFF 		bl	assert_failed
+ 1592              	.L152:
+ 1593 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1594 003e 002B     		cmp	r3, #0
+ 1595 0040 08D0     		beq	.L153
+ 1596 0042 7B68     		ldr	r3, [r7, #4]
+ 1597 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 1598 0046 9BB2     		uxth	r3, r3
+ 1599 0048 43F48053 		orr	r3, r3, #4096
+ 1600 004c 9AB2     		uxth	r2, r3
+ 1601 004e 7B68     		ldr	r3, [r7, #4]
+ 1602 0050 1A80     		strh	r2, [r3]	@ movhi
+ 1603 0052 07E0     		b	.L155
+ 1604              	.L153:
+ 1605 0054 7B68     		ldr	r3, [r7, #4]
+ 1606 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 1607 0058 9BB2     		uxth	r3, r3
+ 1608 005a 23F48053 		bic	r3, r3, #4096
+ 1609 005e 9AB2     		uxth	r2, r3
+ 1610 0060 7B68     		ldr	r3, [r7, #4]
+ 1611 0062 1A80     		strh	r2, [r3]	@ movhi
+ 1612              	.L155:
+ 1613 0064 00BF     		nop
+ 1614 0066 0837     		adds	r7, r7, #8
+ 1615 0068 BD46     		mov	sp, r7
+ 1616              		@ sp needed
+ 1617 006a 80BD     		pop	{r7, pc}
+ 1618              	.L157:
+ 1619              		.align	2
+ 1620              	.L156:
+ 1621 006c 00540040 		.word	1073763328
+ 1622 0070 00580040 		.word	1073764352
+ 1623 0074 00000000 		.word	.LC0
+ 1625              		.section	.text.I2C_PECPositionConfig,"ax",%progbits
+ 1626              		.align	1
+ 1627              		.global	I2C_PECPositionConfig
+ 1628              		.syntax unified
+ 1629              		.thumb
+ 1630              		.thumb_func
+ 1632              	I2C_PECPositionConfig:
+ 1633              		@ args = 0, pretend = 0, frame = 8
+ 1634              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1635 0000 80B5     		push	{r7, lr}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 29
+
+
+ 1636 0002 82B0     		sub	sp, sp, #8
+ 1637 0004 00AF     		add	r7, sp, #0
+ 1638 0006 7860     		str	r0, [r7, #4]
+ 1639 0008 0B46     		mov	r3, r1
+ 1640 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1641 000c 7B68     		ldr	r3, [r7, #4]
+ 1642 000e 194A     		ldr	r2, .L164
+ 1643 0010 9342     		cmp	r3, r2
+ 1644 0012 08D0     		beq	.L159
+ 1645 0014 7B68     		ldr	r3, [r7, #4]
+ 1646 0016 184A     		ldr	r2, .L164+4
+ 1647 0018 9342     		cmp	r3, r2
+ 1648 001a 04D0     		beq	.L159
+ 1649 001c 40F20D31 		movw	r1, #781
+ 1650 0020 1648     		ldr	r0, .L164+8
+ 1651 0022 FFF7FEFF 		bl	assert_failed
+ 1652              	.L159:
+ 1653 0026 7B88     		ldrh	r3, [r7, #2]
+ 1654 0028 B3F5006F 		cmp	r3, #2048
+ 1655 002c 09D0     		beq	.L160
+ 1656 002e 7B88     		ldrh	r3, [r7, #2]
+ 1657 0030 4FF2FF72 		movw	r2, #63487
+ 1658 0034 9342     		cmp	r3, r2
+ 1659 0036 04D0     		beq	.L160
+ 1660 0038 40F20E31 		movw	r1, #782
+ 1661 003c 0F48     		ldr	r0, .L164+8
+ 1662 003e FFF7FEFF 		bl	assert_failed
+ 1663              	.L160:
+ 1664 0042 7B88     		ldrh	r3, [r7, #2]
+ 1665 0044 B3F5006F 		cmp	r3, #2048
+ 1666 0048 08D1     		bne	.L161
+ 1667 004a 7B68     		ldr	r3, [r7, #4]
+ 1668 004c 1B88     		ldrh	r3, [r3]	@ movhi
+ 1669 004e 9BB2     		uxth	r3, r3
+ 1670 0050 43F40063 		orr	r3, r3, #2048
+ 1671 0054 9AB2     		uxth	r2, r3
+ 1672 0056 7B68     		ldr	r3, [r7, #4]
+ 1673 0058 1A80     		strh	r2, [r3]	@ movhi
+ 1674 005a 07E0     		b	.L163
+ 1675              	.L161:
+ 1676 005c 7B68     		ldr	r3, [r7, #4]
+ 1677 005e 1B88     		ldrh	r3, [r3]	@ movhi
+ 1678 0060 9BB2     		uxth	r3, r3
+ 1679 0062 23F40063 		bic	r3, r3, #2048
+ 1680 0066 9AB2     		uxth	r2, r3
+ 1681 0068 7B68     		ldr	r3, [r7, #4]
+ 1682 006a 1A80     		strh	r2, [r3]	@ movhi
+ 1683              	.L163:
+ 1684 006c 00BF     		nop
+ 1685 006e 0837     		adds	r7, r7, #8
+ 1686 0070 BD46     		mov	sp, r7
+ 1687              		@ sp needed
+ 1688 0072 80BD     		pop	{r7, pc}
+ 1689              	.L165:
+ 1690              		.align	2
+ 1691              	.L164:
+ 1692 0074 00540040 		.word	1073763328
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 30
+
+
+ 1693 0078 00580040 		.word	1073764352
+ 1694 007c 00000000 		.word	.LC0
+ 1696              		.section	.text.I2C_CalculatePEC,"ax",%progbits
+ 1697              		.align	1
+ 1698              		.global	I2C_CalculatePEC
+ 1699              		.syntax unified
+ 1700              		.thumb
+ 1701              		.thumb_func
+ 1703              	I2C_CalculatePEC:
+ 1704              		@ args = 0, pretend = 0, frame = 8
+ 1705              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1706 0000 80B5     		push	{r7, lr}
+ 1707 0002 82B0     		sub	sp, sp, #8
+ 1708 0004 00AF     		add	r7, sp, #0
+ 1709 0006 7860     		str	r0, [r7, #4]
+ 1710 0008 0B46     		mov	r3, r1
+ 1711 000a FB70     		strb	r3, [r7, #3]
+ 1712 000c 7B68     		ldr	r3, [r7, #4]
+ 1713 000e 174A     		ldr	r2, .L172
+ 1714 0010 9342     		cmp	r3, r2
+ 1715 0012 08D0     		beq	.L167
+ 1716 0014 7B68     		ldr	r3, [r7, #4]
+ 1717 0016 164A     		ldr	r2, .L172+4
+ 1718 0018 9342     		cmp	r3, r2
+ 1719 001a 04D0     		beq	.L167
+ 1720 001c 40F22531 		movw	r1, #805
+ 1721 0020 1448     		ldr	r0, .L172+8
+ 1722 0022 FFF7FEFF 		bl	assert_failed
+ 1723              	.L167:
+ 1724 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1725 0028 002B     		cmp	r3, #0
+ 1726 002a 07D0     		beq	.L168
+ 1727 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1728 002e 012B     		cmp	r3, #1
+ 1729 0030 04D0     		beq	.L168
+ 1730 0032 40F22631 		movw	r1, #806
+ 1731 0036 0F48     		ldr	r0, .L172+8
+ 1732 0038 FFF7FEFF 		bl	assert_failed
+ 1733              	.L168:
+ 1734 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1735 003e 002B     		cmp	r3, #0
+ 1736 0040 08D0     		beq	.L169
+ 1737 0042 7B68     		ldr	r3, [r7, #4]
+ 1738 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 1739 0046 9BB2     		uxth	r3, r3
+ 1740 0048 43F02003 		orr	r3, r3, #32
+ 1741 004c 9AB2     		uxth	r2, r3
+ 1742 004e 7B68     		ldr	r3, [r7, #4]
+ 1743 0050 1A80     		strh	r2, [r3]	@ movhi
+ 1744 0052 07E0     		b	.L171
+ 1745              	.L169:
+ 1746 0054 7B68     		ldr	r3, [r7, #4]
+ 1747 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 1748 0058 9BB2     		uxth	r3, r3
+ 1749 005a 23F02003 		bic	r3, r3, #32
+ 1750 005e 9AB2     		uxth	r2, r3
+ 1751 0060 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 31
+
+
+ 1752 0062 1A80     		strh	r2, [r3]	@ movhi
+ 1753              	.L171:
+ 1754 0064 00BF     		nop
+ 1755 0066 0837     		adds	r7, r7, #8
+ 1756 0068 BD46     		mov	sp, r7
+ 1757              		@ sp needed
+ 1758 006a 80BD     		pop	{r7, pc}
+ 1759              	.L173:
+ 1760              		.align	2
+ 1761              	.L172:
+ 1762 006c 00540040 		.word	1073763328
+ 1763 0070 00580040 		.word	1073764352
+ 1764 0074 00000000 		.word	.LC0
+ 1766              		.section	.text.I2C_GetPEC,"ax",%progbits
+ 1767              		.align	1
+ 1768              		.global	I2C_GetPEC
+ 1769              		.syntax unified
+ 1770              		.thumb
+ 1771              		.thumb_func
+ 1773              	I2C_GetPEC:
+ 1774              		@ args = 0, pretend = 0, frame = 8
+ 1775              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1776 0000 80B5     		push	{r7, lr}
+ 1777 0002 82B0     		sub	sp, sp, #8
+ 1778 0004 00AF     		add	r7, sp, #0
+ 1779 0006 7860     		str	r0, [r7, #4]
+ 1780 0008 7B68     		ldr	r3, [r7, #4]
+ 1781 000a 0B4A     		ldr	r2, .L177
+ 1782 000c 9342     		cmp	r3, r2
+ 1783 000e 08D0     		beq	.L175
+ 1784 0010 7B68     		ldr	r3, [r7, #4]
+ 1785 0012 0A4A     		ldr	r2, .L177+4
+ 1786 0014 9342     		cmp	r3, r2
+ 1787 0016 04D0     		beq	.L175
+ 1788 0018 40F23B31 		movw	r1, #827
+ 1789 001c 0848     		ldr	r0, .L177+8
+ 1790 001e FFF7FEFF 		bl	assert_failed
+ 1791              	.L175:
+ 1792 0022 7B68     		ldr	r3, [r7, #4]
+ 1793 0024 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 1794 0026 9BB2     		uxth	r3, r3
+ 1795 0028 1B0A     		lsrs	r3, r3, #8
+ 1796 002a 9BB2     		uxth	r3, r3
+ 1797 002c DBB2     		uxtb	r3, r3
+ 1798 002e 1846     		mov	r0, r3
+ 1799 0030 0837     		adds	r7, r7, #8
+ 1800 0032 BD46     		mov	sp, r7
+ 1801              		@ sp needed
+ 1802 0034 80BD     		pop	{r7, pc}
+ 1803              	.L178:
+ 1804 0036 00BF     		.align	2
+ 1805              	.L177:
+ 1806 0038 00540040 		.word	1073763328
+ 1807 003c 00580040 		.word	1073764352
+ 1808 0040 00000000 		.word	.LC0
+ 1810              		.section	.text.I2C_ARPCmd,"ax",%progbits
+ 1811              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 32
+
+
+ 1812              		.global	I2C_ARPCmd
+ 1813              		.syntax unified
+ 1814              		.thumb
+ 1815              		.thumb_func
+ 1817              	I2C_ARPCmd:
+ 1818              		@ args = 0, pretend = 0, frame = 8
+ 1819              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1820 0000 80B5     		push	{r7, lr}
+ 1821 0002 82B0     		sub	sp, sp, #8
+ 1822 0004 00AF     		add	r7, sp, #0
+ 1823 0006 7860     		str	r0, [r7, #4]
+ 1824 0008 0B46     		mov	r3, r1
+ 1825 000a FB70     		strb	r3, [r7, #3]
+ 1826 000c 7B68     		ldr	r3, [r7, #4]
+ 1827 000e 174A     		ldr	r2, .L185
+ 1828 0010 9342     		cmp	r3, r2
+ 1829 0012 08D0     		beq	.L180
+ 1830 0014 7B68     		ldr	r3, [r7, #4]
+ 1831 0016 164A     		ldr	r2, .L185+4
+ 1832 0018 9342     		cmp	r3, r2
+ 1833 001a 04D0     		beq	.L180
+ 1834 001c 40F24A31 		movw	r1, #842
+ 1835 0020 1448     		ldr	r0, .L185+8
+ 1836 0022 FFF7FEFF 		bl	assert_failed
+ 1837              	.L180:
+ 1838 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1839 0028 002B     		cmp	r3, #0
+ 1840 002a 07D0     		beq	.L181
+ 1841 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1842 002e 012B     		cmp	r3, #1
+ 1843 0030 04D0     		beq	.L181
+ 1844 0032 40F24B31 		movw	r1, #843
+ 1845 0036 0F48     		ldr	r0, .L185+8
+ 1846 0038 FFF7FEFF 		bl	assert_failed
+ 1847              	.L181:
+ 1848 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1849 003e 002B     		cmp	r3, #0
+ 1850 0040 08D0     		beq	.L182
+ 1851 0042 7B68     		ldr	r3, [r7, #4]
+ 1852 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 1853 0046 9BB2     		uxth	r3, r3
+ 1854 0048 43F01003 		orr	r3, r3, #16
+ 1855 004c 9AB2     		uxth	r2, r3
+ 1856 004e 7B68     		ldr	r3, [r7, #4]
+ 1857 0050 1A80     		strh	r2, [r3]	@ movhi
+ 1858 0052 07E0     		b	.L184
+ 1859              	.L182:
+ 1860 0054 7B68     		ldr	r3, [r7, #4]
+ 1861 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 1862 0058 9BB2     		uxth	r3, r3
+ 1863 005a 23F01003 		bic	r3, r3, #16
+ 1864 005e 9AB2     		uxth	r2, r3
+ 1865 0060 7B68     		ldr	r3, [r7, #4]
+ 1866 0062 1A80     		strh	r2, [r3]	@ movhi
+ 1867              	.L184:
+ 1868 0064 00BF     		nop
+ 1869 0066 0837     		adds	r7, r7, #8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 33
+
+
+ 1870 0068 BD46     		mov	sp, r7
+ 1871              		@ sp needed
+ 1872 006a 80BD     		pop	{r7, pc}
+ 1873              	.L186:
+ 1874              		.align	2
+ 1875              	.L185:
+ 1876 006c 00540040 		.word	1073763328
+ 1877 0070 00580040 		.word	1073764352
+ 1878 0074 00000000 		.word	.LC0
+ 1880              		.section	.text.I2C_StretchClockCmd,"ax",%progbits
+ 1881              		.align	1
+ 1882              		.global	I2C_StretchClockCmd
+ 1883              		.syntax unified
+ 1884              		.thumb
+ 1885              		.thumb_func
+ 1887              	I2C_StretchClockCmd:
+ 1888              		@ args = 0, pretend = 0, frame = 8
+ 1889              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1890 0000 80B5     		push	{r7, lr}
+ 1891 0002 82B0     		sub	sp, sp, #8
+ 1892 0004 00AF     		add	r7, sp, #0
+ 1893 0006 7860     		str	r0, [r7, #4]
+ 1894 0008 0B46     		mov	r3, r1
+ 1895 000a FB70     		strb	r3, [r7, #3]
+ 1896 000c 7B68     		ldr	r3, [r7, #4]
+ 1897 000e 174A     		ldr	r2, .L193
+ 1898 0010 9342     		cmp	r3, r2
+ 1899 0012 08D0     		beq	.L188
+ 1900 0014 7B68     		ldr	r3, [r7, #4]
+ 1901 0016 164A     		ldr	r2, .L193+4
+ 1902 0018 9342     		cmp	r3, r2
+ 1903 001a 04D0     		beq	.L188
+ 1904 001c 40F26231 		movw	r1, #866
+ 1905 0020 1448     		ldr	r0, .L193+8
+ 1906 0022 FFF7FEFF 		bl	assert_failed
+ 1907              	.L188:
+ 1908 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1909 0028 002B     		cmp	r3, #0
+ 1910 002a 07D0     		beq	.L189
+ 1911 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1912 002e 012B     		cmp	r3, #1
+ 1913 0030 04D0     		beq	.L189
+ 1914 0032 40F26331 		movw	r1, #867
+ 1915 0036 0F48     		ldr	r0, .L193+8
+ 1916 0038 FFF7FEFF 		bl	assert_failed
+ 1917              	.L189:
+ 1918 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1919 003e 002B     		cmp	r3, #0
+ 1920 0040 08D1     		bne	.L190
+ 1921 0042 7B68     		ldr	r3, [r7, #4]
+ 1922 0044 1B88     		ldrh	r3, [r3]	@ movhi
+ 1923 0046 9BB2     		uxth	r3, r3
+ 1924 0048 43F08003 		orr	r3, r3, #128
+ 1925 004c 9AB2     		uxth	r2, r3
+ 1926 004e 7B68     		ldr	r3, [r7, #4]
+ 1927 0050 1A80     		strh	r2, [r3]	@ movhi
+ 1928 0052 07E0     		b	.L192
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 34
+
+
+ 1929              	.L190:
+ 1930 0054 7B68     		ldr	r3, [r7, #4]
+ 1931 0056 1B88     		ldrh	r3, [r3]	@ movhi
+ 1932 0058 9BB2     		uxth	r3, r3
+ 1933 005a 23F08003 		bic	r3, r3, #128
+ 1934 005e 9AB2     		uxth	r2, r3
+ 1935 0060 7B68     		ldr	r3, [r7, #4]
+ 1936 0062 1A80     		strh	r2, [r3]	@ movhi
+ 1937              	.L192:
+ 1938 0064 00BF     		nop
+ 1939 0066 0837     		adds	r7, r7, #8
+ 1940 0068 BD46     		mov	sp, r7
+ 1941              		@ sp needed
+ 1942 006a 80BD     		pop	{r7, pc}
+ 1943              	.L194:
+ 1944              		.align	2
+ 1945              	.L193:
+ 1946 006c 00540040 		.word	1073763328
+ 1947 0070 00580040 		.word	1073764352
+ 1948 0074 00000000 		.word	.LC0
+ 1950              		.section	.text.I2C_FastModeDutyCycleConfig,"ax",%progbits
+ 1951              		.align	1
+ 1952              		.global	I2C_FastModeDutyCycleConfig
+ 1953              		.syntax unified
+ 1954              		.thumb
+ 1955              		.thumb_func
+ 1957              	I2C_FastModeDutyCycleConfig:
+ 1958              		@ args = 0, pretend = 0, frame = 8
+ 1959              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1960 0000 80B5     		push	{r7, lr}
+ 1961 0002 82B0     		sub	sp, sp, #8
+ 1962 0004 00AF     		add	r7, sp, #0
+ 1963 0006 7860     		str	r0, [r7, #4]
+ 1964 0008 0B46     		mov	r3, r1
+ 1965 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1966 000c 7B68     		ldr	r3, [r7, #4]
+ 1967 000e 194A     		ldr	r2, .L201
+ 1968 0010 9342     		cmp	r3, r2
+ 1969 0012 08D0     		beq	.L196
+ 1970 0014 7B68     		ldr	r3, [r7, #4]
+ 1971 0016 184A     		ldr	r2, .L201+4
+ 1972 0018 9342     		cmp	r3, r2
+ 1973 001a 04D0     		beq	.L196
+ 1974 001c 4FF45F71 		mov	r1, #892
+ 1975 0020 1648     		ldr	r0, .L201+8
+ 1976 0022 FFF7FEFF 		bl	assert_failed
+ 1977              	.L196:
+ 1978 0026 7B88     		ldrh	r3, [r7, #2]
+ 1979 0028 B3F5804F 		cmp	r3, #16384
+ 1980 002c 09D0     		beq	.L197
+ 1981 002e 7B88     		ldrh	r3, [r7, #2]
+ 1982 0030 4BF6FF72 		movw	r2, #49151
+ 1983 0034 9342     		cmp	r3, r2
+ 1984 0036 04D0     		beq	.L197
+ 1985 0038 40F27D31 		movw	r1, #893
+ 1986 003c 0F48     		ldr	r0, .L201+8
+ 1987 003e FFF7FEFF 		bl	assert_failed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 35
+
+
+ 1988              	.L197:
+ 1989 0042 7B88     		ldrh	r3, [r7, #2]
+ 1990 0044 B3F5804F 		cmp	r3, #16384
+ 1991 0048 08D0     		beq	.L198
+ 1992 004a 7B68     		ldr	r3, [r7, #4]
+ 1993 004c 9B8B     		ldrh	r3, [r3, #28]	@ movhi
+ 1994 004e 9BB2     		uxth	r3, r3
+ 1995 0050 23F48043 		bic	r3, r3, #16384
+ 1996 0054 9AB2     		uxth	r2, r3
+ 1997 0056 7B68     		ldr	r3, [r7, #4]
+ 1998 0058 9A83     		strh	r2, [r3, #28]	@ movhi
+ 1999 005a 07E0     		b	.L200
+ 2000              	.L198:
+ 2001 005c 7B68     		ldr	r3, [r7, #4]
+ 2002 005e 9B8B     		ldrh	r3, [r3, #28]	@ movhi
+ 2003 0060 9BB2     		uxth	r3, r3
+ 2004 0062 43F48043 		orr	r3, r3, #16384
+ 2005 0066 9AB2     		uxth	r2, r3
+ 2006 0068 7B68     		ldr	r3, [r7, #4]
+ 2007 006a 9A83     		strh	r2, [r3, #28]	@ movhi
+ 2008              	.L200:
+ 2009 006c 00BF     		nop
+ 2010 006e 0837     		adds	r7, r7, #8
+ 2011 0070 BD46     		mov	sp, r7
+ 2012              		@ sp needed
+ 2013 0072 80BD     		pop	{r7, pc}
+ 2014              	.L202:
+ 2015              		.align	2
+ 2016              	.L201:
+ 2017 0074 00540040 		.word	1073763328
+ 2018 0078 00580040 		.word	1073764352
+ 2019 007c 00000000 		.word	.LC0
+ 2021              		.section	.text.I2C_CheckEvent,"ax",%progbits
+ 2022              		.align	1
+ 2023              		.global	I2C_CheckEvent
+ 2024              		.syntax unified
+ 2025              		.thumb
+ 2026              		.thumb_func
+ 2028              	I2C_CheckEvent:
+ 2029              		@ args = 0, pretend = 0, frame = 24
+ 2030              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2031 0000 80B5     		push	{r7, lr}
+ 2032 0002 86B0     		sub	sp, sp, #24
+ 2033 0004 00AF     		add	r7, sp, #0
+ 2034 0006 7860     		str	r0, [r7, #4]
+ 2035 0008 3960     		str	r1, [r7]
+ 2036 000a 0023     		movs	r3, #0
+ 2037 000c 3B61     		str	r3, [r7, #16]
+ 2038 000e 0023     		movs	r3, #0
+ 2039 0010 FB60     		str	r3, [r7, #12]
+ 2040 0012 0023     		movs	r3, #0
+ 2041 0014 BB60     		str	r3, [r7, #8]
+ 2042 0016 0023     		movs	r3, #0
+ 2043 0018 FB75     		strb	r3, [r7, #23]
+ 2044 001a 7B68     		ldr	r3, [r7, #4]
+ 2045 001c 404A     		ldr	r2, .L209
+ 2046 001e 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 36
+
+
+ 2047 0020 08D0     		beq	.L204
+ 2048 0022 7B68     		ldr	r3, [r7, #4]
+ 2049 0024 3F4A     		ldr	r2, .L209+4
+ 2050 0026 9342     		cmp	r3, r2
+ 2051 0028 04D0     		beq	.L204
+ 2052 002a 40F20C41 		movw	r1, #1036
+ 2053 002e 3E48     		ldr	r0, .L209+8
+ 2054 0030 FFF7FEFF 		bl	assert_failed
+ 2055              	.L204:
+ 2056 0034 3B68     		ldr	r3, [r7]
+ 2057 0036 3D4A     		ldr	r2, .L209+12
+ 2058 0038 9342     		cmp	r3, r2
+ 2059 003a 4FD0     		beq	.L205
+ 2060 003c 3B68     		ldr	r3, [r7]
+ 2061 003e B3F1021F 		cmp	r3, #131074
+ 2062 0042 4BD0     		beq	.L205
+ 2063 0044 3B68     		ldr	r3, [r7]
+ 2064 0046 3A4A     		ldr	r2, .L209+16
+ 2065 0048 9342     		cmp	r3, r2
+ 2066 004a 47D0     		beq	.L205
+ 2067 004c 3B68     		ldr	r3, [r7]
+ 2068 004e B3F5020F 		cmp	r3, #8519680
+ 2069 0052 43D0     		beq	.L205
+ 2070 0054 3B68     		ldr	r3, [r7]
+ 2071 0056 B3F5901F 		cmp	r3, #1179648
+ 2072 005a 3FD0     		beq	.L205
+ 2073 005c 3B68     		ldr	r3, [r7]
+ 2074 005e 354A     		ldr	r2, .L209+20
+ 2075 0060 9342     		cmp	r3, r2
+ 2076 0062 3BD0     		beq	.L205
+ 2077 0064 3B68     		ldr	r3, [r7]
+ 2078 0066 344A     		ldr	r2, .L209+24
+ 2079 0068 9342     		cmp	r3, r2
+ 2080 006a 37D0     		beq	.L205
+ 2081 006c 3B68     		ldr	r3, [r7]
+ 2082 006e 334A     		ldr	r2, .L209+28
+ 2083 0070 9342     		cmp	r3, r2
+ 2084 0072 33D0     		beq	.L205
+ 2085 0074 3B68     		ldr	r3, [r7]
+ 2086 0076 324A     		ldr	r2, .L209+32
+ 2087 0078 9342     		cmp	r3, r2
+ 2088 007a 2FD0     		beq	.L205
+ 2089 007c 3B68     		ldr	r3, [r7]
+ 2090 007e 314A     		ldr	r2, .L209+36
+ 2091 0080 9342     		cmp	r3, r2
+ 2092 0082 2BD0     		beq	.L205
+ 2093 0084 3B68     		ldr	r3, [r7]
+ 2094 0086 304A     		ldr	r2, .L209+40
+ 2095 0088 9342     		cmp	r3, r2
+ 2096 008a 27D0     		beq	.L205
+ 2097 008c 3B68     		ldr	r3, [r7]
+ 2098 008e 102B     		cmp	r3, #16
+ 2099 0090 24D0     		beq	.L205
+ 2100 0092 3B68     		ldr	r3, [r7]
+ 2101 0094 2D4A     		ldr	r2, .L209+44
+ 2102 0096 9342     		cmp	r3, r2
+ 2103 0098 20D0     		beq	.L205
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 37
+
+
+ 2104 009a 3B68     		ldr	r3, [r7]
+ 2105 009c 2C4A     		ldr	r2, .L209+48
+ 2106 009e 9342     		cmp	r3, r2
+ 2107 00a0 1CD0     		beq	.L205
+ 2108 00a2 3B68     		ldr	r3, [r7]
+ 2109 00a4 2B4A     		ldr	r2, .L209+52
+ 2110 00a6 9342     		cmp	r3, r2
+ 2111 00a8 18D0     		beq	.L205
+ 2112 00aa 3B68     		ldr	r3, [r7]
+ 2113 00ac 2A4A     		ldr	r2, .L209+56
+ 2114 00ae 9342     		cmp	r3, r2
+ 2115 00b0 14D0     		beq	.L205
+ 2116 00b2 3B68     		ldr	r3, [r7]
+ 2117 00b4 294A     		ldr	r2, .L209+60
+ 2118 00b6 9342     		cmp	r3, r2
+ 2119 00b8 10D0     		beq	.L205
+ 2120 00ba 3B68     		ldr	r3, [r7]
+ 2121 00bc 284A     		ldr	r2, .L209+64
+ 2122 00be 9342     		cmp	r3, r2
+ 2123 00c0 0CD0     		beq	.L205
+ 2124 00c2 3B68     		ldr	r3, [r7]
+ 2125 00c4 274A     		ldr	r2, .L209+68
+ 2126 00c6 9342     		cmp	r3, r2
+ 2127 00c8 08D0     		beq	.L205
+ 2128 00ca 3B68     		ldr	r3, [r7]
+ 2129 00cc B3F5806F 		cmp	r3, #1024
+ 2130 00d0 04D0     		beq	.L205
+ 2131 00d2 40F20D41 		movw	r1, #1037
+ 2132 00d6 1448     		ldr	r0, .L209+8
+ 2133 00d8 FFF7FEFF 		bl	assert_failed
+ 2134              	.L205:
+ 2135 00dc 7B68     		ldr	r3, [r7, #4]
+ 2136 00de 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2137 00e0 9BB2     		uxth	r3, r3
+ 2138 00e2 FB60     		str	r3, [r7, #12]
+ 2139 00e4 7B68     		ldr	r3, [r7, #4]
+ 2140 00e6 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 2141 00e8 9BB2     		uxth	r3, r3
+ 2142 00ea BB60     		str	r3, [r7, #8]
+ 2143 00ec BB68     		ldr	r3, [r7, #8]
+ 2144 00ee 1B04     		lsls	r3, r3, #16
+ 2145 00f0 BB60     		str	r3, [r7, #8]
+ 2146 00f2 FA68     		ldr	r2, [r7, #12]
+ 2147 00f4 BB68     		ldr	r3, [r7, #8]
+ 2148 00f6 1343     		orrs	r3, r3, r2
+ 2149 00f8 23F07F43 		bic	r3, r3, #-16777216
+ 2150 00fc 3B61     		str	r3, [r7, #16]
+ 2151 00fe 3A69     		ldr	r2, [r7, #16]
+ 2152 0100 3B68     		ldr	r3, [r7]
+ 2153 0102 1340     		ands	r3, r3, r2
+ 2154 0104 3A68     		ldr	r2, [r7]
+ 2155 0106 9A42     		cmp	r2, r3
+ 2156 0108 02D1     		bne	.L206
+ 2157 010a 0123     		movs	r3, #1
+ 2158 010c FB75     		strb	r3, [r7, #23]
+ 2159 010e 01E0     		b	.L207
+ 2160              	.L206:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 38
+
+
+ 2161 0110 0023     		movs	r3, #0
+ 2162 0112 FB75     		strb	r3, [r7, #23]
+ 2163              	.L207:
+ 2164 0114 FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 2165 0116 1846     		mov	r0, r3
+ 2166 0118 1837     		adds	r7, r7, #24
+ 2167 011a BD46     		mov	sp, r7
+ 2168              		@ sp needed
+ 2169 011c 80BD     		pop	{r7, pc}
+ 2170              	.L210:
+ 2171 011e 00BF     		.align	2
+ 2172              	.L209:
+ 2173 0120 00540040 		.word	1073763328
+ 2174 0124 00580040 		.word	1073764352
+ 2175 0128 00000000 		.word	.LC0
+ 2176 012c 82000600 		.word	393346
+ 2177 0130 80008600 		.word	8781952
+ 2178 0134 40000200 		.word	131136
+ 2179 0138 40008200 		.word	8519744
+ 2180 013c 40001200 		.word	1179712
+ 2181 0140 84000600 		.word	393348
+ 2182 0144 84008600 		.word	8781956
+ 2183 0148 84001600 		.word	1441924
+ 2184 014c 01000300 		.word	196609
+ 2185 0150 82000700 		.word	458882
+ 2186 0154 02000300 		.word	196610
+ 2187 0158 40000300 		.word	196672
+ 2188 015c 84000700 		.word	458884
+ 2189 0160 80000700 		.word	458880
+ 2190 0164 08000300 		.word	196616
+ 2192              		.section	.text.I2C_GetLastEvent,"ax",%progbits
+ 2193              		.align	1
+ 2194              		.global	I2C_GetLastEvent
+ 2195              		.syntax unified
+ 2196              		.thumb
+ 2197              		.thumb_func
+ 2199              	I2C_GetLastEvent:
+ 2200              		@ args = 0, pretend = 0, frame = 24
+ 2201              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2202 0000 80B5     		push	{r7, lr}
+ 2203 0002 86B0     		sub	sp, sp, #24
+ 2204 0004 00AF     		add	r7, sp, #0
+ 2205 0006 7860     		str	r0, [r7, #4]
+ 2206 0008 0023     		movs	r3, #0
+ 2207 000a 7B61     		str	r3, [r7, #20]
+ 2208 000c 0023     		movs	r3, #0
+ 2209 000e 3B61     		str	r3, [r7, #16]
+ 2210 0010 0023     		movs	r3, #0
+ 2211 0012 FB60     		str	r3, [r7, #12]
+ 2212 0014 7B68     		ldr	r3, [r7, #4]
+ 2213 0016 114A     		ldr	r2, .L214
+ 2214 0018 9342     		cmp	r3, r2
+ 2215 001a 08D0     		beq	.L212
+ 2216 001c 7B68     		ldr	r3, [r7, #4]
+ 2217 001e 104A     		ldr	r2, .L214+4
+ 2218 0020 9342     		cmp	r3, r2
+ 2219 0022 04D0     		beq	.L212
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 39
+
+
+ 2220 0024 40F23B41 		movw	r1, #1083
+ 2221 0028 0E48     		ldr	r0, .L214+8
+ 2222 002a FFF7FEFF 		bl	assert_failed
+ 2223              	.L212:
+ 2224 002e 7B68     		ldr	r3, [r7, #4]
+ 2225 0030 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2226 0032 9BB2     		uxth	r3, r3
+ 2227 0034 3B61     		str	r3, [r7, #16]
+ 2228 0036 7B68     		ldr	r3, [r7, #4]
+ 2229 0038 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 2230 003a 9BB2     		uxth	r3, r3
+ 2231 003c FB60     		str	r3, [r7, #12]
+ 2232 003e FB68     		ldr	r3, [r7, #12]
+ 2233 0040 1B04     		lsls	r3, r3, #16
+ 2234 0042 FB60     		str	r3, [r7, #12]
+ 2235 0044 3A69     		ldr	r2, [r7, #16]
+ 2236 0046 FB68     		ldr	r3, [r7, #12]
+ 2237 0048 1343     		orrs	r3, r3, r2
+ 2238 004a 23F07F43 		bic	r3, r3, #-16777216
+ 2239 004e 7B61     		str	r3, [r7, #20]
+ 2240 0050 7B69     		ldr	r3, [r7, #20]
+ 2241 0052 1846     		mov	r0, r3
+ 2242 0054 1837     		adds	r7, r7, #24
+ 2243 0056 BD46     		mov	sp, r7
+ 2244              		@ sp needed
+ 2245 0058 80BD     		pop	{r7, pc}
+ 2246              	.L215:
+ 2247 005a 00BF     		.align	2
+ 2248              	.L214:
+ 2249 005c 00540040 		.word	1073763328
+ 2250 0060 00580040 		.word	1073764352
+ 2251 0064 00000000 		.word	.LC0
+ 2253              		.section	.text.I2C_GetFlagStatus,"ax",%progbits
+ 2254              		.align	1
+ 2255              		.global	I2C_GetFlagStatus
+ 2256              		.syntax unified
+ 2257              		.thumb
+ 2258              		.thumb_func
+ 2260              	I2C_GetFlagStatus:
+ 2261              		@ args = 0, pretend = 0, frame = 24
+ 2262              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2263 0000 80B5     		push	{r7, lr}
+ 2264 0002 86B0     		sub	sp, sp, #24
+ 2265 0004 00AF     		add	r7, sp, #0
+ 2266 0006 7860     		str	r0, [r7, #4]
+ 2267 0008 3960     		str	r1, [r7]
+ 2268 000a 0023     		movs	r3, #0
+ 2269 000c FB75     		strb	r3, [r7, #23]
+ 2270 000e 0023     		movs	r3, #0
+ 2271 0010 3B61     		str	r3, [r7, #16]
+ 2272 0012 0023     		movs	r3, #0
+ 2273 0014 FB60     		str	r3, [r7, #12]
+ 2274 0016 7B68     		ldr	r3, [r7, #4]
+ 2275 0018 454A     		ldr	r2, .L224
+ 2276 001a 9342     		cmp	r3, r2
+ 2277 001c 08D0     		beq	.L217
+ 2278 001e 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 40
+
+
+ 2279 0020 444A     		ldr	r2, .L224+4
+ 2280 0022 9342     		cmp	r3, r2
+ 2281 0024 04D0     		beq	.L217
+ 2282 0026 40F27241 		movw	r1, #1138
+ 2283 002a 4348     		ldr	r0, .L224+8
+ 2284 002c FFF7FEFF 		bl	assert_failed
+ 2285              	.L217:
+ 2286 0030 3B68     		ldr	r3, [r7]
+ 2287 0032 B3F5000F 		cmp	r3, #8388608
+ 2288 0036 54D0     		beq	.L218
+ 2289 0038 3B68     		ldr	r3, [r7]
+ 2290 003a B3F5800F 		cmp	r3, #4194304
+ 2291 003e 50D0     		beq	.L218
+ 2292 0040 3B68     		ldr	r3, [r7]
+ 2293 0042 B3F5001F 		cmp	r3, #2097152
+ 2294 0046 4CD0     		beq	.L218
+ 2295 0048 3B68     		ldr	r3, [r7]
+ 2296 004a B3F5801F 		cmp	r3, #1048576
+ 2297 004e 48D0     		beq	.L218
+ 2298 0050 3B68     		ldr	r3, [r7]
+ 2299 0052 B3F5802F 		cmp	r3, #262144
+ 2300 0056 44D0     		beq	.L218
+ 2301 0058 3B68     		ldr	r3, [r7]
+ 2302 005a B3F5003F 		cmp	r3, #131072
+ 2303 005e 40D0     		beq	.L218
+ 2304 0060 3B68     		ldr	r3, [r7]
+ 2305 0062 B3F5803F 		cmp	r3, #65536
+ 2306 0066 3CD0     		beq	.L218
+ 2307 0068 3B68     		ldr	r3, [r7]
+ 2308 006a 344A     		ldr	r2, .L224+12
+ 2309 006c 9342     		cmp	r3, r2
+ 2310 006e 38D0     		beq	.L218
+ 2311 0070 3B68     		ldr	r3, [r7]
+ 2312 0072 334A     		ldr	r2, .L224+16
+ 2313 0074 9342     		cmp	r3, r2
+ 2314 0076 34D0     		beq	.L218
+ 2315 0078 3B68     		ldr	r3, [r7]
+ 2316 007a B3F1102F 		cmp	r3, #268439552
+ 2317 007e 30D0     		beq	.L218
+ 2318 0080 3B68     		ldr	r3, [r7]
+ 2319 0082 304A     		ldr	r2, .L224+20
+ 2320 0084 9342     		cmp	r3, r2
+ 2321 0086 2CD0     		beq	.L218
+ 2322 0088 3B68     		ldr	r3, [r7]
+ 2323 008a 2F4A     		ldr	r2, .L224+24
+ 2324 008c 9342     		cmp	r3, r2
+ 2325 008e 28D0     		beq	.L218
+ 2326 0090 3B68     		ldr	r3, [r7]
+ 2327 0092 2E4A     		ldr	r2, .L224+28
+ 2328 0094 9342     		cmp	r3, r2
+ 2329 0096 24D0     		beq	.L218
+ 2330 0098 3B68     		ldr	r3, [r7]
+ 2331 009a 2D4A     		ldr	r2, .L224+32
+ 2332 009c 9342     		cmp	r3, r2
+ 2333 009e 20D0     		beq	.L218
+ 2334 00a0 3B68     		ldr	r3, [r7]
+ 2335 00a2 2C4A     		ldr	r2, .L224+36
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 41
+
+
+ 2336 00a4 9342     		cmp	r3, r2
+ 2337 00a6 1CD0     		beq	.L218
+ 2338 00a8 3B68     		ldr	r3, [r7]
+ 2339 00aa 2B4A     		ldr	r2, .L224+40
+ 2340 00ac 9342     		cmp	r3, r2
+ 2341 00ae 18D0     		beq	.L218
+ 2342 00b0 3B68     		ldr	r3, [r7]
+ 2343 00b2 2A4A     		ldr	r2, .L224+44
+ 2344 00b4 9342     		cmp	r3, r2
+ 2345 00b6 14D0     		beq	.L218
+ 2346 00b8 3B68     		ldr	r3, [r7]
+ 2347 00ba 294A     		ldr	r2, .L224+48
+ 2348 00bc 9342     		cmp	r3, r2
+ 2349 00be 10D0     		beq	.L218
+ 2350 00c0 3B68     		ldr	r3, [r7]
+ 2351 00c2 284A     		ldr	r2, .L224+52
+ 2352 00c4 9342     		cmp	r3, r2
+ 2353 00c6 0CD0     		beq	.L218
+ 2354 00c8 3B68     		ldr	r3, [r7]
+ 2355 00ca 274A     		ldr	r2, .L224+56
+ 2356 00cc 9342     		cmp	r3, r2
+ 2357 00ce 08D0     		beq	.L218
+ 2358 00d0 3B68     		ldr	r3, [r7]
+ 2359 00d2 264A     		ldr	r2, .L224+60
+ 2360 00d4 9342     		cmp	r3, r2
+ 2361 00d6 04D0     		beq	.L218
+ 2362 00d8 40F27341 		movw	r1, #1139
+ 2363 00dc 1648     		ldr	r0, .L224+8
+ 2364 00de FFF7FEFF 		bl	assert_failed
+ 2365              	.L218:
+ 2366 00e2 7B68     		ldr	r3, [r7, #4]
+ 2367 00e4 FB60     		str	r3, [r7, #12]
+ 2368 00e6 3B68     		ldr	r3, [r7]
+ 2369 00e8 1B0F     		lsrs	r3, r3, #28
+ 2370 00ea 3B61     		str	r3, [r7, #16]
+ 2371 00ec 3B68     		ldr	r3, [r7]
+ 2372 00ee 23F07F43 		bic	r3, r3, #-16777216
+ 2373 00f2 3B60     		str	r3, [r7]
+ 2374 00f4 3B69     		ldr	r3, [r7, #16]
+ 2375 00f6 002B     		cmp	r3, #0
+ 2376 00f8 03D0     		beq	.L219
+ 2377 00fa FB68     		ldr	r3, [r7, #12]
+ 2378 00fc 1433     		adds	r3, r3, #20
+ 2379 00fe FB60     		str	r3, [r7, #12]
+ 2380 0100 05E0     		b	.L220
+ 2381              	.L219:
+ 2382 0102 3B68     		ldr	r3, [r7]
+ 2383 0104 1B0C     		lsrs	r3, r3, #16
+ 2384 0106 3B60     		str	r3, [r7]
+ 2385 0108 FB68     		ldr	r3, [r7, #12]
+ 2386 010a 1833     		adds	r3, r3, #24
+ 2387 010c FB60     		str	r3, [r7, #12]
+ 2388              	.L220:
+ 2389 010e FB68     		ldr	r3, [r7, #12]
+ 2390 0110 1A68     		ldr	r2, [r3]
+ 2391 0112 3B68     		ldr	r3, [r7]
+ 2392 0114 1340     		ands	r3, r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 42
+
+
+ 2393 0116 002B     		cmp	r3, #0
+ 2394 0118 02D0     		beq	.L221
+ 2395 011a 0123     		movs	r3, #1
+ 2396 011c FB75     		strb	r3, [r7, #23]
+ 2397 011e 01E0     		b	.L222
+ 2398              	.L221:
+ 2399 0120 0023     		movs	r3, #0
+ 2400 0122 FB75     		strb	r3, [r7, #23]
+ 2401              	.L222:
+ 2402 0124 FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 2403 0126 1846     		mov	r0, r3
+ 2404 0128 1837     		adds	r7, r7, #24
+ 2405 012a BD46     		mov	sp, r7
+ 2406              		@ sp needed
+ 2407 012c 80BD     		pop	{r7, pc}
+ 2408              	.L225:
+ 2409 012e 00BF     		.align	2
+ 2410              	.L224:
+ 2411 0130 00540040 		.word	1073763328
+ 2412 0134 00580040 		.word	1073764352
+ 2413 0138 00000000 		.word	.LC0
+ 2414 013c 00800010 		.word	268468224
+ 2415 0140 00400010 		.word	268451840
+ 2416 0144 00080010 		.word	268437504
+ 2417 0148 00040010 		.word	268436480
+ 2418 014c 00020010 		.word	268435968
+ 2419 0150 00010010 		.word	268435712
+ 2420 0154 80000010 		.word	268435584
+ 2421 0158 40000010 		.word	268435520
+ 2422 015c 10000010 		.word	268435472
+ 2423 0160 08000010 		.word	268435464
+ 2424 0164 04000010 		.word	268435460
+ 2425 0168 02000010 		.word	268435458
+ 2426 016c 01000010 		.word	268435457
+ 2428              		.section	.text.I2C_ClearFlag,"ax",%progbits
+ 2429              		.align	1
+ 2430              		.global	I2C_ClearFlag
+ 2431              		.syntax unified
+ 2432              		.thumb
+ 2433              		.thumb_func
+ 2435              	I2C_ClearFlag:
+ 2436              		@ args = 0, pretend = 0, frame = 16
+ 2437              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2438 0000 80B5     		push	{r7, lr}
+ 2439 0002 84B0     		sub	sp, sp, #16
+ 2440 0004 00AF     		add	r7, sp, #0
+ 2441 0006 7860     		str	r0, [r7, #4]
+ 2442 0008 3960     		str	r1, [r7]
+ 2443 000a 0023     		movs	r3, #0
+ 2444 000c FB60     		str	r3, [r7, #12]
+ 2445 000e 7B68     		ldr	r3, [r7, #4]
+ 2446 0010 134A     		ldr	r2, .L230
+ 2447 0012 9342     		cmp	r3, r2
+ 2448 0014 08D0     		beq	.L227
+ 2449 0016 7B68     		ldr	r3, [r7, #4]
+ 2450 0018 124A     		ldr	r2, .L230+4
+ 2451 001a 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 43
+
+
+ 2452 001c 04D0     		beq	.L227
+ 2453 001e 40F2BF41 		movw	r1, #1215
+ 2454 0022 1148     		ldr	r0, .L230+8
+ 2455 0024 FFF7FEFF 		bl	assert_failed
+ 2456              	.L227:
+ 2457 0028 3A68     		ldr	r2, [r7]
+ 2458 002a 42F2FF03 		movw	r3, #8447
+ 2459 002e 1340     		ands	r3, r3, r2
+ 2460 0030 002B     		cmp	r3, #0
+ 2461 0032 02D1     		bne	.L228
+ 2462 0034 3B68     		ldr	r3, [r7]
+ 2463 0036 002B     		cmp	r3, #0
+ 2464 0038 04D1     		bne	.L229
+ 2465              	.L228:
+ 2466 003a 4FF49861 		mov	r1, #1216
+ 2467 003e 0A48     		ldr	r0, .L230+8
+ 2468 0040 FFF7FEFF 		bl	assert_failed
+ 2469              	.L229:
+ 2470 0044 3B68     		ldr	r3, [r7]
+ 2471 0046 23F07F43 		bic	r3, r3, #-16777216
+ 2472 004a FB60     		str	r3, [r7, #12]
+ 2473 004c FB68     		ldr	r3, [r7, #12]
+ 2474 004e 9BB2     		uxth	r3, r3
+ 2475 0050 DB43     		mvns	r3, r3
+ 2476 0052 9AB2     		uxth	r2, r3
+ 2477 0054 7B68     		ldr	r3, [r7, #4]
+ 2478 0056 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2479 0058 00BF     		nop
+ 2480 005a 1037     		adds	r7, r7, #16
+ 2481 005c BD46     		mov	sp, r7
+ 2482              		@ sp needed
+ 2483 005e 80BD     		pop	{r7, pc}
+ 2484              	.L231:
+ 2485              		.align	2
+ 2486              	.L230:
+ 2487 0060 00540040 		.word	1073763328
+ 2488 0064 00580040 		.word	1073764352
+ 2489 0068 00000000 		.word	.LC0
+ 2491              		.section	.text.I2C_GetITStatus,"ax",%progbits
+ 2492              		.align	1
+ 2493              		.global	I2C_GetITStatus
+ 2494              		.syntax unified
+ 2495              		.thumb
+ 2496              		.thumb_func
+ 2498              	I2C_GetITStatus:
+ 2499              		@ args = 0, pretend = 0, frame = 16
+ 2500              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2501 0000 80B5     		push	{r7, lr}
+ 2502 0002 84B0     		sub	sp, sp, #16
+ 2503 0004 00AF     		add	r7, sp, #0
+ 2504 0006 7860     		str	r0, [r7, #4]
+ 2505 0008 3960     		str	r1, [r7]
+ 2506 000a 0023     		movs	r3, #0
+ 2507 000c FB73     		strb	r3, [r7, #15]
+ 2508 000e 0023     		movs	r3, #0
+ 2509 0010 BB60     		str	r3, [r7, #8]
+ 2510 0012 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 44
+
+
+ 2511 0014 354A     		ldr	r2, .L238
+ 2512 0016 9342     		cmp	r3, r2
+ 2513 0018 08D0     		beq	.L233
+ 2514 001a 7B68     		ldr	r3, [r7, #4]
+ 2515 001c 344A     		ldr	r2, .L238+4
+ 2516 001e 9342     		cmp	r3, r2
+ 2517 0020 04D0     		beq	.L233
+ 2518 0022 40F2E341 		movw	r1, #1251
+ 2519 0026 3348     		ldr	r0, .L238+8
+ 2520 0028 FFF7FEFF 		bl	assert_failed
+ 2521              	.L233:
+ 2522 002c 3B68     		ldr	r3, [r7]
+ 2523 002e 324A     		ldr	r2, .L238+12
+ 2524 0030 9342     		cmp	r3, r2
+ 2525 0032 38D0     		beq	.L234
+ 2526 0034 3B68     		ldr	r3, [r7]
+ 2527 0036 314A     		ldr	r2, .L238+16
+ 2528 0038 9342     		cmp	r3, r2
+ 2529 003a 34D0     		beq	.L234
+ 2530 003c 3B68     		ldr	r3, [r7]
+ 2531 003e 304A     		ldr	r2, .L238+20
+ 2532 0040 9342     		cmp	r3, r2
+ 2533 0042 30D0     		beq	.L234
+ 2534 0044 3B68     		ldr	r3, [r7]
+ 2535 0046 2F4A     		ldr	r2, .L238+24
+ 2536 0048 9342     		cmp	r3, r2
+ 2537 004a 2CD0     		beq	.L234
+ 2538 004c 3B68     		ldr	r3, [r7]
+ 2539 004e 2E4A     		ldr	r2, .L238+28
+ 2540 0050 9342     		cmp	r3, r2
+ 2541 0052 28D0     		beq	.L234
+ 2542 0054 3B68     		ldr	r3, [r7]
+ 2543 0056 2D4A     		ldr	r2, .L238+32
+ 2544 0058 9342     		cmp	r3, r2
+ 2545 005a 24D0     		beq	.L234
+ 2546 005c 3B68     		ldr	r3, [r7]
+ 2547 005e B3F1012F 		cmp	r3, #16777472
+ 2548 0062 20D0     		beq	.L234
+ 2549 0064 3B68     		ldr	r3, [r7]
+ 2550 0066 2A4A     		ldr	r2, .L238+36
+ 2551 0068 9342     		cmp	r3, r2
+ 2552 006a 1CD0     		beq	.L234
+ 2553 006c 3B68     		ldr	r3, [r7]
+ 2554 006e 294A     		ldr	r2, .L238+40
+ 2555 0070 9342     		cmp	r3, r2
+ 2556 0072 18D0     		beq	.L234
+ 2557 0074 3B68     		ldr	r3, [r7]
+ 2558 0076 284A     		ldr	r2, .L238+44
+ 2559 0078 9342     		cmp	r3, r2
+ 2560 007a 14D0     		beq	.L234
+ 2561 007c 3B68     		ldr	r3, [r7]
+ 2562 007e 274A     		ldr	r2, .L238+48
+ 2563 0080 9342     		cmp	r3, r2
+ 2564 0082 10D0     		beq	.L234
+ 2565 0084 3B68     		ldr	r3, [r7]
+ 2566 0086 264A     		ldr	r2, .L238+52
+ 2567 0088 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 45
+
+
+ 2568 008a 0CD0     		beq	.L234
+ 2569 008c 3B68     		ldr	r3, [r7]
+ 2570 008e 254A     		ldr	r2, .L238+56
+ 2571 0090 9342     		cmp	r3, r2
+ 2572 0092 08D0     		beq	.L234
+ 2573 0094 3B68     		ldr	r3, [r7]
+ 2574 0096 244A     		ldr	r2, .L238+60
+ 2575 0098 9342     		cmp	r3, r2
+ 2576 009a 04D0     		beq	.L234
+ 2577 009c 40F2E441 		movw	r1, #1252
+ 2578 00a0 1448     		ldr	r0, .L238+8
+ 2579 00a2 FFF7FEFF 		bl	assert_failed
+ 2580              	.L234:
+ 2581 00a6 3B68     		ldr	r3, [r7]
+ 2582 00a8 1B0C     		lsrs	r3, r3, #16
+ 2583 00aa 7A68     		ldr	r2, [r7, #4]
+ 2584 00ac 9288     		ldrh	r2, [r2, #4]	@ movhi
+ 2585 00ae 92B2     		uxth	r2, r2
+ 2586 00b0 1340     		ands	r3, r3, r2
+ 2587 00b2 03F4E063 		and	r3, r3, #1792
+ 2588 00b6 BB60     		str	r3, [r7, #8]
+ 2589 00b8 3B68     		ldr	r3, [r7]
+ 2590 00ba 23F07F43 		bic	r3, r3, #-16777216
+ 2591 00be 3B60     		str	r3, [r7]
+ 2592 00c0 7B68     		ldr	r3, [r7, #4]
+ 2593 00c2 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2594 00c4 9BB2     		uxth	r3, r3
+ 2595 00c6 1A46     		mov	r2, r3
+ 2596 00c8 3B68     		ldr	r3, [r7]
+ 2597 00ca 1340     		ands	r3, r3, r2
+ 2598 00cc 002B     		cmp	r3, #0
+ 2599 00ce 05D0     		beq	.L235
+ 2600 00d0 BB68     		ldr	r3, [r7, #8]
+ 2601 00d2 002B     		cmp	r3, #0
+ 2602 00d4 02D0     		beq	.L235
+ 2603 00d6 0123     		movs	r3, #1
+ 2604 00d8 FB73     		strb	r3, [r7, #15]
+ 2605 00da 01E0     		b	.L236
+ 2606              	.L235:
+ 2607 00dc 0023     		movs	r3, #0
+ 2608 00de FB73     		strb	r3, [r7, #15]
+ 2609              	.L236:
+ 2610 00e0 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 2611 00e2 1846     		mov	r0, r3
+ 2612 00e4 1037     		adds	r7, r7, #16
+ 2613 00e6 BD46     		mov	sp, r7
+ 2614              		@ sp needed
+ 2615 00e8 80BD     		pop	{r7, pc}
+ 2616              	.L239:
+ 2617 00ea 00BF     		.align	2
+ 2618              	.L238:
+ 2619 00ec 00540040 		.word	1073763328
+ 2620 00f0 00580040 		.word	1073764352
+ 2621 00f4 00000000 		.word	.LC0
+ 2622 00f8 00800001 		.word	16809984
+ 2623 00fc 00400001 		.word	16793600
+ 2624 0100 00100001 		.word	16781312
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 46
+
+
+ 2625 0104 00080001 		.word	16779264
+ 2626 0108 00040001 		.word	16778240
+ 2627 010c 00020001 		.word	16777728
+ 2628 0110 80000006 		.word	100663424
+ 2629 0114 40000006 		.word	100663360
+ 2630 0118 10000002 		.word	33554448
+ 2631 011c 08000002 		.word	33554440
+ 2632 0120 04000002 		.word	33554436
+ 2633 0124 02000002 		.word	33554434
+ 2634 0128 01000002 		.word	33554433
+ 2636              		.section	.text.I2C_ClearITPendingBit,"ax",%progbits
+ 2637              		.align	1
+ 2638              		.global	I2C_ClearITPendingBit
+ 2639              		.syntax unified
+ 2640              		.thumb
+ 2641              		.thumb_func
+ 2643              	I2C_ClearITPendingBit:
+ 2644              		@ args = 0, pretend = 0, frame = 16
+ 2645              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2646 0000 80B5     		push	{r7, lr}
+ 2647 0002 84B0     		sub	sp, sp, #16
+ 2648 0004 00AF     		add	r7, sp, #0
+ 2649 0006 7860     		str	r0, [r7, #4]
+ 2650 0008 3960     		str	r1, [r7]
+ 2651 000a 0023     		movs	r3, #0
+ 2652 000c FB60     		str	r3, [r7, #12]
+ 2653 000e 7B68     		ldr	r3, [r7, #4]
+ 2654 0010 134A     		ldr	r2, .L244
+ 2655 0012 9342     		cmp	r3, r2
+ 2656 0014 08D0     		beq	.L241
+ 2657 0016 7B68     		ldr	r3, [r7, #4]
+ 2658 0018 124A     		ldr	r2, .L244+4
+ 2659 001a 9342     		cmp	r3, r2
+ 2660 001c 04D0     		beq	.L241
+ 2661 001e 40F21E51 		movw	r1, #1310
+ 2662 0022 1148     		ldr	r0, .L244+8
+ 2663 0024 FFF7FEFF 		bl	assert_failed
+ 2664              	.L241:
+ 2665 0028 3A68     		ldr	r2, [r7]
+ 2666 002a 42F2FF03 		movw	r3, #8447
+ 2667 002e 1340     		ands	r3, r3, r2
+ 2668 0030 002B     		cmp	r3, #0
+ 2669 0032 02D1     		bne	.L242
+ 2670 0034 3B68     		ldr	r3, [r7]
+ 2671 0036 002B     		cmp	r3, #0
+ 2672 0038 04D1     		bne	.L243
+ 2673              	.L242:
+ 2674 003a 40F21F51 		movw	r1, #1311
+ 2675 003e 0A48     		ldr	r0, .L244+8
+ 2676 0040 FFF7FEFF 		bl	assert_failed
+ 2677              	.L243:
+ 2678 0044 3B68     		ldr	r3, [r7]
+ 2679 0046 23F07F43 		bic	r3, r3, #-16777216
+ 2680 004a FB60     		str	r3, [r7, #12]
+ 2681 004c FB68     		ldr	r3, [r7, #12]
+ 2682 004e 9BB2     		uxth	r3, r3
+ 2683 0050 DB43     		mvns	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 47
+
+
+ 2684 0052 9AB2     		uxth	r2, r3
+ 2685 0054 7B68     		ldr	r3, [r7, #4]
+ 2686 0056 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2687 0058 00BF     		nop
+ 2688 005a 1037     		adds	r7, r7, #16
+ 2689 005c BD46     		mov	sp, r7
+ 2690              		@ sp needed
+ 2691 005e 80BD     		pop	{r7, pc}
+ 2692              	.L245:
+ 2693              		.align	2
+ 2694              	.L244:
+ 2695 0060 00540040 		.word	1073763328
+ 2696 0064 00580040 		.word	1073764352
+ 2697 0068 00000000 		.word	.LC0
+ 2699              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 48
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_i2c.c
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:20     .text.I2C_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:26     .text.I2C_DeInit:00000000 I2C_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:72     .text.I2C_DeInit:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:77     .text.I2C_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:83     .text.I2C_Init:00000000 I2C_Init
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:349    .text.I2C_Init:0000022c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:359    .text.I2C_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:365    .text.I2C_StructInit:00000000 I2C_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:399    .text.I2C_Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:405    .text.I2C_Cmd:00000000 I2C_Cmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:464    .text.I2C_Cmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:469    .text.I2C_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:475    .text.I2C_DMACmd:00000000 I2C_DMACmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:534    .text.I2C_DMACmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:539    .text.I2C_DMALastTransferCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:545    .text.I2C_DMALastTransferCmd:00000000 I2C_DMALastTransferCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:604    .text.I2C_DMALastTransferCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:609    .text.I2C_GenerateSTART:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:615    .text.I2C_GenerateSTART:00000000 I2C_GenerateSTART
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:674    .text.I2C_GenerateSTART:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:679    .text.I2C_GenerateSTOP:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:685    .text.I2C_GenerateSTOP:00000000 I2C_GenerateSTOP
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:744    .text.I2C_GenerateSTOP:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:749    .text.I2C_AcknowledgeConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:755    .text.I2C_AcknowledgeConfig:00000000 I2C_AcknowledgeConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:814    .text.I2C_AcknowledgeConfig:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:819    .text.I2C_OwnAddress2Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:825    .text.I2C_OwnAddress2Config:00000000 I2C_OwnAddress2Config
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:873    .text.I2C_OwnAddress2Config:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:878    .text.I2C_DualAddressCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:884    .text.I2C_DualAddressCmd:00000000 I2C_DualAddressCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:943    .text.I2C_DualAddressCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:948    .text.I2C_GeneralCallCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:954    .text.I2C_GeneralCallCmd:00000000 I2C_GeneralCallCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1013   .text.I2C_GeneralCallCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1018   .text.I2C_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1024   .text.I2C_ITConfig:00000000 I2C_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1102   .text.I2C_ITConfig:00000090 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1107   .text.I2C_SendData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1113   .text.I2C_SendData:00000000 I2C_SendData
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1146   .text.I2C_SendData:00000038 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1151   .text.I2C_ReceiveData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1157   .text.I2C_ReceiveData:00000000 I2C_ReceiveData
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1188   .text.I2C_ReceiveData:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1193   .text.I2C_Send7bitAddress:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1199   .text.I2C_Send7bitAddress:00000000 I2C_Send7bitAddress
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1256   .text.I2C_Send7bitAddress:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1261   .text.I2C_ReadRegister:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1267   .text.I2C_ReadRegister:00000000 I2C_ReadRegister
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1338   .text.I2C_ReadRegister:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1343   .text.I2C_SoftwareResetCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1349   .text.I2C_SoftwareResetCmd:00000000 I2C_SoftwareResetCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1409   .text.I2C_SoftwareResetCmd:00000070 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1414   .text.I2C_NACKPositionConfig:00000000 $t
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIxwere.s 			page 49
+
+
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1420   .text.I2C_NACKPositionConfig:00000000 I2C_NACKPositionConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1480   .text.I2C_NACKPositionConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1485   .text.I2C_SMBusAlertConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1491   .text.I2C_SMBusAlertConfig:00000000 I2C_SMBusAlertConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1551   .text.I2C_SMBusAlertConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1556   .text.I2C_TransmitPEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1562   .text.I2C_TransmitPEC:00000000 I2C_TransmitPEC
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1621   .text.I2C_TransmitPEC:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1626   .text.I2C_PECPositionConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1632   .text.I2C_PECPositionConfig:00000000 I2C_PECPositionConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1692   .text.I2C_PECPositionConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1697   .text.I2C_CalculatePEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1703   .text.I2C_CalculatePEC:00000000 I2C_CalculatePEC
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1762   .text.I2C_CalculatePEC:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1767   .text.I2C_GetPEC:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1773   .text.I2C_GetPEC:00000000 I2C_GetPEC
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1806   .text.I2C_GetPEC:00000038 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1811   .text.I2C_ARPCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1817   .text.I2C_ARPCmd:00000000 I2C_ARPCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1876   .text.I2C_ARPCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1881   .text.I2C_StretchClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1887   .text.I2C_StretchClockCmd:00000000 I2C_StretchClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1946   .text.I2C_StretchClockCmd:0000006c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1951   .text.I2C_FastModeDutyCycleConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:1957   .text.I2C_FastModeDutyCycleConfig:00000000 I2C_FastModeDutyCycleConfig
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2017   .text.I2C_FastModeDutyCycleConfig:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2022   .text.I2C_CheckEvent:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2028   .text.I2C_CheckEvent:00000000 I2C_CheckEvent
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2173   .text.I2C_CheckEvent:00000120 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2193   .text.I2C_GetLastEvent:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2199   .text.I2C_GetLastEvent:00000000 I2C_GetLastEvent
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2249   .text.I2C_GetLastEvent:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2254   .text.I2C_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2260   .text.I2C_GetFlagStatus:00000000 I2C_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2411   .text.I2C_GetFlagStatus:00000130 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2429   .text.I2C_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2435   .text.I2C_ClearFlag:00000000 I2C_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2487   .text.I2C_ClearFlag:00000060 $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2492   .text.I2C_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2498   .text.I2C_GetITStatus:00000000 I2C_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2619   .text.I2C_GetITStatus:000000ec $d
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2637   .text.I2C_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2643   .text.I2C_ClearITPendingBit:00000000 I2C_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccIxwere.s:2695   .text.I2C_ClearITPendingBit:00000060 $d
+
+UNDEFINED SYMBOLS
+assert_failed
+RCC_APB1PeriphResetCmd
+RCC_GetClocksFreq

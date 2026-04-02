@@ -1,0 +1,668 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_exti.c"
+  14              		.text
+  15              		.section	.text.EXTI_DeInit,"ax",%progbits
+  16              		.align	1
+  17              		.global	EXTI_DeInit
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	EXTI_DeInit:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25              		@ link register save eliminated.
+  26 0000 80B4     		push	{r7}
+  27 0002 00AF     		add	r7, sp, #0
+  28 0004 094B     		ldr	r3, .L2
+  29 0006 0022     		movs	r2, #0
+  30 0008 1A60     		str	r2, [r3]
+  31 000a 084B     		ldr	r3, .L2
+  32 000c 0022     		movs	r2, #0
+  33 000e 5A60     		str	r2, [r3, #4]
+  34 0010 064B     		ldr	r3, .L2
+  35 0012 0022     		movs	r2, #0
+  36 0014 9A60     		str	r2, [r3, #8]
+  37 0016 054B     		ldr	r3, .L2
+  38 0018 0022     		movs	r2, #0
+  39 001a DA60     		str	r2, [r3, #12]
+  40 001c 034B     		ldr	r3, .L2
+  41 001e 044A     		ldr	r2, .L2+4
+  42 0020 5A61     		str	r2, [r3, #20]
+  43 0022 00BF     		nop
+  44 0024 BD46     		mov	sp, r7
+  45              		@ sp needed
+  46 0026 80BC     		pop	{r7}
+  47 0028 7047     		bx	lr
+  48              	.L3:
+  49 002a 00BF     		.align	2
+  50              	.L2:
+  51 002c 00040140 		.word	1073808384
+  52 0030 FFFF0F00 		.word	1048575
+  54              		.section	.rodata
+  55              		.align	2
+  56              	.LC0:
+  57 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_exti.c\000"
+  57      6572732F 
+  57      53544D33 
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 2
+
+
+  57      32463178 
+  57      785F4841 
+  58              		.section	.text.EXTI_Init,"ax",%progbits
+  59              		.align	1
+  60              		.global	EXTI_Init
+  61              		.syntax unified
+  62              		.thumb
+  63              		.thumb_func
+  65              	EXTI_Init:
+  66              		@ args = 0, pretend = 0, frame = 16
+  67              		@ frame_needed = 1, uses_anonymous_args = 0
+  68 0000 80B5     		push	{r7, lr}
+  69 0002 84B0     		sub	sp, sp, #16
+  70 0004 00AF     		add	r7, sp, #0
+  71 0006 7860     		str	r0, [r7, #4]
+  72 0008 0023     		movs	r3, #0
+  73 000a FB60     		str	r3, [r7, #12]
+  74 000c 7B68     		ldr	r3, [r7, #4]
+  75 000e 1B79     		ldrb	r3, [r3, #4]	@ zero_extendqisi2
+  76 0010 002B     		cmp	r3, #0
+  77 0012 07D0     		beq	.L5
+  78 0014 7B68     		ldr	r3, [r7, #4]
+  79 0016 1B79     		ldrb	r3, [r3, #4]	@ zero_extendqisi2
+  80 0018 042B     		cmp	r3, #4
+  81 001a 03D0     		beq	.L5
+  82 001c 6921     		movs	r1, #105
+  83 001e 4A48     		ldr	r0, .L14
+  84 0020 FFF7FEFF 		bl	assert_failed
+  85              	.L5:
+  86 0024 7B68     		ldr	r3, [r7, #4]
+  87 0026 5B79     		ldrb	r3, [r3, #5]	@ zero_extendqisi2
+  88 0028 082B     		cmp	r3, #8
+  89 002a 0BD0     		beq	.L6
+  90 002c 7B68     		ldr	r3, [r7, #4]
+  91 002e 5B79     		ldrb	r3, [r3, #5]	@ zero_extendqisi2
+  92 0030 0C2B     		cmp	r3, #12
+  93 0032 07D0     		beq	.L6
+  94 0034 7B68     		ldr	r3, [r7, #4]
+  95 0036 5B79     		ldrb	r3, [r3, #5]	@ zero_extendqisi2
+  96 0038 102B     		cmp	r3, #16
+  97 003a 03D0     		beq	.L6
+  98 003c 6A21     		movs	r1, #106
+  99 003e 4248     		ldr	r0, .L14
+ 100 0040 FFF7FEFF 		bl	assert_failed
+ 101              	.L6:
+ 102 0044 7B68     		ldr	r3, [r7, #4]
+ 103 0046 1B68     		ldr	r3, [r3]
+ 104 0048 B3F5801F 		cmp	r3, #1048576
+ 105 004c 03D2     		bcs	.L7
+ 106 004e 7B68     		ldr	r3, [r7, #4]
+ 107 0050 1B68     		ldr	r3, [r3]
+ 108 0052 002B     		cmp	r3, #0
+ 109 0054 03D1     		bne	.L8
+ 110              	.L7:
+ 111 0056 6B21     		movs	r1, #107
+ 112 0058 3B48     		ldr	r0, .L14
+ 113 005a FFF7FEFF 		bl	assert_failed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 3
+
+
+ 114              	.L8:
+ 115 005e 7B68     		ldr	r3, [r7, #4]
+ 116 0060 9B79     		ldrb	r3, [r3, #6]	@ zero_extendqisi2
+ 117 0062 002B     		cmp	r3, #0
+ 118 0064 07D0     		beq	.L9
+ 119 0066 7B68     		ldr	r3, [r7, #4]
+ 120 0068 9B79     		ldrb	r3, [r3, #6]	@ zero_extendqisi2
+ 121 006a 012B     		cmp	r3, #1
+ 122 006c 03D0     		beq	.L9
+ 123 006e 6C21     		movs	r1, #108
+ 124 0070 3548     		ldr	r0, .L14
+ 125 0072 FFF7FEFF 		bl	assert_failed
+ 126              	.L9:
+ 127 0076 354B     		ldr	r3, .L14+4
+ 128 0078 FB60     		str	r3, [r7, #12]
+ 129 007a 7B68     		ldr	r3, [r7, #4]
+ 130 007c 9B79     		ldrb	r3, [r3, #6]	@ zero_extendqisi2
+ 131 007e 002B     		cmp	r3, #0
+ 132 0080 4FD0     		beq	.L10
+ 133 0082 324B     		ldr	r3, .L14+4
+ 134 0084 1A68     		ldr	r2, [r3]
+ 135 0086 7B68     		ldr	r3, [r7, #4]
+ 136 0088 1B68     		ldr	r3, [r3]
+ 137 008a DB43     		mvns	r3, r3
+ 138 008c 2F49     		ldr	r1, .L14+4
+ 139 008e 1340     		ands	r3, r3, r2
+ 140 0090 0B60     		str	r3, [r1]
+ 141 0092 2E4B     		ldr	r3, .L14+4
+ 142 0094 5A68     		ldr	r2, [r3, #4]
+ 143 0096 7B68     		ldr	r3, [r7, #4]
+ 144 0098 1B68     		ldr	r3, [r3]
+ 145 009a DB43     		mvns	r3, r3
+ 146 009c 2B49     		ldr	r1, .L14+4
+ 147 009e 1340     		ands	r3, r3, r2
+ 148 00a0 4B60     		str	r3, [r1, #4]
+ 149 00a2 7B68     		ldr	r3, [r7, #4]
+ 150 00a4 1B79     		ldrb	r3, [r3, #4]	@ zero_extendqisi2
+ 151 00a6 1A46     		mov	r2, r3
+ 152 00a8 FB68     		ldr	r3, [r7, #12]
+ 153 00aa 1344     		add	r3, r3, r2
+ 154 00ac FB60     		str	r3, [r7, #12]
+ 155 00ae FB68     		ldr	r3, [r7, #12]
+ 156 00b0 1968     		ldr	r1, [r3]
+ 157 00b2 7B68     		ldr	r3, [r7, #4]
+ 158 00b4 1A68     		ldr	r2, [r3]
+ 159 00b6 FB68     		ldr	r3, [r7, #12]
+ 160 00b8 0A43     		orrs	r2, r2, r1
+ 161 00ba 1A60     		str	r2, [r3]
+ 162 00bc 234B     		ldr	r3, .L14+4
+ 163 00be 9A68     		ldr	r2, [r3, #8]
+ 164 00c0 7B68     		ldr	r3, [r7, #4]
+ 165 00c2 1B68     		ldr	r3, [r3]
+ 166 00c4 DB43     		mvns	r3, r3
+ 167 00c6 2149     		ldr	r1, .L14+4
+ 168 00c8 1340     		ands	r3, r3, r2
+ 169 00ca 8B60     		str	r3, [r1, #8]
+ 170 00cc 1F4B     		ldr	r3, .L14+4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 4
+
+
+ 171 00ce DA68     		ldr	r2, [r3, #12]
+ 172 00d0 7B68     		ldr	r3, [r7, #4]
+ 173 00d2 1B68     		ldr	r3, [r3]
+ 174 00d4 DB43     		mvns	r3, r3
+ 175 00d6 1D49     		ldr	r1, .L14+4
+ 176 00d8 1340     		ands	r3, r3, r2
+ 177 00da CB60     		str	r3, [r1, #12]
+ 178 00dc 7B68     		ldr	r3, [r7, #4]
+ 179 00de 5B79     		ldrb	r3, [r3, #5]	@ zero_extendqisi2
+ 180 00e0 102B     		cmp	r3, #16
+ 181 00e2 0ED1     		bne	.L11
+ 182 00e4 194B     		ldr	r3, .L14+4
+ 183 00e6 9A68     		ldr	r2, [r3, #8]
+ 184 00e8 7B68     		ldr	r3, [r7, #4]
+ 185 00ea 1B68     		ldr	r3, [r3]
+ 186 00ec 1749     		ldr	r1, .L14+4
+ 187 00ee 1343     		orrs	r3, r3, r2
+ 188 00f0 8B60     		str	r3, [r1, #8]
+ 189 00f2 164B     		ldr	r3, .L14+4
+ 190 00f4 DA68     		ldr	r2, [r3, #12]
+ 191 00f6 7B68     		ldr	r3, [r7, #4]
+ 192 00f8 1B68     		ldr	r3, [r3]
+ 193 00fa 1449     		ldr	r1, .L14+4
+ 194 00fc 1343     		orrs	r3, r3, r2
+ 195 00fe CB60     		str	r3, [r1, #12]
+ 196 0100 1DE0     		b	.L13
+ 197              	.L11:
+ 198 0102 124B     		ldr	r3, .L14+4
+ 199 0104 FB60     		str	r3, [r7, #12]
+ 200 0106 7B68     		ldr	r3, [r7, #4]
+ 201 0108 5B79     		ldrb	r3, [r3, #5]	@ zero_extendqisi2
+ 202 010a 1A46     		mov	r2, r3
+ 203 010c FB68     		ldr	r3, [r7, #12]
+ 204 010e 1344     		add	r3, r3, r2
+ 205 0110 FB60     		str	r3, [r7, #12]
+ 206 0112 FB68     		ldr	r3, [r7, #12]
+ 207 0114 1968     		ldr	r1, [r3]
+ 208 0116 7B68     		ldr	r3, [r7, #4]
+ 209 0118 1A68     		ldr	r2, [r3]
+ 210 011a FB68     		ldr	r3, [r7, #12]
+ 211 011c 0A43     		orrs	r2, r2, r1
+ 212 011e 1A60     		str	r2, [r3]
+ 213 0120 0DE0     		b	.L13
+ 214              	.L10:
+ 215 0122 7B68     		ldr	r3, [r7, #4]
+ 216 0124 1B79     		ldrb	r3, [r3, #4]	@ zero_extendqisi2
+ 217 0126 1A46     		mov	r2, r3
+ 218 0128 FB68     		ldr	r3, [r7, #12]
+ 219 012a 1344     		add	r3, r3, r2
+ 220 012c FB60     		str	r3, [r7, #12]
+ 221 012e FB68     		ldr	r3, [r7, #12]
+ 222 0130 1968     		ldr	r1, [r3]
+ 223 0132 7B68     		ldr	r3, [r7, #4]
+ 224 0134 1B68     		ldr	r3, [r3]
+ 225 0136 DA43     		mvns	r2, r3
+ 226 0138 FB68     		ldr	r3, [r7, #12]
+ 227 013a 0A40     		ands	r2, r2, r1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 5
+
+
+ 228 013c 1A60     		str	r2, [r3]
+ 229              	.L13:
+ 230 013e 00BF     		nop
+ 231 0140 1037     		adds	r7, r7, #16
+ 232 0142 BD46     		mov	sp, r7
+ 233              		@ sp needed
+ 234 0144 80BD     		pop	{r7, pc}
+ 235              	.L15:
+ 236 0146 00BF     		.align	2
+ 237              	.L14:
+ 238 0148 00000000 		.word	.LC0
+ 239 014c 00040140 		.word	1073808384
+ 241              		.section	.text.EXTI_StructInit,"ax",%progbits
+ 242              		.align	1
+ 243              		.global	EXTI_StructInit
+ 244              		.syntax unified
+ 245              		.thumb
+ 246              		.thumb_func
+ 248              	EXTI_StructInit:
+ 249              		@ args = 0, pretend = 0, frame = 8
+ 250              		@ frame_needed = 1, uses_anonymous_args = 0
+ 251              		@ link register save eliminated.
+ 252 0000 80B4     		push	{r7}
+ 253 0002 83B0     		sub	sp, sp, #12
+ 254 0004 00AF     		add	r7, sp, #0
+ 255 0006 7860     		str	r0, [r7, #4]
+ 256 0008 7B68     		ldr	r3, [r7, #4]
+ 257 000a 0022     		movs	r2, #0
+ 258 000c 1A60     		str	r2, [r3]
+ 259 000e 7B68     		ldr	r3, [r7, #4]
+ 260 0010 0022     		movs	r2, #0
+ 261 0012 1A71     		strb	r2, [r3, #4]
+ 262 0014 7B68     		ldr	r3, [r7, #4]
+ 263 0016 0C22     		movs	r2, #12
+ 264 0018 5A71     		strb	r2, [r3, #5]
+ 265 001a 7B68     		ldr	r3, [r7, #4]
+ 266 001c 0022     		movs	r2, #0
+ 267 001e 9A71     		strb	r2, [r3, #6]
+ 268 0020 00BF     		nop
+ 269 0022 0C37     		adds	r7, r7, #12
+ 270 0024 BD46     		mov	sp, r7
+ 271              		@ sp needed
+ 272 0026 80BC     		pop	{r7}
+ 273 0028 7047     		bx	lr
+ 275              		.section	.text.EXTI_GenerateSWInterrupt,"ax",%progbits
+ 276              		.align	1
+ 277              		.global	EXTI_GenerateSWInterrupt
+ 278              		.syntax unified
+ 279              		.thumb
+ 280              		.thumb_func
+ 282              	EXTI_GenerateSWInterrupt:
+ 283              		@ args = 0, pretend = 0, frame = 8
+ 284              		@ frame_needed = 1, uses_anonymous_args = 0
+ 285 0000 80B5     		push	{r7, lr}
+ 286 0002 82B0     		sub	sp, sp, #8
+ 287 0004 00AF     		add	r7, sp, #0
+ 288 0006 7860     		str	r0, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 6
+
+
+ 289 0008 7B68     		ldr	r3, [r7, #4]
+ 290 000a B3F5801F 		cmp	r3, #1048576
+ 291 000e 02D2     		bcs	.L18
+ 292 0010 7B68     		ldr	r3, [r7, #4]
+ 293 0012 002B     		cmp	r3, #0
+ 294 0014 03D1     		bne	.L19
+ 295              	.L18:
+ 296 0016 AD21     		movs	r1, #173
+ 297 0018 0648     		ldr	r0, .L20
+ 298 001a FFF7FEFF 		bl	assert_failed
+ 299              	.L19:
+ 300 001e 064B     		ldr	r3, .L20+4
+ 301 0020 1A69     		ldr	r2, [r3, #16]
+ 302 0022 0549     		ldr	r1, .L20+4
+ 303 0024 7B68     		ldr	r3, [r7, #4]
+ 304 0026 1343     		orrs	r3, r3, r2
+ 305 0028 0B61     		str	r3, [r1, #16]
+ 306 002a 00BF     		nop
+ 307 002c 0837     		adds	r7, r7, #8
+ 308 002e BD46     		mov	sp, r7
+ 309              		@ sp needed
+ 310 0030 80BD     		pop	{r7, pc}
+ 311              	.L21:
+ 312 0032 00BF     		.align	2
+ 313              	.L20:
+ 314 0034 00000000 		.word	.LC0
+ 315 0038 00040140 		.word	1073808384
+ 317              		.section	.text.EXTI_GetFlagStatus,"ax",%progbits
+ 318              		.align	1
+ 319              		.global	EXTI_GetFlagStatus
+ 320              		.syntax unified
+ 321              		.thumb
+ 322              		.thumb_func
+ 324              	EXTI_GetFlagStatus:
+ 325              		@ args = 0, pretend = 0, frame = 16
+ 326              		@ frame_needed = 1, uses_anonymous_args = 0
+ 327 0000 80B5     		push	{r7, lr}
+ 328 0002 84B0     		sub	sp, sp, #16
+ 329 0004 00AF     		add	r7, sp, #0
+ 330 0006 7860     		str	r0, [r7, #4]
+ 331 0008 0023     		movs	r3, #0
+ 332 000a FB73     		strb	r3, [r7, #15]
+ 333 000c 7B68     		ldr	r3, [r7, #4]
+ 334 000e 012B     		cmp	r3, #1
+ 335 0010 48D0     		beq	.L23
+ 336 0012 7B68     		ldr	r3, [r7, #4]
+ 337 0014 022B     		cmp	r3, #2
+ 338 0016 45D0     		beq	.L23
+ 339 0018 7B68     		ldr	r3, [r7, #4]
+ 340 001a 042B     		cmp	r3, #4
+ 341 001c 42D0     		beq	.L23
+ 342 001e 7B68     		ldr	r3, [r7, #4]
+ 343 0020 082B     		cmp	r3, #8
+ 344 0022 3FD0     		beq	.L23
+ 345 0024 7B68     		ldr	r3, [r7, #4]
+ 346 0026 102B     		cmp	r3, #16
+ 347 0028 3CD0     		beq	.L23
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 7
+
+
+ 348 002a 7B68     		ldr	r3, [r7, #4]
+ 349 002c 202B     		cmp	r3, #32
+ 350 002e 39D0     		beq	.L23
+ 351 0030 7B68     		ldr	r3, [r7, #4]
+ 352 0032 402B     		cmp	r3, #64
+ 353 0034 36D0     		beq	.L23
+ 354 0036 7B68     		ldr	r3, [r7, #4]
+ 355 0038 802B     		cmp	r3, #128
+ 356 003a 33D0     		beq	.L23
+ 357 003c 7B68     		ldr	r3, [r7, #4]
+ 358 003e B3F5807F 		cmp	r3, #256
+ 359 0042 2FD0     		beq	.L23
+ 360 0044 7B68     		ldr	r3, [r7, #4]
+ 361 0046 B3F5007F 		cmp	r3, #512
+ 362 004a 2BD0     		beq	.L23
+ 363 004c 7B68     		ldr	r3, [r7, #4]
+ 364 004e B3F5806F 		cmp	r3, #1024
+ 365 0052 27D0     		beq	.L23
+ 366 0054 7B68     		ldr	r3, [r7, #4]
+ 367 0056 B3F5006F 		cmp	r3, #2048
+ 368 005a 23D0     		beq	.L23
+ 369 005c 7B68     		ldr	r3, [r7, #4]
+ 370 005e B3F5805F 		cmp	r3, #4096
+ 371 0062 1FD0     		beq	.L23
+ 372 0064 7B68     		ldr	r3, [r7, #4]
+ 373 0066 B3F5005F 		cmp	r3, #8192
+ 374 006a 1BD0     		beq	.L23
+ 375 006c 7B68     		ldr	r3, [r7, #4]
+ 376 006e B3F5804F 		cmp	r3, #16384
+ 377 0072 17D0     		beq	.L23
+ 378 0074 7B68     		ldr	r3, [r7, #4]
+ 379 0076 B3F5004F 		cmp	r3, #32768
+ 380 007a 13D0     		beq	.L23
+ 381 007c 7B68     		ldr	r3, [r7, #4]
+ 382 007e B3F5803F 		cmp	r3, #65536
+ 383 0082 0FD0     		beq	.L23
+ 384 0084 7B68     		ldr	r3, [r7, #4]
+ 385 0086 B3F5003F 		cmp	r3, #131072
+ 386 008a 0BD0     		beq	.L23
+ 387 008c 7B68     		ldr	r3, [r7, #4]
+ 388 008e B3F5802F 		cmp	r3, #262144
+ 389 0092 07D0     		beq	.L23
+ 390 0094 7B68     		ldr	r3, [r7, #4]
+ 391 0096 B3F5002F 		cmp	r3, #524288
+ 392 009a 03D0     		beq	.L23
+ 393 009c BD21     		movs	r1, #189
+ 394 009e 0948     		ldr	r0, .L27
+ 395 00a0 FFF7FEFF 		bl	assert_failed
+ 396              	.L23:
+ 397 00a4 084B     		ldr	r3, .L27+4
+ 398 00a6 5A69     		ldr	r2, [r3, #20]
+ 399 00a8 7B68     		ldr	r3, [r7, #4]
+ 400 00aa 1340     		ands	r3, r3, r2
+ 401 00ac 002B     		cmp	r3, #0
+ 402 00ae 02D0     		beq	.L24
+ 403 00b0 0123     		movs	r3, #1
+ 404 00b2 FB73     		strb	r3, [r7, #15]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 8
+
+
+ 405 00b4 01E0     		b	.L25
+ 406              	.L24:
+ 407 00b6 0023     		movs	r3, #0
+ 408 00b8 FB73     		strb	r3, [r7, #15]
+ 409              	.L25:
+ 410 00ba FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 411 00bc 1846     		mov	r0, r3
+ 412 00be 1037     		adds	r7, r7, #16
+ 413 00c0 BD46     		mov	sp, r7
+ 414              		@ sp needed
+ 415 00c2 80BD     		pop	{r7, pc}
+ 416              	.L28:
+ 417              		.align	2
+ 418              	.L27:
+ 419 00c4 00000000 		.word	.LC0
+ 420 00c8 00040140 		.word	1073808384
+ 422              		.section	.text.EXTI_ClearFlag,"ax",%progbits
+ 423              		.align	1
+ 424              		.global	EXTI_ClearFlag
+ 425              		.syntax unified
+ 426              		.thumb
+ 427              		.thumb_func
+ 429              	EXTI_ClearFlag:
+ 430              		@ args = 0, pretend = 0, frame = 8
+ 431              		@ frame_needed = 1, uses_anonymous_args = 0
+ 432 0000 80B5     		push	{r7, lr}
+ 433 0002 82B0     		sub	sp, sp, #8
+ 434 0004 00AF     		add	r7, sp, #0
+ 435 0006 7860     		str	r0, [r7, #4]
+ 436 0008 7B68     		ldr	r3, [r7, #4]
+ 437 000a B3F5801F 		cmp	r3, #1048576
+ 438 000e 02D2     		bcs	.L30
+ 439 0010 7B68     		ldr	r3, [r7, #4]
+ 440 0012 002B     		cmp	r3, #0
+ 441 0014 03D1     		bne	.L31
+ 442              	.L30:
+ 443 0016 D321     		movs	r1, #211
+ 444 0018 0448     		ldr	r0, .L32
+ 445 001a FFF7FEFF 		bl	assert_failed
+ 446              	.L31:
+ 447 001e 044A     		ldr	r2, .L32+4
+ 448 0020 7B68     		ldr	r3, [r7, #4]
+ 449 0022 5361     		str	r3, [r2, #20]
+ 450 0024 00BF     		nop
+ 451 0026 0837     		adds	r7, r7, #8
+ 452 0028 BD46     		mov	sp, r7
+ 453              		@ sp needed
+ 454 002a 80BD     		pop	{r7, pc}
+ 455              	.L33:
+ 456              		.align	2
+ 457              	.L32:
+ 458 002c 00000000 		.word	.LC0
+ 459 0030 00040140 		.word	1073808384
+ 461              		.section	.text.EXTI_GetITStatus,"ax",%progbits
+ 462              		.align	1
+ 463              		.global	EXTI_GetITStatus
+ 464              		.syntax unified
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 9
+
+
+ 465              		.thumb
+ 466              		.thumb_func
+ 468              	EXTI_GetITStatus:
+ 469              		@ args = 0, pretend = 0, frame = 16
+ 470              		@ frame_needed = 1, uses_anonymous_args = 0
+ 471 0000 80B5     		push	{r7, lr}
+ 472 0002 84B0     		sub	sp, sp, #16
+ 473 0004 00AF     		add	r7, sp, #0
+ 474 0006 7860     		str	r0, [r7, #4]
+ 475 0008 0023     		movs	r3, #0
+ 476 000a FB73     		strb	r3, [r7, #15]
+ 477 000c 0023     		movs	r3, #0
+ 478 000e BB60     		str	r3, [r7, #8]
+ 479 0010 7B68     		ldr	r3, [r7, #4]
+ 480 0012 012B     		cmp	r3, #1
+ 481 0014 48D0     		beq	.L35
+ 482 0016 7B68     		ldr	r3, [r7, #4]
+ 483 0018 022B     		cmp	r3, #2
+ 484 001a 45D0     		beq	.L35
+ 485 001c 7B68     		ldr	r3, [r7, #4]
+ 486 001e 042B     		cmp	r3, #4
+ 487 0020 42D0     		beq	.L35
+ 488 0022 7B68     		ldr	r3, [r7, #4]
+ 489 0024 082B     		cmp	r3, #8
+ 490 0026 3FD0     		beq	.L35
+ 491 0028 7B68     		ldr	r3, [r7, #4]
+ 492 002a 102B     		cmp	r3, #16
+ 493 002c 3CD0     		beq	.L35
+ 494 002e 7B68     		ldr	r3, [r7, #4]
+ 495 0030 202B     		cmp	r3, #32
+ 496 0032 39D0     		beq	.L35
+ 497 0034 7B68     		ldr	r3, [r7, #4]
+ 498 0036 402B     		cmp	r3, #64
+ 499 0038 36D0     		beq	.L35
+ 500 003a 7B68     		ldr	r3, [r7, #4]
+ 501 003c 802B     		cmp	r3, #128
+ 502 003e 33D0     		beq	.L35
+ 503 0040 7B68     		ldr	r3, [r7, #4]
+ 504 0042 B3F5807F 		cmp	r3, #256
+ 505 0046 2FD0     		beq	.L35
+ 506 0048 7B68     		ldr	r3, [r7, #4]
+ 507 004a B3F5007F 		cmp	r3, #512
+ 508 004e 2BD0     		beq	.L35
+ 509 0050 7B68     		ldr	r3, [r7, #4]
+ 510 0052 B3F5806F 		cmp	r3, #1024
+ 511 0056 27D0     		beq	.L35
+ 512 0058 7B68     		ldr	r3, [r7, #4]
+ 513 005a B3F5006F 		cmp	r3, #2048
+ 514 005e 23D0     		beq	.L35
+ 515 0060 7B68     		ldr	r3, [r7, #4]
+ 516 0062 B3F5805F 		cmp	r3, #4096
+ 517 0066 1FD0     		beq	.L35
+ 518 0068 7B68     		ldr	r3, [r7, #4]
+ 519 006a B3F5005F 		cmp	r3, #8192
+ 520 006e 1BD0     		beq	.L35
+ 521 0070 7B68     		ldr	r3, [r7, #4]
+ 522 0072 B3F5804F 		cmp	r3, #16384
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 10
+
+
+ 523 0076 17D0     		beq	.L35
+ 524 0078 7B68     		ldr	r3, [r7, #4]
+ 525 007a B3F5004F 		cmp	r3, #32768
+ 526 007e 13D0     		beq	.L35
+ 527 0080 7B68     		ldr	r3, [r7, #4]
+ 528 0082 B3F5803F 		cmp	r3, #65536
+ 529 0086 0FD0     		beq	.L35
+ 530 0088 7B68     		ldr	r3, [r7, #4]
+ 531 008a B3F5003F 		cmp	r3, #131072
+ 532 008e 0BD0     		beq	.L35
+ 533 0090 7B68     		ldr	r3, [r7, #4]
+ 534 0092 B3F5802F 		cmp	r3, #262144
+ 535 0096 07D0     		beq	.L35
+ 536 0098 7B68     		ldr	r3, [r7, #4]
+ 537 009a B3F5002F 		cmp	r3, #524288
+ 538 009e 03D0     		beq	.L35
+ 539 00a0 E421     		movs	r1, #228
+ 540 00a2 0D48     		ldr	r0, .L39
+ 541 00a4 FFF7FEFF 		bl	assert_failed
+ 542              	.L35:
+ 543 00a8 0C4B     		ldr	r3, .L39+4
+ 544 00aa 1B68     		ldr	r3, [r3]
+ 545 00ac 7A68     		ldr	r2, [r7, #4]
+ 546 00ae 1340     		ands	r3, r3, r2
+ 547 00b0 BB60     		str	r3, [r7, #8]
+ 548 00b2 0A4B     		ldr	r3, .L39+4
+ 549 00b4 5A69     		ldr	r2, [r3, #20]
+ 550 00b6 7B68     		ldr	r3, [r7, #4]
+ 551 00b8 1340     		ands	r3, r3, r2
+ 552 00ba 002B     		cmp	r3, #0
+ 553 00bc 05D0     		beq	.L36
+ 554 00be BB68     		ldr	r3, [r7, #8]
+ 555 00c0 002B     		cmp	r3, #0
+ 556 00c2 02D0     		beq	.L36
+ 557 00c4 0123     		movs	r3, #1
+ 558 00c6 FB73     		strb	r3, [r7, #15]
+ 559 00c8 01E0     		b	.L37
+ 560              	.L36:
+ 561 00ca 0023     		movs	r3, #0
+ 562 00cc FB73     		strb	r3, [r7, #15]
+ 563              	.L37:
+ 564 00ce FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 565 00d0 1846     		mov	r0, r3
+ 566 00d2 1037     		adds	r7, r7, #16
+ 567 00d4 BD46     		mov	sp, r7
+ 568              		@ sp needed
+ 569 00d6 80BD     		pop	{r7, pc}
+ 570              	.L40:
+ 571              		.align	2
+ 572              	.L39:
+ 573 00d8 00000000 		.word	.LC0
+ 574 00dc 00040140 		.word	1073808384
+ 576              		.section	.text.EXTI_ClearITPendingBit,"ax",%progbits
+ 577              		.align	1
+ 578              		.global	EXTI_ClearITPendingBit
+ 579              		.syntax unified
+ 580              		.thumb
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 11
+
+
+ 581              		.thumb_func
+ 583              	EXTI_ClearITPendingBit:
+ 584              		@ args = 0, pretend = 0, frame = 8
+ 585              		@ frame_needed = 1, uses_anonymous_args = 0
+ 586 0000 80B5     		push	{r7, lr}
+ 587 0002 82B0     		sub	sp, sp, #8
+ 588 0004 00AF     		add	r7, sp, #0
+ 589 0006 7860     		str	r0, [r7, #4]
+ 590 0008 7B68     		ldr	r3, [r7, #4]
+ 591 000a B3F5801F 		cmp	r3, #1048576
+ 592 000e 02D2     		bcs	.L42
+ 593 0010 7B68     		ldr	r3, [r7, #4]
+ 594 0012 002B     		cmp	r3, #0
+ 595 0014 03D1     		bne	.L43
+ 596              	.L42:
+ 597 0016 FB21     		movs	r1, #251
+ 598 0018 0448     		ldr	r0, .L44
+ 599 001a FFF7FEFF 		bl	assert_failed
+ 600              	.L43:
+ 601 001e 044A     		ldr	r2, .L44+4
+ 602 0020 7B68     		ldr	r3, [r7, #4]
+ 603 0022 5361     		str	r3, [r2, #20]
+ 604 0024 00BF     		nop
+ 605 0026 0837     		adds	r7, r7, #8
+ 606 0028 BD46     		mov	sp, r7
+ 607              		@ sp needed
+ 608 002a 80BD     		pop	{r7, pc}
+ 609              	.L45:
+ 610              		.align	2
+ 611              	.L44:
+ 612 002c 00000000 		.word	.LC0
+ 613 0030 00040140 		.word	1073808384
+ 615              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s 			page 12
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_exti.c
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:16     .text.EXTI_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:22     .text.EXTI_DeInit:00000000 EXTI_DeInit
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:51     .text.EXTI_DeInit:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:55     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:59     .text.EXTI_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:65     .text.EXTI_Init:00000000 EXTI_Init
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:238    .text.EXTI_Init:00000148 $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:242    .text.EXTI_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:248    .text.EXTI_StructInit:00000000 EXTI_StructInit
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:276    .text.EXTI_GenerateSWInterrupt:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:282    .text.EXTI_GenerateSWInterrupt:00000000 EXTI_GenerateSWInterrupt
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:314    .text.EXTI_GenerateSWInterrupt:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:318    .text.EXTI_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:324    .text.EXTI_GetFlagStatus:00000000 EXTI_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:419    .text.EXTI_GetFlagStatus:000000c4 $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:423    .text.EXTI_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:429    .text.EXTI_ClearFlag:00000000 EXTI_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:458    .text.EXTI_ClearFlag:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:462    .text.EXTI_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:468    .text.EXTI_GetITStatus:00000000 EXTI_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:573    .text.EXTI_GetITStatus:000000d8 $d
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:577    .text.EXTI_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:583    .text.EXTI_ClearITPendingBit:00000000 EXTI_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\cc0eLJRN.s:612    .text.EXTI_ClearITPendingBit:0000002c $d
+
+UNDEFINED SYMBOLS
+assert_failed

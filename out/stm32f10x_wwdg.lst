@@ -1,0 +1,341 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_wwdg.c"
+  14              		.text
+  15              		.section	.text.WWDG_DeInit,"ax",%progbits
+  16              		.align	1
+  17              		.global	WWDG_DeInit
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	WWDG_DeInit:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25 0000 80B5     		push	{r7, lr}
+  26 0002 00AF     		add	r7, sp, #0
+  27 0004 0121     		movs	r1, #1
+  28 0006 4FF40060 		mov	r0, #2048
+  29 000a FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  30 000e 0021     		movs	r1, #0
+  31 0010 4FF40060 		mov	r0, #2048
+  32 0014 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  33 0018 00BF     		nop
+  34 001a 80BD     		pop	{r7, pc}
+  36              		.section	.rodata
+  37              		.align	2
+  38              	.LC0:
+  39 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_wwdg.c\000"
+  39      6572732F 
+  39      53544D33 
+  39      32463178 
+  39      785F4841 
+  40              		.section	.text.WWDG_SetPrescaler,"ax",%progbits
+  41              		.align	1
+  42              		.global	WWDG_SetPrescaler
+  43              		.syntax unified
+  44              		.thumb
+  45              		.thumb_func
+  47              	WWDG_SetPrescaler:
+  48              		@ args = 0, pretend = 0, frame = 16
+  49              		@ frame_needed = 1, uses_anonymous_args = 0
+  50 0000 80B5     		push	{r7, lr}
+  51 0002 84B0     		sub	sp, sp, #16
+  52 0004 00AF     		add	r7, sp, #0
+  53 0006 7860     		str	r0, [r7, #4]
+  54 0008 0023     		movs	r3, #0
+  55 000a FB60     		str	r3, [r7, #12]
+  56 000c 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 2
+
+
+  57 000e 002B     		cmp	r3, #0
+  58 0010 0ED0     		beq	.L3
+  59 0012 7B68     		ldr	r3, [r7, #4]
+  60 0014 802B     		cmp	r3, #128
+  61 0016 0BD0     		beq	.L3
+  62 0018 7B68     		ldr	r3, [r7, #4]
+  63 001a B3F5807F 		cmp	r3, #256
+  64 001e 07D0     		beq	.L3
+  65 0020 7B68     		ldr	r3, [r7, #4]
+  66 0022 B3F5C07F 		cmp	r3, #384
+  67 0026 03D0     		beq	.L3
+  68 0028 7921     		movs	r1, #121
+  69 002a 0948     		ldr	r0, .L4
+  70 002c FFF7FEFF 		bl	assert_failed
+  71              	.L3:
+  72 0030 084B     		ldr	r3, .L4+4
+  73 0032 5B68     		ldr	r3, [r3, #4]
+  74 0034 23F4C073 		bic	r3, r3, #384
+  75 0038 FB60     		str	r3, [r7, #12]
+  76 003a FA68     		ldr	r2, [r7, #12]
+  77 003c 7B68     		ldr	r3, [r7, #4]
+  78 003e 1343     		orrs	r3, r3, r2
+  79 0040 FB60     		str	r3, [r7, #12]
+  80 0042 044A     		ldr	r2, .L4+4
+  81 0044 FB68     		ldr	r3, [r7, #12]
+  82 0046 5360     		str	r3, [r2, #4]
+  83 0048 00BF     		nop
+  84 004a 1037     		adds	r7, r7, #16
+  85 004c BD46     		mov	sp, r7
+  86              		@ sp needed
+  87 004e 80BD     		pop	{r7, pc}
+  88              	.L5:
+  89              		.align	2
+  90              	.L4:
+  91 0050 00000000 		.word	.LC0
+  92 0054 002C0040 		.word	1073753088
+  94              		.section	.text.WWDG_SetWindowValue,"ax",%progbits
+  95              		.align	1
+  96              		.global	WWDG_SetWindowValue
+  97              		.syntax unified
+  98              		.thumb
+  99              		.thumb_func
+ 101              	WWDG_SetWindowValue:
+ 102              		@ args = 0, pretend = 0, frame = 16
+ 103              		@ frame_needed = 1, uses_anonymous_args = 0
+ 104 0000 80B5     		push	{r7, lr}
+ 105 0002 84B0     		sub	sp, sp, #16
+ 106 0004 00AF     		add	r7, sp, #0
+ 107 0006 0346     		mov	r3, r0
+ 108 0008 FB71     		strb	r3, [r7, #7]
+ 109 000a 0023     		movs	r3, #0
+ 110 000c FB60     		str	r3, [r7, #12]
+ 111 000e 97F90730 		ldrsb	r3, [r7, #7]
+ 112 0012 002B     		cmp	r3, #0
+ 113 0014 03DA     		bge	.L7
+ 114 0016 8D21     		movs	r1, #141
+ 115 0018 0A48     		ldr	r0, .L8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 3
+
+
+ 116 001a FFF7FEFF 		bl	assert_failed
+ 117              	.L7:
+ 118 001e 0A4B     		ldr	r3, .L8+4
+ 119 0020 5B68     		ldr	r3, [r3, #4]
+ 120 0022 23F07F03 		bic	r3, r3, #127
+ 121 0026 FB60     		str	r3, [r7, #12]
+ 122 0028 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 123 002a 03F07F02 		and	r2, r3, #127
+ 124 002e FB68     		ldr	r3, [r7, #12]
+ 125 0030 1343     		orrs	r3, r3, r2
+ 126 0032 FB60     		str	r3, [r7, #12]
+ 127 0034 044A     		ldr	r2, .L8+4
+ 128 0036 FB68     		ldr	r3, [r7, #12]
+ 129 0038 5360     		str	r3, [r2, #4]
+ 130 003a 00BF     		nop
+ 131 003c 1037     		adds	r7, r7, #16
+ 132 003e BD46     		mov	sp, r7
+ 133              		@ sp needed
+ 134 0040 80BD     		pop	{r7, pc}
+ 135              	.L9:
+ 136 0042 00BF     		.align	2
+ 137              	.L8:
+ 138 0044 00000000 		.word	.LC0
+ 139 0048 002C0040 		.word	1073753088
+ 141              		.section	.text.WWDG_EnableIT,"ax",%progbits
+ 142              		.align	1
+ 143              		.global	WWDG_EnableIT
+ 144              		.syntax unified
+ 145              		.thumb
+ 146              		.thumb_func
+ 148              	WWDG_EnableIT:
+ 149              		@ args = 0, pretend = 0, frame = 0
+ 150              		@ frame_needed = 1, uses_anonymous_args = 0
+ 151              		@ link register save eliminated.
+ 152 0000 80B4     		push	{r7}
+ 153 0002 00AF     		add	r7, sp, #0
+ 154 0004 034B     		ldr	r3, .L11
+ 155 0006 0122     		movs	r2, #1
+ 156 0008 1A60     		str	r2, [r3]
+ 157 000a 00BF     		nop
+ 158 000c BD46     		mov	sp, r7
+ 159              		@ sp needed
+ 160 000e 80BC     		pop	{r7}
+ 161 0010 7047     		bx	lr
+ 162              	.L12:
+ 163 0012 00BF     		.align	2
+ 164              	.L11:
+ 165 0014 A4800542 		.word	1107656868
+ 167              		.section	.text.WWDG_SetCounter,"ax",%progbits
+ 168              		.align	1
+ 169              		.global	WWDG_SetCounter
+ 170              		.syntax unified
+ 171              		.thumb
+ 172              		.thumb_func
+ 174              	WWDG_SetCounter:
+ 175              		@ args = 0, pretend = 0, frame = 8
+ 176              		@ frame_needed = 1, uses_anonymous_args = 0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 4
+
+
+ 177 0000 80B5     		push	{r7, lr}
+ 178 0002 82B0     		sub	sp, sp, #8
+ 179 0004 00AF     		add	r7, sp, #0
+ 180 0006 0346     		mov	r3, r0
+ 181 0008 FB71     		strb	r3, [r7, #7]
+ 182 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 183 000c 3F2B     		cmp	r3, #63
+ 184 000e 03D9     		bls	.L14
+ 185 0010 97F90730 		ldrsb	r3, [r7, #7]
+ 186 0014 002B     		cmp	r3, #0
+ 187 0016 03DA     		bge	.L15
+ 188              	.L14:
+ 189 0018 AC21     		movs	r1, #172
+ 190 001a 0648     		ldr	r0, .L16
+ 191 001c FFF7FEFF 		bl	assert_failed
+ 192              	.L15:
+ 193 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 194 0022 054A     		ldr	r2, .L16+4
+ 195 0024 03F07F03 		and	r3, r3, #127
+ 196 0028 1360     		str	r3, [r2]
+ 197 002a 00BF     		nop
+ 198 002c 0837     		adds	r7, r7, #8
+ 199 002e BD46     		mov	sp, r7
+ 200              		@ sp needed
+ 201 0030 80BD     		pop	{r7, pc}
+ 202              	.L17:
+ 203 0032 00BF     		.align	2
+ 204              	.L16:
+ 205 0034 00000000 		.word	.LC0
+ 206 0038 002C0040 		.word	1073753088
+ 208              		.section	.text.WWDG_Enable,"ax",%progbits
+ 209              		.align	1
+ 210              		.global	WWDG_Enable
+ 211              		.syntax unified
+ 212              		.thumb
+ 213              		.thumb_func
+ 215              	WWDG_Enable:
+ 216              		@ args = 0, pretend = 0, frame = 8
+ 217              		@ frame_needed = 1, uses_anonymous_args = 0
+ 218 0000 80B5     		push	{r7, lr}
+ 219 0002 82B0     		sub	sp, sp, #8
+ 220 0004 00AF     		add	r7, sp, #0
+ 221 0006 0346     		mov	r3, r0
+ 222 0008 FB71     		strb	r3, [r7, #7]
+ 223 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 224 000c 3F2B     		cmp	r3, #63
+ 225 000e 03D9     		bls	.L19
+ 226 0010 97F90730 		ldrsb	r3, [r7, #7]
+ 227 0014 002B     		cmp	r3, #0
+ 228 0016 03DA     		bge	.L20
+ 229              	.L19:
+ 230 0018 BB21     		movs	r1, #187
+ 231 001a 0648     		ldr	r0, .L21
+ 232 001c FFF7FEFF 		bl	assert_failed
+ 233              	.L20:
+ 234 0020 FB79     		ldrb	r3, [r7, #7]
+ 235 0022 63F07F03 		orn	r3, r3, #127
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 5
+
+
+ 236 0026 DAB2     		uxtb	r2, r3
+ 237 0028 034B     		ldr	r3, .L21+4
+ 238 002a 1A60     		str	r2, [r3]
+ 239 002c 00BF     		nop
+ 240 002e 0837     		adds	r7, r7, #8
+ 241 0030 BD46     		mov	sp, r7
+ 242              		@ sp needed
+ 243 0032 80BD     		pop	{r7, pc}
+ 244              	.L22:
+ 245              		.align	2
+ 246              	.L21:
+ 247 0034 00000000 		.word	.LC0
+ 248 0038 002C0040 		.word	1073753088
+ 250              		.section	.text.WWDG_GetFlagStatus,"ax",%progbits
+ 251              		.align	1
+ 252              		.global	WWDG_GetFlagStatus
+ 253              		.syntax unified
+ 254              		.thumb
+ 255              		.thumb_func
+ 257              	WWDG_GetFlagStatus:
+ 258              		@ args = 0, pretend = 0, frame = 0
+ 259              		@ frame_needed = 1, uses_anonymous_args = 0
+ 260              		@ link register save eliminated.
+ 261 0000 80B4     		push	{r7}
+ 262 0002 00AF     		add	r7, sp, #0
+ 263 0004 034B     		ldr	r3, .L25
+ 264 0006 9B68     		ldr	r3, [r3, #8]
+ 265 0008 DBB2     		uxtb	r3, r3
+ 266 000a 1846     		mov	r0, r3
+ 267 000c BD46     		mov	sp, r7
+ 268              		@ sp needed
+ 269 000e 80BC     		pop	{r7}
+ 270 0010 7047     		bx	lr
+ 271              	.L26:
+ 272 0012 00BF     		.align	2
+ 273              	.L25:
+ 274 0014 002C0040 		.word	1073753088
+ 276              		.section	.text.WWDG_ClearFlag,"ax",%progbits
+ 277              		.align	1
+ 278              		.global	WWDG_ClearFlag
+ 279              		.syntax unified
+ 280              		.thumb
+ 281              		.thumb_func
+ 283              	WWDG_ClearFlag:
+ 284              		@ args = 0, pretend = 0, frame = 0
+ 285              		@ frame_needed = 1, uses_anonymous_args = 0
+ 286              		@ link register save eliminated.
+ 287 0000 80B4     		push	{r7}
+ 288 0002 00AF     		add	r7, sp, #0
+ 289 0004 034B     		ldr	r3, .L28
+ 290 0006 0022     		movs	r2, #0
+ 291 0008 9A60     		str	r2, [r3, #8]
+ 292 000a 00BF     		nop
+ 293 000c BD46     		mov	sp, r7
+ 294              		@ sp needed
+ 295 000e 80BC     		pop	{r7}
+ 296 0010 7047     		bx	lr
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 6
+
+
+ 297              	.L29:
+ 298 0012 00BF     		.align	2
+ 299              	.L28:
+ 300 0014 002C0040 		.word	1073753088
+ 302              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZfclck.s 			page 7
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_wwdg.c
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:16     .text.WWDG_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:22     .text.WWDG_DeInit:00000000 WWDG_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:37     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:41     .text.WWDG_SetPrescaler:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:47     .text.WWDG_SetPrescaler:00000000 WWDG_SetPrescaler
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:91     .text.WWDG_SetPrescaler:00000050 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:95     .text.WWDG_SetWindowValue:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:101    .text.WWDG_SetWindowValue:00000000 WWDG_SetWindowValue
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:138    .text.WWDG_SetWindowValue:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:142    .text.WWDG_EnableIT:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:148    .text.WWDG_EnableIT:00000000 WWDG_EnableIT
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:165    .text.WWDG_EnableIT:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:168    .text.WWDG_SetCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:174    .text.WWDG_SetCounter:00000000 WWDG_SetCounter
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:205    .text.WWDG_SetCounter:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:209    .text.WWDG_Enable:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:215    .text.WWDG_Enable:00000000 WWDG_Enable
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:247    .text.WWDG_Enable:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:251    .text.WWDG_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:257    .text.WWDG_GetFlagStatus:00000000 WWDG_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:274    .text.WWDG_GetFlagStatus:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:277    .text.WWDG_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:283    .text.WWDG_ClearFlag:00000000 WWDG_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccZfclck.s:300    .text.WWDG_ClearFlag:00000014 $d
+
+UNDEFINED SYMBOLS
+RCC_APB1PeriphResetCmd
+assert_failed

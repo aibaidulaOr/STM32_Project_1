@@ -1,0 +1,1728 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_sdio.c"
+  14              		.text
+  15              		.section	.text.SDIO_DeInit,"ax",%progbits
+  16              		.align	1
+  17              		.global	SDIO_DeInit
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	SDIO_DeInit:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25              		@ link register save eliminated.
+  26 0000 80B4     		push	{r7}
+  27 0002 00AF     		add	r7, sp, #0
+  28 0004 0F4B     		ldr	r3, .L2
+  29 0006 0022     		movs	r2, #0
+  30 0008 1A60     		str	r2, [r3]
+  31 000a 0E4B     		ldr	r3, .L2
+  32 000c 0022     		movs	r2, #0
+  33 000e 5A60     		str	r2, [r3, #4]
+  34 0010 0C4B     		ldr	r3, .L2
+  35 0012 0022     		movs	r2, #0
+  36 0014 9A60     		str	r2, [r3, #8]
+  37 0016 0B4B     		ldr	r3, .L2
+  38 0018 0022     		movs	r2, #0
+  39 001a DA60     		str	r2, [r3, #12]
+  40 001c 094B     		ldr	r3, .L2
+  41 001e 0022     		movs	r2, #0
+  42 0020 5A62     		str	r2, [r3, #36]
+  43 0022 084B     		ldr	r3, .L2
+  44 0024 0022     		movs	r2, #0
+  45 0026 9A62     		str	r2, [r3, #40]
+  46 0028 064B     		ldr	r3, .L2
+  47 002a 0022     		movs	r2, #0
+  48 002c DA62     		str	r2, [r3, #44]
+  49 002e 054B     		ldr	r3, .L2
+  50 0030 054A     		ldr	r2, .L2+4
+  51 0032 9A63     		str	r2, [r3, #56]
+  52 0034 034B     		ldr	r3, .L2
+  53 0036 0022     		movs	r2, #0
+  54 0038 DA63     		str	r2, [r3, #60]
+  55 003a 00BF     		nop
+  56 003c BD46     		mov	sp, r7
+  57              		@ sp needed
+  58 003e 80BC     		pop	{r7}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 2
+
+
+  59 0040 7047     		bx	lr
+  60              	.L3:
+  61 0042 00BF     		.align	2
+  62              	.L2:
+  63 0044 00800140 		.word	1073840128
+  64 0048 FF07C000 		.word	12584959
+  66              		.section	.rodata
+  67              		.align	2
+  68              	.LC0:
+  69 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_sdio.c\000"
+  69      6572732F 
+  69      53544D33 
+  69      32463178 
+  69      785F4841 
+  70              		.section	.text.SDIO_Init,"ax",%progbits
+  71              		.align	1
+  72              		.global	SDIO_Init
+  73              		.syntax unified
+  74              		.thumb
+  75              		.thumb_func
+  77              	SDIO_Init:
+  78              		@ args = 0, pretend = 0, frame = 16
+  79              		@ frame_needed = 1, uses_anonymous_args = 0
+  80 0000 80B5     		push	{r7, lr}
+  81 0002 84B0     		sub	sp, sp, #16
+  82 0004 00AF     		add	r7, sp, #0
+  83 0006 7860     		str	r0, [r7, #4]
+  84 0008 0023     		movs	r3, #0
+  85 000a FB60     		str	r3, [r7, #12]
+  86 000c 7B68     		ldr	r3, [r7, #4]
+  87 000e 1B68     		ldr	r3, [r3]
+  88 0010 002B     		cmp	r3, #0
+  89 0012 08D0     		beq	.L5
+  90 0014 7B68     		ldr	r3, [r7, #4]
+  91 0016 1B68     		ldr	r3, [r3]
+  92 0018 B3F5005F 		cmp	r3, #8192
+  93 001c 03D0     		beq	.L5
+  94 001e B921     		movs	r1, #185
+  95 0020 3048     		ldr	r0, .L10
+  96 0022 FFF7FEFF 		bl	assert_failed
+  97              	.L5:
+  98 0026 7B68     		ldr	r3, [r7, #4]
+  99 0028 5B68     		ldr	r3, [r3, #4]
+ 100 002a 002B     		cmp	r3, #0
+ 101 002c 08D0     		beq	.L6
+ 102 002e 7B68     		ldr	r3, [r7, #4]
+ 103 0030 5B68     		ldr	r3, [r3, #4]
+ 104 0032 B3F5806F 		cmp	r3, #1024
+ 105 0036 03D0     		beq	.L6
+ 106 0038 BA21     		movs	r1, #186
+ 107 003a 2A48     		ldr	r0, .L10
+ 108 003c FFF7FEFF 		bl	assert_failed
+ 109              	.L6:
+ 110 0040 7B68     		ldr	r3, [r7, #4]
+ 111 0042 9B68     		ldr	r3, [r3, #8]
+ 112 0044 002B     		cmp	r3, #0
+ 113 0046 08D0     		beq	.L7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 3
+
+
+ 114 0048 7B68     		ldr	r3, [r7, #4]
+ 115 004a 9B68     		ldr	r3, [r3, #8]
+ 116 004c B3F5007F 		cmp	r3, #512
+ 117 0050 03D0     		beq	.L7
+ 118 0052 BB21     		movs	r1, #187
+ 119 0054 2348     		ldr	r0, .L10
+ 120 0056 FFF7FEFF 		bl	assert_failed
+ 121              	.L7:
+ 122 005a 7B68     		ldr	r3, [r7, #4]
+ 123 005c DB68     		ldr	r3, [r3, #12]
+ 124 005e 002B     		cmp	r3, #0
+ 125 0060 0DD0     		beq	.L8
+ 126 0062 7B68     		ldr	r3, [r7, #4]
+ 127 0064 DB68     		ldr	r3, [r3, #12]
+ 128 0066 B3F5006F 		cmp	r3, #2048
+ 129 006a 08D0     		beq	.L8
+ 130 006c 7B68     		ldr	r3, [r7, #4]
+ 131 006e DB68     		ldr	r3, [r3, #12]
+ 132 0070 B3F5805F 		cmp	r3, #4096
+ 133 0074 03D0     		beq	.L8
+ 134 0076 BC21     		movs	r1, #188
+ 135 0078 1A48     		ldr	r0, .L10
+ 136 007a FFF7FEFF 		bl	assert_failed
+ 137              	.L8:
+ 138 007e 7B68     		ldr	r3, [r7, #4]
+ 139 0080 1B69     		ldr	r3, [r3, #16]
+ 140 0082 002B     		cmp	r3, #0
+ 141 0084 08D0     		beq	.L9
+ 142 0086 7B68     		ldr	r3, [r7, #4]
+ 143 0088 1B69     		ldr	r3, [r3, #16]
+ 144 008a B3F5804F 		cmp	r3, #16384
+ 145 008e 03D0     		beq	.L9
+ 146 0090 BD21     		movs	r1, #189
+ 147 0092 1448     		ldr	r0, .L10
+ 148 0094 FFF7FEFF 		bl	assert_failed
+ 149              	.L9:
+ 150 0098 134B     		ldr	r3, .L10+4
+ 151 009a 5B68     		ldr	r3, [r3, #4]
+ 152 009c FB60     		str	r3, [r7, #12]
+ 153 009e FB68     		ldr	r3, [r7, #12]
+ 154 00a0 23F4FD43 		bic	r3, r3, #32384
+ 155 00a4 23F07F03 		bic	r3, r3, #127
+ 156 00a8 FB60     		str	r3, [r7, #12]
+ 157 00aa 7B68     		ldr	r3, [r7, #4]
+ 158 00ac 1B7D     		ldrb	r3, [r3, #20]	@ zero_extendqisi2
+ 159 00ae 1A46     		mov	r2, r3
+ 160 00b0 7B68     		ldr	r3, [r7, #4]
+ 161 00b2 9B68     		ldr	r3, [r3, #8]
+ 162 00b4 1A43     		orrs	r2, r2, r3
+ 163 00b6 7B68     		ldr	r3, [r7, #4]
+ 164 00b8 5B68     		ldr	r3, [r3, #4]
+ 165 00ba 1A43     		orrs	r2, r2, r3
+ 166 00bc 7B68     		ldr	r3, [r7, #4]
+ 167 00be DB68     		ldr	r3, [r3, #12]
+ 168 00c0 1A43     		orrs	r2, r2, r3
+ 169 00c2 7B68     		ldr	r3, [r7, #4]
+ 170 00c4 1B68     		ldr	r3, [r3]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 4
+
+
+ 171 00c6 1A43     		orrs	r2, r2, r3
+ 172 00c8 7B68     		ldr	r3, [r7, #4]
+ 173 00ca 1B69     		ldr	r3, [r3, #16]
+ 174 00cc 1343     		orrs	r3, r3, r2
+ 175 00ce FA68     		ldr	r2, [r7, #12]
+ 176 00d0 1343     		orrs	r3, r3, r2
+ 177 00d2 FB60     		str	r3, [r7, #12]
+ 178 00d4 044A     		ldr	r2, .L10+4
+ 179 00d6 FB68     		ldr	r3, [r7, #12]
+ 180 00d8 5360     		str	r3, [r2, #4]
+ 181 00da 00BF     		nop
+ 182 00dc 1037     		adds	r7, r7, #16
+ 183 00de BD46     		mov	sp, r7
+ 184              		@ sp needed
+ 185 00e0 80BD     		pop	{r7, pc}
+ 186              	.L11:
+ 187 00e2 00BF     		.align	2
+ 188              	.L10:
+ 189 00e4 00000000 		.word	.LC0
+ 190 00e8 00800140 		.word	1073840128
+ 192              		.section	.text.SDIO_StructInit,"ax",%progbits
+ 193              		.align	1
+ 194              		.global	SDIO_StructInit
+ 195              		.syntax unified
+ 196              		.thumb
+ 197              		.thumb_func
+ 199              	SDIO_StructInit:
+ 200              		@ args = 0, pretend = 0, frame = 8
+ 201              		@ frame_needed = 1, uses_anonymous_args = 0
+ 202              		@ link register save eliminated.
+ 203 0000 80B4     		push	{r7}
+ 204 0002 83B0     		sub	sp, sp, #12
+ 205 0004 00AF     		add	r7, sp, #0
+ 206 0006 7860     		str	r0, [r7, #4]
+ 207 0008 7B68     		ldr	r3, [r7, #4]
+ 208 000a 0022     		movs	r2, #0
+ 209 000c 1A75     		strb	r2, [r3, #20]
+ 210 000e 7B68     		ldr	r3, [r7, #4]
+ 211 0010 0022     		movs	r2, #0
+ 212 0012 1A60     		str	r2, [r3]
+ 213 0014 7B68     		ldr	r3, [r7, #4]
+ 214 0016 0022     		movs	r2, #0
+ 215 0018 5A60     		str	r2, [r3, #4]
+ 216 001a 7B68     		ldr	r3, [r7, #4]
+ 217 001c 0022     		movs	r2, #0
+ 218 001e 9A60     		str	r2, [r3, #8]
+ 219 0020 7B68     		ldr	r3, [r7, #4]
+ 220 0022 0022     		movs	r2, #0
+ 221 0024 DA60     		str	r2, [r3, #12]
+ 222 0026 7B68     		ldr	r3, [r7, #4]
+ 223 0028 0022     		movs	r2, #0
+ 224 002a 1A61     		str	r2, [r3, #16]
+ 225 002c 00BF     		nop
+ 226 002e 0C37     		adds	r7, r7, #12
+ 227 0030 BD46     		mov	sp, r7
+ 228              		@ sp needed
+ 229 0032 80BC     		pop	{r7}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 5
+
+
+ 230 0034 7047     		bx	lr
+ 232              		.section	.text.SDIO_ClockCmd,"ax",%progbits
+ 233              		.align	1
+ 234              		.global	SDIO_ClockCmd
+ 235              		.syntax unified
+ 236              		.thumb
+ 237              		.thumb_func
+ 239              	SDIO_ClockCmd:
+ 240              		@ args = 0, pretend = 0, frame = 8
+ 241              		@ frame_needed = 1, uses_anonymous_args = 0
+ 242 0000 80B5     		push	{r7, lr}
+ 243 0002 82B0     		sub	sp, sp, #8
+ 244 0004 00AF     		add	r7, sp, #0
+ 245 0006 0346     		mov	r3, r0
+ 246 0008 FB71     		strb	r3, [r7, #7]
+ 247 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 248 000c 002B     		cmp	r3, #0
+ 249 000e 06D0     		beq	.L14
+ 250 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 251 0012 012B     		cmp	r3, #1
+ 252 0014 03D0     		beq	.L14
+ 253 0016 ED21     		movs	r1, #237
+ 254 0018 0448     		ldr	r0, .L15
+ 255 001a FFF7FEFF 		bl	assert_failed
+ 256              	.L14:
+ 257 001e 044A     		ldr	r2, .L15+4
+ 258 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 259 0022 1360     		str	r3, [r2]
+ 260 0024 00BF     		nop
+ 261 0026 0837     		adds	r7, r7, #8
+ 262 0028 BD46     		mov	sp, r7
+ 263              		@ sp needed
+ 264 002a 80BD     		pop	{r7, pc}
+ 265              	.L16:
+ 266              		.align	2
+ 267              	.L15:
+ 268 002c 00000000 		.word	.LC0
+ 269 0030 A0003042 		.word	1110442144
+ 271              		.section	.text.SDIO_SetPowerState,"ax",%progbits
+ 272              		.align	1
+ 273              		.global	SDIO_SetPowerState
+ 274              		.syntax unified
+ 275              		.thumb
+ 276              		.thumb_func
+ 278              	SDIO_SetPowerState:
+ 279              		@ args = 0, pretend = 0, frame = 8
+ 280              		@ frame_needed = 1, uses_anonymous_args = 0
+ 281 0000 80B5     		push	{r7, lr}
+ 282 0002 82B0     		sub	sp, sp, #8
+ 283 0004 00AF     		add	r7, sp, #0
+ 284 0006 7860     		str	r0, [r7, #4]
+ 285 0008 7B68     		ldr	r3, [r7, #4]
+ 286 000a 002B     		cmp	r3, #0
+ 287 000c 06D0     		beq	.L18
+ 288 000e 7B68     		ldr	r3, [r7, #4]
+ 289 0010 032B     		cmp	r3, #3
+ 290 0012 03D0     		beq	.L18
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 6
+
+
+ 291 0014 FD21     		movs	r1, #253
+ 292 0016 0548     		ldr	r0, .L19
+ 293 0018 FFF7FEFF 		bl	assert_failed
+ 294              	.L18:
+ 295 001c 044A     		ldr	r2, .L19+4
+ 296 001e 7B68     		ldr	r3, [r7, #4]
+ 297 0020 1360     		str	r3, [r2]
+ 298 0022 00BF     		nop
+ 299 0024 0837     		adds	r7, r7, #8
+ 300 0026 BD46     		mov	sp, r7
+ 301              		@ sp needed
+ 302 0028 80BD     		pop	{r7, pc}
+ 303              	.L20:
+ 304 002a 00BF     		.align	2
+ 305              	.L19:
+ 306 002c 00000000 		.word	.LC0
+ 307 0030 00800140 		.word	1073840128
+ 309              		.section	.text.SDIO_GetPowerState,"ax",%progbits
+ 310              		.align	1
+ 311              		.global	SDIO_GetPowerState
+ 312              		.syntax unified
+ 313              		.thumb
+ 314              		.thumb_func
+ 316              	SDIO_GetPowerState:
+ 317              		@ args = 0, pretend = 0, frame = 0
+ 318              		@ frame_needed = 1, uses_anonymous_args = 0
+ 319              		@ link register save eliminated.
+ 320 0000 80B4     		push	{r7}
+ 321 0002 00AF     		add	r7, sp, #0
+ 322 0004 034B     		ldr	r3, .L23
+ 323 0006 1B68     		ldr	r3, [r3]
+ 324 0008 03F00303 		and	r3, r3, #3
+ 325 000c 1846     		mov	r0, r3
+ 326 000e BD46     		mov	sp, r7
+ 327              		@ sp needed
+ 328 0010 80BC     		pop	{r7}
+ 329 0012 7047     		bx	lr
+ 330              	.L24:
+ 331              		.align	2
+ 332              	.L23:
+ 333 0014 00800140 		.word	1073840128
+ 335              		.section	.text.SDIO_ITConfig,"ax",%progbits
+ 336              		.align	1
+ 337              		.global	SDIO_ITConfig
+ 338              		.syntax unified
+ 339              		.thumb
+ 340              		.thumb_func
+ 342              	SDIO_ITConfig:
+ 343              		@ args = 0, pretend = 0, frame = 8
+ 344              		@ frame_needed = 1, uses_anonymous_args = 0
+ 345 0000 80B5     		push	{r7, lr}
+ 346 0002 82B0     		sub	sp, sp, #8
+ 347 0004 00AF     		add	r7, sp, #0
+ 348 0006 7860     		str	r0, [r7, #4]
+ 349 0008 0B46     		mov	r3, r1
+ 350 000a FB70     		strb	r3, [r7, #3]
+ 351 000c 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 7
+
+
+ 352 000e B3F1807F 		cmp	r3, #16777216
+ 353 0012 02D2     		bcs	.L26
+ 354 0014 7B68     		ldr	r3, [r7, #4]
+ 355 0016 002B     		cmp	r3, #0
+ 356 0018 04D1     		bne	.L27
+ 357              	.L26:
+ 358 001a 4FF49A71 		mov	r1, #308
+ 359 001e 1148     		ldr	r0, .L32
+ 360 0020 FFF7FEFF 		bl	assert_failed
+ 361              	.L27:
+ 362 0024 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 363 0026 002B     		cmp	r3, #0
+ 364 0028 07D0     		beq	.L28
+ 365 002a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 366 002c 012B     		cmp	r3, #1
+ 367 002e 04D0     		beq	.L28
+ 368 0030 40F23511 		movw	r1, #309
+ 369 0034 0B48     		ldr	r0, .L32
+ 370 0036 FFF7FEFF 		bl	assert_failed
+ 371              	.L28:
+ 372 003a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 373 003c 002B     		cmp	r3, #0
+ 374 003e 06D0     		beq	.L29
+ 375 0040 094B     		ldr	r3, .L32+4
+ 376 0042 DA6B     		ldr	r2, [r3, #60]
+ 377 0044 0849     		ldr	r1, .L32+4
+ 378 0046 7B68     		ldr	r3, [r7, #4]
+ 379 0048 1343     		orrs	r3, r3, r2
+ 380 004a CB63     		str	r3, [r1, #60]
+ 381 004c 06E0     		b	.L31
+ 382              	.L29:
+ 383 004e 064B     		ldr	r3, .L32+4
+ 384 0050 DA6B     		ldr	r2, [r3, #60]
+ 385 0052 7B68     		ldr	r3, [r7, #4]
+ 386 0054 DB43     		mvns	r3, r3
+ 387 0056 0449     		ldr	r1, .L32+4
+ 388 0058 1340     		ands	r3, r3, r2
+ 389 005a CB63     		str	r3, [r1, #60]
+ 390              	.L31:
+ 391 005c 00BF     		nop
+ 392 005e 0837     		adds	r7, r7, #8
+ 393 0060 BD46     		mov	sp, r7
+ 394              		@ sp needed
+ 395 0062 80BD     		pop	{r7, pc}
+ 396              	.L33:
+ 397              		.align	2
+ 398              	.L32:
+ 399 0064 00000000 		.word	.LC0
+ 400 0068 00800140 		.word	1073840128
+ 402              		.section	.text.SDIO_DMACmd,"ax",%progbits
+ 403              		.align	1
+ 404              		.global	SDIO_DMACmd
+ 405              		.syntax unified
+ 406              		.thumb
+ 407              		.thumb_func
+ 409              	SDIO_DMACmd:
+ 410              		@ args = 0, pretend = 0, frame = 8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 8
+
+
+ 411              		@ frame_needed = 1, uses_anonymous_args = 0
+ 412 0000 80B5     		push	{r7, lr}
+ 413 0002 82B0     		sub	sp, sp, #8
+ 414 0004 00AF     		add	r7, sp, #0
+ 415 0006 0346     		mov	r3, r0
+ 416 0008 FB71     		strb	r3, [r7, #7]
+ 417 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 418 000c 002B     		cmp	r3, #0
+ 419 000e 07D0     		beq	.L35
+ 420 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 421 0012 012B     		cmp	r3, #1
+ 422 0014 04D0     		beq	.L35
+ 423 0016 4FF4A671 		mov	r1, #332
+ 424 001a 0548     		ldr	r0, .L36
+ 425 001c FFF7FEFF 		bl	assert_failed
+ 426              	.L35:
+ 427 0020 044A     		ldr	r2, .L36+4
+ 428 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 429 0024 1360     		str	r3, [r2]
+ 430 0026 00BF     		nop
+ 431 0028 0837     		adds	r7, r7, #8
+ 432 002a BD46     		mov	sp, r7
+ 433              		@ sp needed
+ 434 002c 80BD     		pop	{r7, pc}
+ 435              	.L37:
+ 436 002e 00BF     		.align	2
+ 437              	.L36:
+ 438 0030 00000000 		.word	.LC0
+ 439 0034 8C053042 		.word	1110443404
+ 441              		.section	.text.SDIO_SendCommand,"ax",%progbits
+ 442              		.align	1
+ 443              		.global	SDIO_SendCommand
+ 444              		.syntax unified
+ 445              		.thumb
+ 446              		.thumb_func
+ 448              	SDIO_SendCommand:
+ 449              		@ args = 0, pretend = 0, frame = 16
+ 450              		@ frame_needed = 1, uses_anonymous_args = 0
+ 451 0000 80B5     		push	{r7, lr}
+ 452 0002 84B0     		sub	sp, sp, #16
+ 453 0004 00AF     		add	r7, sp, #0
+ 454 0006 7860     		str	r0, [r7, #4]
+ 455 0008 0023     		movs	r3, #0
+ 456 000a FB60     		str	r3, [r7, #12]
+ 457 000c 7B68     		ldr	r3, [r7, #4]
+ 458 000e 5B68     		ldr	r3, [r3, #4]
+ 459 0010 3F2B     		cmp	r3, #63
+ 460 0012 04D9     		bls	.L39
+ 461 0014 40F25D11 		movw	r1, #349
+ 462 0018 2B48     		ldr	r0, .L43
+ 463 001a FFF7FEFF 		bl	assert_failed
+ 464              	.L39:
+ 465 001e 7B68     		ldr	r3, [r7, #4]
+ 466 0020 9B68     		ldr	r3, [r3, #8]
+ 467 0022 002B     		cmp	r3, #0
+ 468 0024 0CD0     		beq	.L40
+ 469 0026 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 9
+
+
+ 470 0028 9B68     		ldr	r3, [r3, #8]
+ 471 002a 402B     		cmp	r3, #64
+ 472 002c 08D0     		beq	.L40
+ 473 002e 7B68     		ldr	r3, [r7, #4]
+ 474 0030 9B68     		ldr	r3, [r3, #8]
+ 475 0032 C02B     		cmp	r3, #192
+ 476 0034 04D0     		beq	.L40
+ 477 0036 4FF4AF71 		mov	r1, #350
+ 478 003a 2348     		ldr	r0, .L43
+ 479 003c FFF7FEFF 		bl	assert_failed
+ 480              	.L40:
+ 481 0040 7B68     		ldr	r3, [r7, #4]
+ 482 0042 DB68     		ldr	r3, [r3, #12]
+ 483 0044 002B     		cmp	r3, #0
+ 484 0046 0ED0     		beq	.L41
+ 485 0048 7B68     		ldr	r3, [r7, #4]
+ 486 004a DB68     		ldr	r3, [r3, #12]
+ 487 004c B3F5807F 		cmp	r3, #256
+ 488 0050 09D0     		beq	.L41
+ 489 0052 7B68     		ldr	r3, [r7, #4]
+ 490 0054 DB68     		ldr	r3, [r3, #12]
+ 491 0056 B3F5007F 		cmp	r3, #512
+ 492 005a 04D0     		beq	.L41
+ 493 005c 40F25F11 		movw	r1, #351
+ 494 0060 1948     		ldr	r0, .L43
+ 495 0062 FFF7FEFF 		bl	assert_failed
+ 496              	.L41:
+ 497 0066 7B68     		ldr	r3, [r7, #4]
+ 498 0068 1B69     		ldr	r3, [r3, #16]
+ 499 006a B3F5806F 		cmp	r3, #1024
+ 500 006e 08D0     		beq	.L42
+ 501 0070 7B68     		ldr	r3, [r7, #4]
+ 502 0072 1B69     		ldr	r3, [r3, #16]
+ 503 0074 002B     		cmp	r3, #0
+ 504 0076 04D0     		beq	.L42
+ 505 0078 4FF4B071 		mov	r1, #352
+ 506 007c 1248     		ldr	r0, .L43
+ 507 007e FFF7FEFF 		bl	assert_failed
+ 508              	.L42:
+ 509 0082 124A     		ldr	r2, .L43+4
+ 510 0084 7B68     		ldr	r3, [r7, #4]
+ 511 0086 1B68     		ldr	r3, [r3]
+ 512 0088 9360     		str	r3, [r2, #8]
+ 513 008a 104B     		ldr	r3, .L43+4
+ 514 008c DB68     		ldr	r3, [r3, #12]
+ 515 008e FB60     		str	r3, [r7, #12]
+ 516 0090 FB68     		ldr	r3, [r7, #12]
+ 517 0092 23F4FF63 		bic	r3, r3, #2040
+ 518 0096 23F00703 		bic	r3, r3, #7
+ 519 009a FB60     		str	r3, [r7, #12]
+ 520 009c 7B68     		ldr	r3, [r7, #4]
+ 521 009e 5A68     		ldr	r2, [r3, #4]
+ 522 00a0 7B68     		ldr	r3, [r7, #4]
+ 523 00a2 9B68     		ldr	r3, [r3, #8]
+ 524 00a4 1A43     		orrs	r2, r2, r3
+ 525 00a6 7B68     		ldr	r3, [r7, #4]
+ 526 00a8 DB68     		ldr	r3, [r3, #12]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 10
+
+
+ 527 00aa 1A43     		orrs	r2, r2, r3
+ 528 00ac 7B68     		ldr	r3, [r7, #4]
+ 529 00ae 1B69     		ldr	r3, [r3, #16]
+ 530 00b0 1343     		orrs	r3, r3, r2
+ 531 00b2 FA68     		ldr	r2, [r7, #12]
+ 532 00b4 1343     		orrs	r3, r3, r2
+ 533 00b6 FB60     		str	r3, [r7, #12]
+ 534 00b8 044A     		ldr	r2, .L43+4
+ 535 00ba FB68     		ldr	r3, [r7, #12]
+ 536 00bc D360     		str	r3, [r2, #12]
+ 537 00be 00BF     		nop
+ 538 00c0 1037     		adds	r7, r7, #16
+ 539 00c2 BD46     		mov	sp, r7
+ 540              		@ sp needed
+ 541 00c4 80BD     		pop	{r7, pc}
+ 542              	.L44:
+ 543 00c6 00BF     		.align	2
+ 544              	.L43:
+ 545 00c8 00000000 		.word	.LC0
+ 546 00cc 00800140 		.word	1073840128
+ 548              		.section	.text.SDIO_CmdStructInit,"ax",%progbits
+ 549              		.align	1
+ 550              		.global	SDIO_CmdStructInit
+ 551              		.syntax unified
+ 552              		.thumb
+ 553              		.thumb_func
+ 555              	SDIO_CmdStructInit:
+ 556              		@ args = 0, pretend = 0, frame = 8
+ 557              		@ frame_needed = 1, uses_anonymous_args = 0
+ 558              		@ link register save eliminated.
+ 559 0000 80B4     		push	{r7}
+ 560 0002 83B0     		sub	sp, sp, #12
+ 561 0004 00AF     		add	r7, sp, #0
+ 562 0006 7860     		str	r0, [r7, #4]
+ 563 0008 7B68     		ldr	r3, [r7, #4]
+ 564 000a 0022     		movs	r2, #0
+ 565 000c 1A60     		str	r2, [r3]
+ 566 000e 7B68     		ldr	r3, [r7, #4]
+ 567 0010 0022     		movs	r2, #0
+ 568 0012 5A60     		str	r2, [r3, #4]
+ 569 0014 7B68     		ldr	r3, [r7, #4]
+ 570 0016 0022     		movs	r2, #0
+ 571 0018 9A60     		str	r2, [r3, #8]
+ 572 001a 7B68     		ldr	r3, [r7, #4]
+ 573 001c 0022     		movs	r2, #0
+ 574 001e DA60     		str	r2, [r3, #12]
+ 575 0020 7B68     		ldr	r3, [r7, #4]
+ 576 0022 0022     		movs	r2, #0
+ 577 0024 1A61     		str	r2, [r3, #16]
+ 578 0026 00BF     		nop
+ 579 0028 0C37     		adds	r7, r7, #12
+ 580 002a BD46     		mov	sp, r7
+ 581              		@ sp needed
+ 582 002c 80BC     		pop	{r7}
+ 583 002e 7047     		bx	lr
+ 585              		.section	.text.SDIO_GetCommandResponse,"ax",%progbits
+ 586              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 11
+
+
+ 587              		.global	SDIO_GetCommandResponse
+ 588              		.syntax unified
+ 589              		.thumb
+ 590              		.thumb_func
+ 592              	SDIO_GetCommandResponse:
+ 593              		@ args = 0, pretend = 0, frame = 0
+ 594              		@ frame_needed = 1, uses_anonymous_args = 0
+ 595              		@ link register save eliminated.
+ 596 0000 80B4     		push	{r7}
+ 597 0002 00AF     		add	r7, sp, #0
+ 598 0004 034B     		ldr	r3, .L48
+ 599 0006 1B69     		ldr	r3, [r3, #16]
+ 600 0008 DBB2     		uxtb	r3, r3
+ 601 000a 1846     		mov	r0, r3
+ 602 000c BD46     		mov	sp, r7
+ 603              		@ sp needed
+ 604 000e 80BC     		pop	{r7}
+ 605 0010 7047     		bx	lr
+ 606              	.L49:
+ 607 0012 00BF     		.align	2
+ 608              	.L48:
+ 609 0014 00800140 		.word	1073840128
+ 611              		.section	.text.SDIO_GetResponse,"ax",%progbits
+ 612              		.align	1
+ 613              		.global	SDIO_GetResponse
+ 614              		.syntax unified
+ 615              		.thumb
+ 616              		.thumb_func
+ 618              	SDIO_GetResponse:
+ 619              		@ args = 0, pretend = 0, frame = 16
+ 620              		@ frame_needed = 1, uses_anonymous_args = 0
+ 621 0000 80B5     		push	{r7, lr}
+ 622 0002 84B0     		sub	sp, sp, #16
+ 623 0004 00AF     		add	r7, sp, #0
+ 624 0006 7860     		str	r0, [r7, #4]
+ 625 0008 0023     		movs	r3, #0
+ 626 000a FB60     		str	r3, [r7, #12]
+ 627 000c 7B68     		ldr	r3, [r7, #4]
+ 628 000e 002B     		cmp	r3, #0
+ 629 0010 0DD0     		beq	.L51
+ 630 0012 7B68     		ldr	r3, [r7, #4]
+ 631 0014 042B     		cmp	r3, #4
+ 632 0016 0AD0     		beq	.L51
+ 633 0018 7B68     		ldr	r3, [r7, #4]
+ 634 001a 082B     		cmp	r3, #8
+ 635 001c 07D0     		beq	.L51
+ 636 001e 7B68     		ldr	r3, [r7, #4]
+ 637 0020 0C2B     		cmp	r3, #12
+ 638 0022 04D0     		beq	.L51
+ 639 0024 40F29F11 		movw	r1, #415
+ 640 0028 0648     		ldr	r0, .L53
+ 641 002a FFF7FEFF 		bl	assert_failed
+ 642              	.L51:
+ 643 002e 7A68     		ldr	r2, [r7, #4]
+ 644 0030 054B     		ldr	r3, .L53+4
+ 645 0032 1344     		add	r3, r3, r2
+ 646 0034 FB60     		str	r3, [r7, #12]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 12
+
+
+ 647 0036 FB68     		ldr	r3, [r7, #12]
+ 648 0038 1B68     		ldr	r3, [r3]
+ 649 003a 1846     		mov	r0, r3
+ 650 003c 1037     		adds	r7, r7, #16
+ 651 003e BD46     		mov	sp, r7
+ 652              		@ sp needed
+ 653 0040 80BD     		pop	{r7, pc}
+ 654              	.L54:
+ 655 0042 00BF     		.align	2
+ 656              	.L53:
+ 657 0044 00000000 		.word	.LC0
+ 658 0048 14800140 		.word	1073840148
+ 660              		.section	.text.SDIO_DataConfig,"ax",%progbits
+ 661              		.align	1
+ 662              		.global	SDIO_DataConfig
+ 663              		.syntax unified
+ 664              		.thumb
+ 665              		.thumb_func
+ 667              	SDIO_DataConfig:
+ 668              		@ args = 0, pretend = 0, frame = 16
+ 669              		@ frame_needed = 1, uses_anonymous_args = 0
+ 670 0000 80B5     		push	{r7, lr}
+ 671 0002 84B0     		sub	sp, sp, #16
+ 672 0004 00AF     		add	r7, sp, #0
+ 673 0006 7860     		str	r0, [r7, #4]
+ 674 0008 0023     		movs	r3, #0
+ 675 000a FB60     		str	r3, [r7, #12]
+ 676 000c 7B68     		ldr	r3, [r7, #4]
+ 677 000e 5B68     		ldr	r3, [r3, #4]
+ 678 0010 B3F1007F 		cmp	r3, #33554432
+ 679 0014 04D3     		bcc	.L56
+ 680 0016 4FF4D971 		mov	r1, #434
+ 681 001a 4748     		ldr	r0, .L61
+ 682 001c FFF7FEFF 		bl	assert_failed
+ 683              	.L56:
+ 684 0020 7B68     		ldr	r3, [r7, #4]
+ 685 0022 9B68     		ldr	r3, [r3, #8]
+ 686 0024 002B     		cmp	r3, #0
+ 687 0026 3CD0     		beq	.L57
+ 688 0028 7B68     		ldr	r3, [r7, #4]
+ 689 002a 9B68     		ldr	r3, [r3, #8]
+ 690 002c 102B     		cmp	r3, #16
+ 691 002e 38D0     		beq	.L57
+ 692 0030 7B68     		ldr	r3, [r7, #4]
+ 693 0032 9B68     		ldr	r3, [r3, #8]
+ 694 0034 202B     		cmp	r3, #32
+ 695 0036 34D0     		beq	.L57
+ 696 0038 7B68     		ldr	r3, [r7, #4]
+ 697 003a 9B68     		ldr	r3, [r3, #8]
+ 698 003c 302B     		cmp	r3, #48
+ 699 003e 30D0     		beq	.L57
+ 700 0040 7B68     		ldr	r3, [r7, #4]
+ 701 0042 9B68     		ldr	r3, [r3, #8]
+ 702 0044 402B     		cmp	r3, #64
+ 703 0046 2CD0     		beq	.L57
+ 704 0048 7B68     		ldr	r3, [r7, #4]
+ 705 004a 9B68     		ldr	r3, [r3, #8]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 13
+
+
+ 706 004c 502B     		cmp	r3, #80
+ 707 004e 28D0     		beq	.L57
+ 708 0050 7B68     		ldr	r3, [r7, #4]
+ 709 0052 9B68     		ldr	r3, [r3, #8]
+ 710 0054 602B     		cmp	r3, #96
+ 711 0056 24D0     		beq	.L57
+ 712 0058 7B68     		ldr	r3, [r7, #4]
+ 713 005a 9B68     		ldr	r3, [r3, #8]
+ 714 005c 702B     		cmp	r3, #112
+ 715 005e 20D0     		beq	.L57
+ 716 0060 7B68     		ldr	r3, [r7, #4]
+ 717 0062 9B68     		ldr	r3, [r3, #8]
+ 718 0064 802B     		cmp	r3, #128
+ 719 0066 1CD0     		beq	.L57
+ 720 0068 7B68     		ldr	r3, [r7, #4]
+ 721 006a 9B68     		ldr	r3, [r3, #8]
+ 722 006c 902B     		cmp	r3, #144
+ 723 006e 18D0     		beq	.L57
+ 724 0070 7B68     		ldr	r3, [r7, #4]
+ 725 0072 9B68     		ldr	r3, [r3, #8]
+ 726 0074 A02B     		cmp	r3, #160
+ 727 0076 14D0     		beq	.L57
+ 728 0078 7B68     		ldr	r3, [r7, #4]
+ 729 007a 9B68     		ldr	r3, [r3, #8]
+ 730 007c B02B     		cmp	r3, #176
+ 731 007e 10D0     		beq	.L57
+ 732 0080 7B68     		ldr	r3, [r7, #4]
+ 733 0082 9B68     		ldr	r3, [r3, #8]
+ 734 0084 C02B     		cmp	r3, #192
+ 735 0086 0CD0     		beq	.L57
+ 736 0088 7B68     		ldr	r3, [r7, #4]
+ 737 008a 9B68     		ldr	r3, [r3, #8]
+ 738 008c D02B     		cmp	r3, #208
+ 739 008e 08D0     		beq	.L57
+ 740 0090 7B68     		ldr	r3, [r7, #4]
+ 741 0092 9B68     		ldr	r3, [r3, #8]
+ 742 0094 E02B     		cmp	r3, #224
+ 743 0096 04D0     		beq	.L57
+ 744 0098 40F2B311 		movw	r1, #435
+ 745 009c 2648     		ldr	r0, .L61
+ 746 009e FFF7FEFF 		bl	assert_failed
+ 747              	.L57:
+ 748 00a2 7B68     		ldr	r3, [r7, #4]
+ 749 00a4 DB68     		ldr	r3, [r3, #12]
+ 750 00a6 002B     		cmp	r3, #0
+ 751 00a8 08D0     		beq	.L58
+ 752 00aa 7B68     		ldr	r3, [r7, #4]
+ 753 00ac DB68     		ldr	r3, [r3, #12]
+ 754 00ae 022B     		cmp	r3, #2
+ 755 00b0 04D0     		beq	.L58
+ 756 00b2 4FF4DA71 		mov	r1, #436
+ 757 00b6 2048     		ldr	r0, .L61
+ 758 00b8 FFF7FEFF 		bl	assert_failed
+ 759              	.L58:
+ 760 00bc 7B68     		ldr	r3, [r7, #4]
+ 761 00be 1B69     		ldr	r3, [r3, #16]
+ 762 00c0 042B     		cmp	r3, #4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 14
+
+
+ 763 00c2 08D0     		beq	.L59
+ 764 00c4 7B68     		ldr	r3, [r7, #4]
+ 765 00c6 1B69     		ldr	r3, [r3, #16]
+ 766 00c8 002B     		cmp	r3, #0
+ 767 00ca 04D0     		beq	.L59
+ 768 00cc 40F2B511 		movw	r1, #437
+ 769 00d0 1948     		ldr	r0, .L61
+ 770 00d2 FFF7FEFF 		bl	assert_failed
+ 771              	.L59:
+ 772 00d6 7B68     		ldr	r3, [r7, #4]
+ 773 00d8 5B69     		ldr	r3, [r3, #20]
+ 774 00da 012B     		cmp	r3, #1
+ 775 00dc 08D0     		beq	.L60
+ 776 00de 7B68     		ldr	r3, [r7, #4]
+ 777 00e0 5B69     		ldr	r3, [r3, #20]
+ 778 00e2 002B     		cmp	r3, #0
+ 779 00e4 04D0     		beq	.L60
+ 780 00e6 4FF4DB71 		mov	r1, #438
+ 781 00ea 1348     		ldr	r0, .L61
+ 782 00ec FFF7FEFF 		bl	assert_failed
+ 783              	.L60:
+ 784 00f0 124A     		ldr	r2, .L61+4
+ 785 00f2 7B68     		ldr	r3, [r7, #4]
+ 786 00f4 1B68     		ldr	r3, [r3]
+ 787 00f6 5362     		str	r3, [r2, #36]
+ 788 00f8 104A     		ldr	r2, .L61+4
+ 789 00fa 7B68     		ldr	r3, [r7, #4]
+ 790 00fc 5B68     		ldr	r3, [r3, #4]
+ 791 00fe 9362     		str	r3, [r2, #40]
+ 792 0100 0E4B     		ldr	r3, .L61+4
+ 793 0102 DB6A     		ldr	r3, [r3, #44]
+ 794 0104 FB60     		str	r3, [r7, #12]
+ 795 0106 FB68     		ldr	r3, [r7, #12]
+ 796 0108 23F0F703 		bic	r3, r3, #247
+ 797 010c FB60     		str	r3, [r7, #12]
+ 798 010e 7B68     		ldr	r3, [r7, #4]
+ 799 0110 9A68     		ldr	r2, [r3, #8]
+ 800 0112 7B68     		ldr	r3, [r7, #4]
+ 801 0114 DB68     		ldr	r3, [r3, #12]
+ 802 0116 1A43     		orrs	r2, r2, r3
+ 803 0118 7B68     		ldr	r3, [r7, #4]
+ 804 011a 1B69     		ldr	r3, [r3, #16]
+ 805 011c 1A43     		orrs	r2, r2, r3
+ 806 011e 7B68     		ldr	r3, [r7, #4]
+ 807 0120 5B69     		ldr	r3, [r3, #20]
+ 808 0122 1343     		orrs	r3, r3, r2
+ 809 0124 FA68     		ldr	r2, [r7, #12]
+ 810 0126 1343     		orrs	r3, r3, r2
+ 811 0128 FB60     		str	r3, [r7, #12]
+ 812 012a 044A     		ldr	r2, .L61+4
+ 813 012c FB68     		ldr	r3, [r7, #12]
+ 814 012e D362     		str	r3, [r2, #44]
+ 815 0130 00BF     		nop
+ 816 0132 1037     		adds	r7, r7, #16
+ 817 0134 BD46     		mov	sp, r7
+ 818              		@ sp needed
+ 819 0136 80BD     		pop	{r7, pc}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 15
+
+
+ 820              	.L62:
+ 821              		.align	2
+ 822              	.L61:
+ 823 0138 00000000 		.word	.LC0
+ 824 013c 00800140 		.word	1073840128
+ 826              		.section	.text.SDIO_DataStructInit,"ax",%progbits
+ 827              		.align	1
+ 828              		.global	SDIO_DataStructInit
+ 829              		.syntax unified
+ 830              		.thumb
+ 831              		.thumb_func
+ 833              	SDIO_DataStructInit:
+ 834              		@ args = 0, pretend = 0, frame = 8
+ 835              		@ frame_needed = 1, uses_anonymous_args = 0
+ 836              		@ link register save eliminated.
+ 837 0000 80B4     		push	{r7}
+ 838 0002 83B0     		sub	sp, sp, #12
+ 839 0004 00AF     		add	r7, sp, #0
+ 840 0006 7860     		str	r0, [r7, #4]
+ 841 0008 7B68     		ldr	r3, [r7, #4]
+ 842 000a 4FF0FF32 		mov	r2, #-1
+ 843 000e 1A60     		str	r2, [r3]
+ 844 0010 7B68     		ldr	r3, [r7, #4]
+ 845 0012 0022     		movs	r2, #0
+ 846 0014 5A60     		str	r2, [r3, #4]
+ 847 0016 7B68     		ldr	r3, [r7, #4]
+ 848 0018 0022     		movs	r2, #0
+ 849 001a 9A60     		str	r2, [r3, #8]
+ 850 001c 7B68     		ldr	r3, [r7, #4]
+ 851 001e 0022     		movs	r2, #0
+ 852 0020 DA60     		str	r2, [r3, #12]
+ 853 0022 7B68     		ldr	r3, [r7, #4]
+ 854 0024 0022     		movs	r2, #0
+ 855 0026 1A61     		str	r2, [r3, #16]
+ 856 0028 7B68     		ldr	r3, [r7, #4]
+ 857 002a 0022     		movs	r2, #0
+ 858 002c 5A61     		str	r2, [r3, #20]
+ 859 002e 00BF     		nop
+ 860 0030 0C37     		adds	r7, r7, #12
+ 861 0032 BD46     		mov	sp, r7
+ 862              		@ sp needed
+ 863 0034 80BC     		pop	{r7}
+ 864 0036 7047     		bx	lr
+ 866              		.section	.text.SDIO_GetDataCounter,"ax",%progbits
+ 867              		.align	1
+ 868              		.global	SDIO_GetDataCounter
+ 869              		.syntax unified
+ 870              		.thumb
+ 871              		.thumb_func
+ 873              	SDIO_GetDataCounter:
+ 874              		@ args = 0, pretend = 0, frame = 0
+ 875              		@ frame_needed = 1, uses_anonymous_args = 0
+ 876              		@ link register save eliminated.
+ 877 0000 80B4     		push	{r7}
+ 878 0002 00AF     		add	r7, sp, #0
+ 879 0004 024B     		ldr	r3, .L66
+ 880 0006 1B6B     		ldr	r3, [r3, #48]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 16
+
+
+ 881 0008 1846     		mov	r0, r3
+ 882 000a BD46     		mov	sp, r7
+ 883              		@ sp needed
+ 884 000c 80BC     		pop	{r7}
+ 885 000e 7047     		bx	lr
+ 886              	.L67:
+ 887              		.align	2
+ 888              	.L66:
+ 889 0010 00800140 		.word	1073840128
+ 891              		.section	.text.SDIO_ReadData,"ax",%progbits
+ 892              		.align	1
+ 893              		.global	SDIO_ReadData
+ 894              		.syntax unified
+ 895              		.thumb
+ 896              		.thumb_func
+ 898              	SDIO_ReadData:
+ 899              		@ args = 0, pretend = 0, frame = 0
+ 900              		@ frame_needed = 1, uses_anonymous_args = 0
+ 901              		@ link register save eliminated.
+ 902 0000 80B4     		push	{r7}
+ 903 0002 00AF     		add	r7, sp, #0
+ 904 0004 034B     		ldr	r3, .L70
+ 905 0006 D3F88030 		ldr	r3, [r3, #128]
+ 906 000a 1846     		mov	r0, r3
+ 907 000c BD46     		mov	sp, r7
+ 908              		@ sp needed
+ 909 000e 80BC     		pop	{r7}
+ 910 0010 7047     		bx	lr
+ 911              	.L71:
+ 912 0012 00BF     		.align	2
+ 913              	.L70:
+ 914 0014 00800140 		.word	1073840128
+ 916              		.section	.text.SDIO_WriteData,"ax",%progbits
+ 917              		.align	1
+ 918              		.global	SDIO_WriteData
+ 919              		.syntax unified
+ 920              		.thumb
+ 921              		.thumb_func
+ 923              	SDIO_WriteData:
+ 924              		@ args = 0, pretend = 0, frame = 8
+ 925              		@ frame_needed = 1, uses_anonymous_args = 0
+ 926              		@ link register save eliminated.
+ 927 0000 80B4     		push	{r7}
+ 928 0002 83B0     		sub	sp, sp, #12
+ 929 0004 00AF     		add	r7, sp, #0
+ 930 0006 7860     		str	r0, [r7, #4]
+ 931 0008 044A     		ldr	r2, .L73
+ 932 000a 7B68     		ldr	r3, [r7, #4]
+ 933 000c C2F88030 		str	r3, [r2, #128]
+ 934 0010 00BF     		nop
+ 935 0012 0C37     		adds	r7, r7, #12
+ 936 0014 BD46     		mov	sp, r7
+ 937              		@ sp needed
+ 938 0016 80BC     		pop	{r7}
+ 939 0018 7047     		bx	lr
+ 940              	.L74:
+ 941 001a 00BF     		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 17
+
+
+ 942              	.L73:
+ 943 001c 00800140 		.word	1073840128
+ 945              		.section	.text.SDIO_GetFIFOCount,"ax",%progbits
+ 946              		.align	1
+ 947              		.global	SDIO_GetFIFOCount
+ 948              		.syntax unified
+ 949              		.thumb
+ 950              		.thumb_func
+ 952              	SDIO_GetFIFOCount:
+ 953              		@ args = 0, pretend = 0, frame = 0
+ 954              		@ frame_needed = 1, uses_anonymous_args = 0
+ 955              		@ link register save eliminated.
+ 956 0000 80B4     		push	{r7}
+ 957 0002 00AF     		add	r7, sp, #0
+ 958 0004 024B     		ldr	r3, .L77
+ 959 0006 9B6C     		ldr	r3, [r3, #72]
+ 960 0008 1846     		mov	r0, r3
+ 961 000a BD46     		mov	sp, r7
+ 962              		@ sp needed
+ 963 000c 80BC     		pop	{r7}
+ 964 000e 7047     		bx	lr
+ 965              	.L78:
+ 966              		.align	2
+ 967              	.L77:
+ 968 0010 00800140 		.word	1073840128
+ 970              		.section	.text.SDIO_StartSDIOReadWait,"ax",%progbits
+ 971              		.align	1
+ 972              		.global	SDIO_StartSDIOReadWait
+ 973              		.syntax unified
+ 974              		.thumb
+ 975              		.thumb_func
+ 977              	SDIO_StartSDIOReadWait:
+ 978              		@ args = 0, pretend = 0, frame = 8
+ 979              		@ frame_needed = 1, uses_anonymous_args = 0
+ 980 0000 80B5     		push	{r7, lr}
+ 981 0002 82B0     		sub	sp, sp, #8
+ 982 0004 00AF     		add	r7, sp, #0
+ 983 0006 0346     		mov	r3, r0
+ 984 0008 FB71     		strb	r3, [r7, #7]
+ 985 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 986 000c 002B     		cmp	r3, #0
+ 987 000e 07D0     		beq	.L80
+ 988 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 989 0012 012B     		cmp	r3, #1
+ 990 0014 04D0     		beq	.L80
+ 991 0016 40F21221 		movw	r1, #530
+ 992 001a 0548     		ldr	r0, .L81
+ 993 001c FFF7FEFF 		bl	assert_failed
+ 994              	.L80:
+ 995 0020 044A     		ldr	r2, .L81+4
+ 996 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 997 0024 1360     		str	r3, [r2]
+ 998 0026 00BF     		nop
+ 999 0028 0837     		adds	r7, r7, #8
+ 1000 002a BD46     		mov	sp, r7
+ 1001              		@ sp needed
+ 1002 002c 80BD     		pop	{r7, pc}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 18
+
+
+ 1003              	.L82:
+ 1004 002e 00BF     		.align	2
+ 1005              	.L81:
+ 1006 0030 00000000 		.word	.LC0
+ 1007 0034 A0053042 		.word	1110443424
+ 1009              		.section	.text.SDIO_StopSDIOReadWait,"ax",%progbits
+ 1010              		.align	1
+ 1011              		.global	SDIO_StopSDIOReadWait
+ 1012              		.syntax unified
+ 1013              		.thumb
+ 1014              		.thumb_func
+ 1016              	SDIO_StopSDIOReadWait:
+ 1017              		@ args = 0, pretend = 0, frame = 8
+ 1018              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1019 0000 80B5     		push	{r7, lr}
+ 1020 0002 82B0     		sub	sp, sp, #8
+ 1021 0004 00AF     		add	r7, sp, #0
+ 1022 0006 0346     		mov	r3, r0
+ 1023 0008 FB71     		strb	r3, [r7, #7]
+ 1024 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1025 000c 002B     		cmp	r3, #0
+ 1026 000e 07D0     		beq	.L84
+ 1027 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1028 0012 012B     		cmp	r3, #1
+ 1029 0014 04D0     		beq	.L84
+ 1030 0016 4FF40871 		mov	r1, #544
+ 1031 001a 0548     		ldr	r0, .L85
+ 1032 001c FFF7FEFF 		bl	assert_failed
+ 1033              	.L84:
+ 1034 0020 044A     		ldr	r2, .L85+4
+ 1035 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1036 0024 1360     		str	r3, [r2]
+ 1037 0026 00BF     		nop
+ 1038 0028 0837     		adds	r7, r7, #8
+ 1039 002a BD46     		mov	sp, r7
+ 1040              		@ sp needed
+ 1041 002c 80BD     		pop	{r7, pc}
+ 1042              	.L86:
+ 1043 002e 00BF     		.align	2
+ 1044              	.L85:
+ 1045 0030 00000000 		.word	.LC0
+ 1046 0034 A4053042 		.word	1110443428
+ 1048              		.section	.text.SDIO_SetSDIOReadWaitMode,"ax",%progbits
+ 1049              		.align	1
+ 1050              		.global	SDIO_SetSDIOReadWaitMode
+ 1051              		.syntax unified
+ 1052              		.thumb
+ 1053              		.thumb_func
+ 1055              	SDIO_SetSDIOReadWaitMode:
+ 1056              		@ args = 0, pretend = 0, frame = 8
+ 1057              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1058 0000 80B5     		push	{r7, lr}
+ 1059 0002 82B0     		sub	sp, sp, #8
+ 1060 0004 00AF     		add	r7, sp, #0
+ 1061 0006 7860     		str	r0, [r7, #4]
+ 1062 0008 7B68     		ldr	r3, [r7, #4]
+ 1063 000a 012B     		cmp	r3, #1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 19
+
+
+ 1064 000c 07D0     		beq	.L88
+ 1065 000e 7B68     		ldr	r3, [r7, #4]
+ 1066 0010 002B     		cmp	r3, #0
+ 1067 0012 04D0     		beq	.L88
+ 1068 0014 4FF40C71 		mov	r1, #560
+ 1069 0018 0448     		ldr	r0, .L89
+ 1070 001a FFF7FEFF 		bl	assert_failed
+ 1071              	.L88:
+ 1072 001e 044A     		ldr	r2, .L89+4
+ 1073 0020 7B68     		ldr	r3, [r7, #4]
+ 1074 0022 1360     		str	r3, [r2]
+ 1075 0024 00BF     		nop
+ 1076 0026 0837     		adds	r7, r7, #8
+ 1077 0028 BD46     		mov	sp, r7
+ 1078              		@ sp needed
+ 1079 002a 80BD     		pop	{r7, pc}
+ 1080              	.L90:
+ 1081              		.align	2
+ 1082              	.L89:
+ 1083 002c 00000000 		.word	.LC0
+ 1084 0030 A8053042 		.word	1110443432
+ 1086              		.section	.text.SDIO_SetSDIOOperation,"ax",%progbits
+ 1087              		.align	1
+ 1088              		.global	SDIO_SetSDIOOperation
+ 1089              		.syntax unified
+ 1090              		.thumb
+ 1091              		.thumb_func
+ 1093              	SDIO_SetSDIOOperation:
+ 1094              		@ args = 0, pretend = 0, frame = 8
+ 1095              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1096 0000 80B5     		push	{r7, lr}
+ 1097 0002 82B0     		sub	sp, sp, #8
+ 1098 0004 00AF     		add	r7, sp, #0
+ 1099 0006 0346     		mov	r3, r0
+ 1100 0008 FB71     		strb	r3, [r7, #7]
+ 1101 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1102 000c 002B     		cmp	r3, #0
+ 1103 000e 07D0     		beq	.L92
+ 1104 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1105 0012 012B     		cmp	r3, #1
+ 1106 0014 04D0     		beq	.L92
+ 1107 0016 40F23E21 		movw	r1, #574
+ 1108 001a 0548     		ldr	r0, .L93
+ 1109 001c FFF7FEFF 		bl	assert_failed
+ 1110              	.L92:
+ 1111 0020 044A     		ldr	r2, .L93+4
+ 1112 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1113 0024 1360     		str	r3, [r2]
+ 1114 0026 00BF     		nop
+ 1115 0028 0837     		adds	r7, r7, #8
+ 1116 002a BD46     		mov	sp, r7
+ 1117              		@ sp needed
+ 1118 002c 80BD     		pop	{r7, pc}
+ 1119              	.L94:
+ 1120 002e 00BF     		.align	2
+ 1121              	.L93:
+ 1122 0030 00000000 		.word	.LC0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 20
+
+
+ 1123 0034 AC053042 		.word	1110443436
+ 1125              		.section	.text.SDIO_SendSDIOSuspendCmd,"ax",%progbits
+ 1126              		.align	1
+ 1127              		.global	SDIO_SendSDIOSuspendCmd
+ 1128              		.syntax unified
+ 1129              		.thumb
+ 1130              		.thumb_func
+ 1132              	SDIO_SendSDIOSuspendCmd:
+ 1133              		@ args = 0, pretend = 0, frame = 8
+ 1134              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1135 0000 80B5     		push	{r7, lr}
+ 1136 0002 82B0     		sub	sp, sp, #8
+ 1137 0004 00AF     		add	r7, sp, #0
+ 1138 0006 0346     		mov	r3, r0
+ 1139 0008 FB71     		strb	r3, [r7, #7]
+ 1140 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1141 000c 002B     		cmp	r3, #0
+ 1142 000e 07D0     		beq	.L96
+ 1143 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1144 0012 012B     		cmp	r3, #1
+ 1145 0014 04D0     		beq	.L96
+ 1146 0016 4FF41371 		mov	r1, #588
+ 1147 001a 0548     		ldr	r0, .L97
+ 1148 001c FFF7FEFF 		bl	assert_failed
+ 1149              	.L96:
+ 1150 0020 044A     		ldr	r2, .L97+4
+ 1151 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1152 0024 1360     		str	r3, [r2]
+ 1153 0026 00BF     		nop
+ 1154 0028 0837     		adds	r7, r7, #8
+ 1155 002a BD46     		mov	sp, r7
+ 1156              		@ sp needed
+ 1157 002c 80BD     		pop	{r7, pc}
+ 1158              	.L98:
+ 1159 002e 00BF     		.align	2
+ 1160              	.L97:
+ 1161 0030 00000000 		.word	.LC0
+ 1162 0034 AC013042 		.word	1110442412
+ 1164              		.section	.text.SDIO_CommandCompletionCmd,"ax",%progbits
+ 1165              		.align	1
+ 1166              		.global	SDIO_CommandCompletionCmd
+ 1167              		.syntax unified
+ 1168              		.thumb
+ 1169              		.thumb_func
+ 1171              	SDIO_CommandCompletionCmd:
+ 1172              		@ args = 0, pretend = 0, frame = 8
+ 1173              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1174 0000 80B5     		push	{r7, lr}
+ 1175 0002 82B0     		sub	sp, sp, #8
+ 1176 0004 00AF     		add	r7, sp, #0
+ 1177 0006 0346     		mov	r3, r0
+ 1178 0008 FB71     		strb	r3, [r7, #7]
+ 1179 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1180 000c 002B     		cmp	r3, #0
+ 1181 000e 07D0     		beq	.L100
+ 1182 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1183 0012 012B     		cmp	r3, #1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 21
+
+
+ 1184 0014 04D0     		beq	.L100
+ 1185 0016 40F25A21 		movw	r1, #602
+ 1186 001a 0548     		ldr	r0, .L101
+ 1187 001c FFF7FEFF 		bl	assert_failed
+ 1188              	.L100:
+ 1189 0020 044A     		ldr	r2, .L101+4
+ 1190 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1191 0024 1360     		str	r3, [r2]
+ 1192 0026 00BF     		nop
+ 1193 0028 0837     		adds	r7, r7, #8
+ 1194 002a BD46     		mov	sp, r7
+ 1195              		@ sp needed
+ 1196 002c 80BD     		pop	{r7, pc}
+ 1197              	.L102:
+ 1198 002e 00BF     		.align	2
+ 1199              	.L101:
+ 1200 0030 00000000 		.word	.LC0
+ 1201 0034 B0013042 		.word	1110442416
+ 1203              		.section	.text.SDIO_CEATAITCmd,"ax",%progbits
+ 1204              		.align	1
+ 1205              		.global	SDIO_CEATAITCmd
+ 1206              		.syntax unified
+ 1207              		.thumb
+ 1208              		.thumb_func
+ 1210              	SDIO_CEATAITCmd:
+ 1211              		@ args = 0, pretend = 0, frame = 8
+ 1212              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1213 0000 80B5     		push	{r7, lr}
+ 1214 0002 82B0     		sub	sp, sp, #8
+ 1215 0004 00AF     		add	r7, sp, #0
+ 1216 0006 0346     		mov	r3, r0
+ 1217 0008 FB71     		strb	r3, [r7, #7]
+ 1218 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1219 000c 002B     		cmp	r3, #0
+ 1220 000e 07D0     		beq	.L104
+ 1221 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1222 0012 012B     		cmp	r3, #1
+ 1223 0014 04D0     		beq	.L104
+ 1224 0016 40F26721 		movw	r1, #615
+ 1225 001a 0648     		ldr	r0, .L105
+ 1226 001c FFF7FEFF 		bl	assert_failed
+ 1227              	.L104:
+ 1228 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1229 0022 DB43     		mvns	r3, r3
+ 1230 0024 044A     		ldr	r2, .L105+4
+ 1231 0026 03F00103 		and	r3, r3, #1
+ 1232 002a 1360     		str	r3, [r2]
+ 1233 002c 00BF     		nop
+ 1234 002e 0837     		adds	r7, r7, #8
+ 1235 0030 BD46     		mov	sp, r7
+ 1236              		@ sp needed
+ 1237 0032 80BD     		pop	{r7, pc}
+ 1238              	.L106:
+ 1239              		.align	2
+ 1240              	.L105:
+ 1241 0034 00000000 		.word	.LC0
+ 1242 0038 B4013042 		.word	1110442420
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 22
+
+
+ 1244              		.section	.text.SDIO_SendCEATACmd,"ax",%progbits
+ 1245              		.align	1
+ 1246              		.global	SDIO_SendCEATACmd
+ 1247              		.syntax unified
+ 1248              		.thumb
+ 1249              		.thumb_func
+ 1251              	SDIO_SendCEATACmd:
+ 1252              		@ args = 0, pretend = 0, frame = 8
+ 1253              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1254 0000 80B5     		push	{r7, lr}
+ 1255 0002 82B0     		sub	sp, sp, #8
+ 1256 0004 00AF     		add	r7, sp, #0
+ 1257 0006 0346     		mov	r3, r0
+ 1258 0008 FB71     		strb	r3, [r7, #7]
+ 1259 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1260 000c 002B     		cmp	r3, #0
+ 1261 000e 07D0     		beq	.L108
+ 1262 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1263 0012 012B     		cmp	r3, #1
+ 1264 0014 04D0     		beq	.L108
+ 1265 0016 4FF41D71 		mov	r1, #628
+ 1266 001a 0548     		ldr	r0, .L109
+ 1267 001c FFF7FEFF 		bl	assert_failed
+ 1268              	.L108:
+ 1269 0020 044A     		ldr	r2, .L109+4
+ 1270 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1271 0024 1360     		str	r3, [r2]
+ 1272 0026 00BF     		nop
+ 1273 0028 0837     		adds	r7, r7, #8
+ 1274 002a BD46     		mov	sp, r7
+ 1275              		@ sp needed
+ 1276 002c 80BD     		pop	{r7, pc}
+ 1277              	.L110:
+ 1278 002e 00BF     		.align	2
+ 1279              	.L109:
+ 1280 0030 00000000 		.word	.LC0
+ 1281 0034 B8013042 		.word	1110442424
+ 1283              		.section	.text.SDIO_GetFlagStatus,"ax",%progbits
+ 1284              		.align	1
+ 1285              		.global	SDIO_GetFlagStatus
+ 1286              		.syntax unified
+ 1287              		.thumb
+ 1288              		.thumb_func
+ 1290              	SDIO_GetFlagStatus:
+ 1291              		@ args = 0, pretend = 0, frame = 16
+ 1292              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1293 0000 80B5     		push	{r7, lr}
+ 1294 0002 84B0     		sub	sp, sp, #16
+ 1295 0004 00AF     		add	r7, sp, #0
+ 1296 0006 7860     		str	r0, [r7, #4]
+ 1297 0008 0023     		movs	r3, #0
+ 1298 000a FB73     		strb	r3, [r7, #15]
+ 1299 000c 7B68     		ldr	r3, [r7, #4]
+ 1300 000e 012B     		cmp	r3, #1
+ 1301 0010 59D0     		beq	.L112
+ 1302 0012 7B68     		ldr	r3, [r7, #4]
+ 1303 0014 022B     		cmp	r3, #2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 23
+
+
+ 1304 0016 56D0     		beq	.L112
+ 1305 0018 7B68     		ldr	r3, [r7, #4]
+ 1306 001a 042B     		cmp	r3, #4
+ 1307 001c 53D0     		beq	.L112
+ 1308 001e 7B68     		ldr	r3, [r7, #4]
+ 1309 0020 082B     		cmp	r3, #8
+ 1310 0022 50D0     		beq	.L112
+ 1311 0024 7B68     		ldr	r3, [r7, #4]
+ 1312 0026 102B     		cmp	r3, #16
+ 1313 0028 4DD0     		beq	.L112
+ 1314 002a 7B68     		ldr	r3, [r7, #4]
+ 1315 002c 202B     		cmp	r3, #32
+ 1316 002e 4AD0     		beq	.L112
+ 1317 0030 7B68     		ldr	r3, [r7, #4]
+ 1318 0032 402B     		cmp	r3, #64
+ 1319 0034 47D0     		beq	.L112
+ 1320 0036 7B68     		ldr	r3, [r7, #4]
+ 1321 0038 802B     		cmp	r3, #128
+ 1322 003a 44D0     		beq	.L112
+ 1323 003c 7B68     		ldr	r3, [r7, #4]
+ 1324 003e B3F5807F 		cmp	r3, #256
+ 1325 0042 40D0     		beq	.L112
+ 1326 0044 7B68     		ldr	r3, [r7, #4]
+ 1327 0046 B3F5007F 		cmp	r3, #512
+ 1328 004a 3CD0     		beq	.L112
+ 1329 004c 7B68     		ldr	r3, [r7, #4]
+ 1330 004e B3F5806F 		cmp	r3, #1024
+ 1331 0052 38D0     		beq	.L112
+ 1332 0054 7B68     		ldr	r3, [r7, #4]
+ 1333 0056 B3F5006F 		cmp	r3, #2048
+ 1334 005a 34D0     		beq	.L112
+ 1335 005c 7B68     		ldr	r3, [r7, #4]
+ 1336 005e B3F5805F 		cmp	r3, #4096
+ 1337 0062 30D0     		beq	.L112
+ 1338 0064 7B68     		ldr	r3, [r7, #4]
+ 1339 0066 B3F5005F 		cmp	r3, #8192
+ 1340 006a 2CD0     		beq	.L112
+ 1341 006c 7B68     		ldr	r3, [r7, #4]
+ 1342 006e B3F5804F 		cmp	r3, #16384
+ 1343 0072 28D0     		beq	.L112
+ 1344 0074 7B68     		ldr	r3, [r7, #4]
+ 1345 0076 B3F5004F 		cmp	r3, #32768
+ 1346 007a 24D0     		beq	.L112
+ 1347 007c 7B68     		ldr	r3, [r7, #4]
+ 1348 007e B3F5803F 		cmp	r3, #65536
+ 1349 0082 20D0     		beq	.L112
+ 1350 0084 7B68     		ldr	r3, [r7, #4]
+ 1351 0086 B3F5003F 		cmp	r3, #131072
+ 1352 008a 1CD0     		beq	.L112
+ 1353 008c 7B68     		ldr	r3, [r7, #4]
+ 1354 008e B3F5802F 		cmp	r3, #262144
+ 1355 0092 18D0     		beq	.L112
+ 1356 0094 7B68     		ldr	r3, [r7, #4]
+ 1357 0096 B3F5002F 		cmp	r3, #524288
+ 1358 009a 14D0     		beq	.L112
+ 1359 009c 7B68     		ldr	r3, [r7, #4]
+ 1360 009e B3F5801F 		cmp	r3, #1048576
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 24
+
+
+ 1361 00a2 10D0     		beq	.L112
+ 1362 00a4 7B68     		ldr	r3, [r7, #4]
+ 1363 00a6 B3F5001F 		cmp	r3, #2097152
+ 1364 00aa 0CD0     		beq	.L112
+ 1365 00ac 7B68     		ldr	r3, [r7, #4]
+ 1366 00ae B3F5800F 		cmp	r3, #4194304
+ 1367 00b2 08D0     		beq	.L112
+ 1368 00b4 7B68     		ldr	r3, [r7, #4]
+ 1369 00b6 B3F5000F 		cmp	r3, #8388608
+ 1370 00ba 04D0     		beq	.L112
+ 1371 00bc 40F29D21 		movw	r1, #669
+ 1372 00c0 0948     		ldr	r0, .L116
+ 1373 00c2 FFF7FEFF 		bl	assert_failed
+ 1374              	.L112:
+ 1375 00c6 094B     		ldr	r3, .L116+4
+ 1376 00c8 5A6B     		ldr	r2, [r3, #52]
+ 1377 00ca 7B68     		ldr	r3, [r7, #4]
+ 1378 00cc 1340     		ands	r3, r3, r2
+ 1379 00ce 002B     		cmp	r3, #0
+ 1380 00d0 02D0     		beq	.L113
+ 1381 00d2 0123     		movs	r3, #1
+ 1382 00d4 FB73     		strb	r3, [r7, #15]
+ 1383 00d6 01E0     		b	.L114
+ 1384              	.L113:
+ 1385 00d8 0023     		movs	r3, #0
+ 1386 00da FB73     		strb	r3, [r7, #15]
+ 1387              	.L114:
+ 1388 00dc FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1389 00de 1846     		mov	r0, r3
+ 1390 00e0 1037     		adds	r7, r7, #16
+ 1391 00e2 BD46     		mov	sp, r7
+ 1392              		@ sp needed
+ 1393 00e4 80BD     		pop	{r7, pc}
+ 1394              	.L117:
+ 1395 00e6 00BF     		.align	2
+ 1396              	.L116:
+ 1397 00e8 00000000 		.word	.LC0
+ 1398 00ec 00800140 		.word	1073840128
+ 1400              		.section	.text.SDIO_ClearFlag,"ax",%progbits
+ 1401              		.align	1
+ 1402              		.global	SDIO_ClearFlag
+ 1403              		.syntax unified
+ 1404              		.thumb
+ 1405              		.thumb_func
+ 1407              	SDIO_ClearFlag:
+ 1408              		@ args = 0, pretend = 0, frame = 8
+ 1409              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1410 0000 80B5     		push	{r7, lr}
+ 1411 0002 82B0     		sub	sp, sp, #8
+ 1412 0004 00AF     		add	r7, sp, #0
+ 1413 0006 7860     		str	r0, [r7, #4]
+ 1414 0008 7A68     		ldr	r2, [r7, #4]
+ 1415 000a 094B     		ldr	r3, .L121
+ 1416 000c 1340     		ands	r3, r3, r2
+ 1417 000e 002B     		cmp	r3, #0
+ 1418 0010 02D1     		bne	.L119
+ 1419 0012 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 25
+
+
+ 1420 0014 002B     		cmp	r3, #0
+ 1421 0016 04D1     		bne	.L120
+ 1422              	.L119:
+ 1423 0018 40F2C121 		movw	r1, #705
+ 1424 001c 0548     		ldr	r0, .L121+4
+ 1425 001e FFF7FEFF 		bl	assert_failed
+ 1426              	.L120:
+ 1427 0022 054A     		ldr	r2, .L121+8
+ 1428 0024 7B68     		ldr	r3, [r7, #4]
+ 1429 0026 9363     		str	r3, [r2, #56]
+ 1430 0028 00BF     		nop
+ 1431 002a 0837     		adds	r7, r7, #8
+ 1432 002c BD46     		mov	sp, r7
+ 1433              		@ sp needed
+ 1434 002e 80BD     		pop	{r7, pc}
+ 1435              	.L122:
+ 1436              		.align	2
+ 1437              	.L121:
+ 1438 0030 00F83FFF 		.word	-12584960
+ 1439 0034 00000000 		.word	.LC0
+ 1440 0038 00800140 		.word	1073840128
+ 1442              		.section	.text.SDIO_GetITStatus,"ax",%progbits
+ 1443              		.align	1
+ 1444              		.global	SDIO_GetITStatus
+ 1445              		.syntax unified
+ 1446              		.thumb
+ 1447              		.thumb_func
+ 1449              	SDIO_GetITStatus:
+ 1450              		@ args = 0, pretend = 0, frame = 16
+ 1451              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1452 0000 80B5     		push	{r7, lr}
+ 1453 0002 84B0     		sub	sp, sp, #16
+ 1454 0004 00AF     		add	r7, sp, #0
+ 1455 0006 7860     		str	r0, [r7, #4]
+ 1456 0008 0023     		movs	r3, #0
+ 1457 000a FB73     		strb	r3, [r7, #15]
+ 1458 000c 7B68     		ldr	r3, [r7, #4]
+ 1459 000e 012B     		cmp	r3, #1
+ 1460 0010 59D0     		beq	.L124
+ 1461 0012 7B68     		ldr	r3, [r7, #4]
+ 1462 0014 022B     		cmp	r3, #2
+ 1463 0016 56D0     		beq	.L124
+ 1464 0018 7B68     		ldr	r3, [r7, #4]
+ 1465 001a 042B     		cmp	r3, #4
+ 1466 001c 53D0     		beq	.L124
+ 1467 001e 7B68     		ldr	r3, [r7, #4]
+ 1468 0020 082B     		cmp	r3, #8
+ 1469 0022 50D0     		beq	.L124
+ 1470 0024 7B68     		ldr	r3, [r7, #4]
+ 1471 0026 102B     		cmp	r3, #16
+ 1472 0028 4DD0     		beq	.L124
+ 1473 002a 7B68     		ldr	r3, [r7, #4]
+ 1474 002c 202B     		cmp	r3, #32
+ 1475 002e 4AD0     		beq	.L124
+ 1476 0030 7B68     		ldr	r3, [r7, #4]
+ 1477 0032 402B     		cmp	r3, #64
+ 1478 0034 47D0     		beq	.L124
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 26
+
+
+ 1479 0036 7B68     		ldr	r3, [r7, #4]
+ 1480 0038 802B     		cmp	r3, #128
+ 1481 003a 44D0     		beq	.L124
+ 1482 003c 7B68     		ldr	r3, [r7, #4]
+ 1483 003e B3F5807F 		cmp	r3, #256
+ 1484 0042 40D0     		beq	.L124
+ 1485 0044 7B68     		ldr	r3, [r7, #4]
+ 1486 0046 B3F5007F 		cmp	r3, #512
+ 1487 004a 3CD0     		beq	.L124
+ 1488 004c 7B68     		ldr	r3, [r7, #4]
+ 1489 004e B3F5806F 		cmp	r3, #1024
+ 1490 0052 38D0     		beq	.L124
+ 1491 0054 7B68     		ldr	r3, [r7, #4]
+ 1492 0056 B3F5006F 		cmp	r3, #2048
+ 1493 005a 34D0     		beq	.L124
+ 1494 005c 7B68     		ldr	r3, [r7, #4]
+ 1495 005e B3F5805F 		cmp	r3, #4096
+ 1496 0062 30D0     		beq	.L124
+ 1497 0064 7B68     		ldr	r3, [r7, #4]
+ 1498 0066 B3F5005F 		cmp	r3, #8192
+ 1499 006a 2CD0     		beq	.L124
+ 1500 006c 7B68     		ldr	r3, [r7, #4]
+ 1501 006e B3F5804F 		cmp	r3, #16384
+ 1502 0072 28D0     		beq	.L124
+ 1503 0074 7B68     		ldr	r3, [r7, #4]
+ 1504 0076 B3F5004F 		cmp	r3, #32768
+ 1505 007a 24D0     		beq	.L124
+ 1506 007c 7B68     		ldr	r3, [r7, #4]
+ 1507 007e B3F5803F 		cmp	r3, #65536
+ 1508 0082 20D0     		beq	.L124
+ 1509 0084 7B68     		ldr	r3, [r7, #4]
+ 1510 0086 B3F5003F 		cmp	r3, #131072
+ 1511 008a 1CD0     		beq	.L124
+ 1512 008c 7B68     		ldr	r3, [r7, #4]
+ 1513 008e B3F5802F 		cmp	r3, #262144
+ 1514 0092 18D0     		beq	.L124
+ 1515 0094 7B68     		ldr	r3, [r7, #4]
+ 1516 0096 B3F5002F 		cmp	r3, #524288
+ 1517 009a 14D0     		beq	.L124
+ 1518 009c 7B68     		ldr	r3, [r7, #4]
+ 1519 009e B3F5801F 		cmp	r3, #1048576
+ 1520 00a2 10D0     		beq	.L124
+ 1521 00a4 7B68     		ldr	r3, [r7, #4]
+ 1522 00a6 B3F5001F 		cmp	r3, #2097152
+ 1523 00aa 0CD0     		beq	.L124
+ 1524 00ac 7B68     		ldr	r3, [r7, #4]
+ 1525 00ae B3F5800F 		cmp	r3, #4194304
+ 1526 00b2 08D0     		beq	.L124
+ 1527 00b4 7B68     		ldr	r3, [r7, #4]
+ 1528 00b6 B3F5000F 		cmp	r3, #8388608
+ 1529 00ba 04D0     		beq	.L124
+ 1530 00bc 40F2EA21 		movw	r1, #746
+ 1531 00c0 0948     		ldr	r0, .L128
+ 1532 00c2 FFF7FEFF 		bl	assert_failed
+ 1533              	.L124:
+ 1534 00c6 094B     		ldr	r3, .L128+4
+ 1535 00c8 5A6B     		ldr	r2, [r3, #52]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 27
+
+
+ 1536 00ca 7B68     		ldr	r3, [r7, #4]
+ 1537 00cc 1340     		ands	r3, r3, r2
+ 1538 00ce 002B     		cmp	r3, #0
+ 1539 00d0 02D0     		beq	.L125
+ 1540 00d2 0123     		movs	r3, #1
+ 1541 00d4 FB73     		strb	r3, [r7, #15]
+ 1542 00d6 01E0     		b	.L126
+ 1543              	.L125:
+ 1544 00d8 0023     		movs	r3, #0
+ 1545 00da FB73     		strb	r3, [r7, #15]
+ 1546              	.L126:
+ 1547 00dc FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1548 00de 1846     		mov	r0, r3
+ 1549 00e0 1037     		adds	r7, r7, #16
+ 1550 00e2 BD46     		mov	sp, r7
+ 1551              		@ sp needed
+ 1552 00e4 80BD     		pop	{r7, pc}
+ 1553              	.L129:
+ 1554 00e6 00BF     		.align	2
+ 1555              	.L128:
+ 1556 00e8 00000000 		.word	.LC0
+ 1557 00ec 00800140 		.word	1073840128
+ 1559              		.section	.text.SDIO_ClearITPendingBit,"ax",%progbits
+ 1560              		.align	1
+ 1561              		.global	SDIO_ClearITPendingBit
+ 1562              		.syntax unified
+ 1563              		.thumb
+ 1564              		.thumb_func
+ 1566              	SDIO_ClearITPendingBit:
+ 1567              		@ args = 0, pretend = 0, frame = 8
+ 1568              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1569 0000 80B5     		push	{r7, lr}
+ 1570 0002 82B0     		sub	sp, sp, #8
+ 1571 0004 00AF     		add	r7, sp, #0
+ 1572 0006 7860     		str	r0, [r7, #4]
+ 1573 0008 7A68     		ldr	r2, [r7, #4]
+ 1574 000a 094B     		ldr	r3, .L133
+ 1575 000c 1340     		ands	r3, r3, r2
+ 1576 000e 002B     		cmp	r3, #0
+ 1577 0010 02D1     		bne	.L131
+ 1578 0012 7B68     		ldr	r3, [r7, #4]
+ 1579 0014 002B     		cmp	r3, #0
+ 1580 0016 04D1     		bne	.L132
+ 1581              	.L131:
+ 1582 0018 4FF44371 		mov	r1, #780
+ 1583 001c 0548     		ldr	r0, .L133+4
+ 1584 001e FFF7FEFF 		bl	assert_failed
+ 1585              	.L132:
+ 1586 0022 054A     		ldr	r2, .L133+8
+ 1587 0024 7B68     		ldr	r3, [r7, #4]
+ 1588 0026 9363     		str	r3, [r2, #56]
+ 1589 0028 00BF     		nop
+ 1590 002a 0837     		adds	r7, r7, #8
+ 1591 002c BD46     		mov	sp, r7
+ 1592              		@ sp needed
+ 1593 002e 80BD     		pop	{r7, pc}
+ 1594              	.L134:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 28
+
+
+ 1595              		.align	2
+ 1596              	.L133:
+ 1597 0030 00F83FFF 		.word	-12584960
+ 1598 0034 00000000 		.word	.LC0
+ 1599 0038 00800140 		.word	1073840128
+ 1601              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 29
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_sdio.c
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:16     .text.SDIO_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:22     .text.SDIO_DeInit:00000000 SDIO_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:63     .text.SDIO_DeInit:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:67     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:71     .text.SDIO_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:77     .text.SDIO_Init:00000000 SDIO_Init
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:189    .text.SDIO_Init:000000e4 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:193    .text.SDIO_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:199    .text.SDIO_StructInit:00000000 SDIO_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:233    .text.SDIO_ClockCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:239    .text.SDIO_ClockCmd:00000000 SDIO_ClockCmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:268    .text.SDIO_ClockCmd:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:272    .text.SDIO_SetPowerState:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:278    .text.SDIO_SetPowerState:00000000 SDIO_SetPowerState
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:306    .text.SDIO_SetPowerState:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:310    .text.SDIO_GetPowerState:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:316    .text.SDIO_GetPowerState:00000000 SDIO_GetPowerState
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:333    .text.SDIO_GetPowerState:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:336    .text.SDIO_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:342    .text.SDIO_ITConfig:00000000 SDIO_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:399    .text.SDIO_ITConfig:00000064 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:403    .text.SDIO_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:409    .text.SDIO_DMACmd:00000000 SDIO_DMACmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:438    .text.SDIO_DMACmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:442    .text.SDIO_SendCommand:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:448    .text.SDIO_SendCommand:00000000 SDIO_SendCommand
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:545    .text.SDIO_SendCommand:000000c8 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:549    .text.SDIO_CmdStructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:555    .text.SDIO_CmdStructInit:00000000 SDIO_CmdStructInit
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:586    .text.SDIO_GetCommandResponse:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:592    .text.SDIO_GetCommandResponse:00000000 SDIO_GetCommandResponse
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:609    .text.SDIO_GetCommandResponse:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:612    .text.SDIO_GetResponse:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:618    .text.SDIO_GetResponse:00000000 SDIO_GetResponse
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:657    .text.SDIO_GetResponse:00000044 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:661    .text.SDIO_DataConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:667    .text.SDIO_DataConfig:00000000 SDIO_DataConfig
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:823    .text.SDIO_DataConfig:00000138 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:827    .text.SDIO_DataStructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:833    .text.SDIO_DataStructInit:00000000 SDIO_DataStructInit
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:867    .text.SDIO_GetDataCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:873    .text.SDIO_GetDataCounter:00000000 SDIO_GetDataCounter
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:889    .text.SDIO_GetDataCounter:00000010 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:892    .text.SDIO_ReadData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:898    .text.SDIO_ReadData:00000000 SDIO_ReadData
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:914    .text.SDIO_ReadData:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:917    .text.SDIO_WriteData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:923    .text.SDIO_WriteData:00000000 SDIO_WriteData
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:943    .text.SDIO_WriteData:0000001c $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:946    .text.SDIO_GetFIFOCount:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:952    .text.SDIO_GetFIFOCount:00000000 SDIO_GetFIFOCount
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:968    .text.SDIO_GetFIFOCount:00000010 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:971    .text.SDIO_StartSDIOReadWait:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:977    .text.SDIO_StartSDIOReadWait:00000000 SDIO_StartSDIOReadWait
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1006   .text.SDIO_StartSDIOReadWait:00000030 $d
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s 			page 30
+
+
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1010   .text.SDIO_StopSDIOReadWait:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1016   .text.SDIO_StopSDIOReadWait:00000000 SDIO_StopSDIOReadWait
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1045   .text.SDIO_StopSDIOReadWait:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1049   .text.SDIO_SetSDIOReadWaitMode:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1055   .text.SDIO_SetSDIOReadWaitMode:00000000 SDIO_SetSDIOReadWaitMode
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1083   .text.SDIO_SetSDIOReadWaitMode:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1087   .text.SDIO_SetSDIOOperation:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1093   .text.SDIO_SetSDIOOperation:00000000 SDIO_SetSDIOOperation
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1122   .text.SDIO_SetSDIOOperation:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1126   .text.SDIO_SendSDIOSuspendCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1132   .text.SDIO_SendSDIOSuspendCmd:00000000 SDIO_SendSDIOSuspendCmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1161   .text.SDIO_SendSDIOSuspendCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1165   .text.SDIO_CommandCompletionCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1171   .text.SDIO_CommandCompletionCmd:00000000 SDIO_CommandCompletionCmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1200   .text.SDIO_CommandCompletionCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1204   .text.SDIO_CEATAITCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1210   .text.SDIO_CEATAITCmd:00000000 SDIO_CEATAITCmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1241   .text.SDIO_CEATAITCmd:00000034 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1245   .text.SDIO_SendCEATACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1251   .text.SDIO_SendCEATACmd:00000000 SDIO_SendCEATACmd
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1280   .text.SDIO_SendCEATACmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1284   .text.SDIO_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1290   .text.SDIO_GetFlagStatus:00000000 SDIO_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1397   .text.SDIO_GetFlagStatus:000000e8 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1401   .text.SDIO_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1407   .text.SDIO_ClearFlag:00000000 SDIO_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1438   .text.SDIO_ClearFlag:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1443   .text.SDIO_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1449   .text.SDIO_GetITStatus:00000000 SDIO_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1556   .text.SDIO_GetITStatus:000000e8 $d
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1560   .text.SDIO_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1566   .text.SDIO_ClearITPendingBit:00000000 SDIO_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccZvHc1I.s:1597   .text.SDIO_ClearITPendingBit:00000030 $d
+
+UNDEFINED SYMBOLS
+assert_failed

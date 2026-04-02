@@ -1,0 +1,287 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_iwdg.c"
+  14              		.text
+  15              		.section	.rodata
+  16              		.align	2
+  17              	.LC0:
+  18 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_iwdg.c\000"
+  18      6572732F 
+  18      53544D33 
+  18      32463178 
+  18      785F4841 
+  19              		.section	.text.IWDG_WriteAccessCmd,"ax",%progbits
+  20              		.align	1
+  21              		.global	IWDG_WriteAccessCmd
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	IWDG_WriteAccessCmd:
+  27              		@ args = 0, pretend = 0, frame = 8
+  28              		@ frame_needed = 1, uses_anonymous_args = 0
+  29 0000 80B5     		push	{r7, lr}
+  30 0002 82B0     		sub	sp, sp, #8
+  31 0004 00AF     		add	r7, sp, #0
+  32 0006 0346     		mov	r3, r0
+  33 0008 FB80     		strh	r3, [r7, #6]	@ movhi
+  34 000a FB88     		ldrh	r3, [r7, #6]
+  35 000c 45F25552 		movw	r2, #21845
+  36 0010 9342     		cmp	r3, r2
+  37 0012 06D0     		beq	.L2
+  38 0014 FB88     		ldrh	r3, [r7, #6]
+  39 0016 002B     		cmp	r3, #0
+  40 0018 03D0     		beq	.L2
+  41 001a 5E21     		movs	r1, #94
+  42 001c 0448     		ldr	r0, .L3
+  43 001e FFF7FEFF 		bl	assert_failed
+  44              	.L2:
+  45 0022 044A     		ldr	r2, .L3+4
+  46 0024 FB88     		ldrh	r3, [r7, #6]
+  47 0026 1360     		str	r3, [r2]
+  48 0028 00BF     		nop
+  49 002a 0837     		adds	r7, r7, #8
+  50 002c BD46     		mov	sp, r7
+  51              		@ sp needed
+  52 002e 80BD     		pop	{r7, pc}
+  53              	.L4:
+  54              		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 2
+
+
+  55              	.L3:
+  56 0030 00000000 		.word	.LC0
+  57 0034 00300040 		.word	1073754112
+  59              		.section	.text.IWDG_SetPrescaler,"ax",%progbits
+  60              		.align	1
+  61              		.global	IWDG_SetPrescaler
+  62              		.syntax unified
+  63              		.thumb
+  64              		.thumb_func
+  66              	IWDG_SetPrescaler:
+  67              		@ args = 0, pretend = 0, frame = 8
+  68              		@ frame_needed = 1, uses_anonymous_args = 0
+  69 0000 80B5     		push	{r7, lr}
+  70 0002 82B0     		sub	sp, sp, #8
+  71 0004 00AF     		add	r7, sp, #0
+  72 0006 0346     		mov	r3, r0
+  73 0008 FB71     		strb	r3, [r7, #7]
+  74 000a FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  75 000c 002B     		cmp	r3, #0
+  76 000e 15D0     		beq	.L6
+  77 0010 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  78 0012 012B     		cmp	r3, #1
+  79 0014 12D0     		beq	.L6
+  80 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  81 0018 022B     		cmp	r3, #2
+  82 001a 0FD0     		beq	.L6
+  83 001c FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  84 001e 032B     		cmp	r3, #3
+  85 0020 0CD0     		beq	.L6
+  86 0022 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  87 0024 042B     		cmp	r3, #4
+  88 0026 09D0     		beq	.L6
+  89 0028 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  90 002a 052B     		cmp	r3, #5
+  91 002c 06D0     		beq	.L6
+  92 002e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+  93 0030 062B     		cmp	r3, #6
+  94 0032 03D0     		beq	.L6
+  95 0034 7221     		movs	r1, #114
+  96 0036 0548     		ldr	r0, .L7
+  97 0038 FFF7FEFF 		bl	assert_failed
+  98              	.L6:
+  99 003c 044A     		ldr	r2, .L7+4
+ 100 003e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 101 0040 5360     		str	r3, [r2, #4]
+ 102 0042 00BF     		nop
+ 103 0044 0837     		adds	r7, r7, #8
+ 104 0046 BD46     		mov	sp, r7
+ 105              		@ sp needed
+ 106 0048 80BD     		pop	{r7, pc}
+ 107              	.L8:
+ 108 004a 00BF     		.align	2
+ 109              	.L7:
+ 110 004c 00000000 		.word	.LC0
+ 111 0050 00300040 		.word	1073754112
+ 113              		.section	.text.IWDG_SetReload,"ax",%progbits
+ 114              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 3
+
+
+ 115              		.global	IWDG_SetReload
+ 116              		.syntax unified
+ 117              		.thumb
+ 118              		.thumb_func
+ 120              	IWDG_SetReload:
+ 121              		@ args = 0, pretend = 0, frame = 8
+ 122              		@ frame_needed = 1, uses_anonymous_args = 0
+ 123 0000 80B5     		push	{r7, lr}
+ 124 0002 82B0     		sub	sp, sp, #8
+ 125 0004 00AF     		add	r7, sp, #0
+ 126 0006 0346     		mov	r3, r0
+ 127 0008 FB80     		strh	r3, [r7, #6]	@ movhi
+ 128 000a FB88     		ldrh	r3, [r7, #6]
+ 129 000c B3F5805F 		cmp	r3, #4096
+ 130 0010 03D3     		bcc	.L10
+ 131 0012 7F21     		movs	r1, #127
+ 132 0014 0448     		ldr	r0, .L11
+ 133 0016 FFF7FEFF 		bl	assert_failed
+ 134              	.L10:
+ 135 001a 044A     		ldr	r2, .L11+4
+ 136 001c FB88     		ldrh	r3, [r7, #6]
+ 137 001e 9360     		str	r3, [r2, #8]
+ 138 0020 00BF     		nop
+ 139 0022 0837     		adds	r7, r7, #8
+ 140 0024 BD46     		mov	sp, r7
+ 141              		@ sp needed
+ 142 0026 80BD     		pop	{r7, pc}
+ 143              	.L12:
+ 144              		.align	2
+ 145              	.L11:
+ 146 0028 00000000 		.word	.LC0
+ 147 002c 00300040 		.word	1073754112
+ 149              		.section	.text.IWDG_ReloadCounter,"ax",%progbits
+ 150              		.align	1
+ 151              		.global	IWDG_ReloadCounter
+ 152              		.syntax unified
+ 153              		.thumb
+ 154              		.thumb_func
+ 156              	IWDG_ReloadCounter:
+ 157              		@ args = 0, pretend = 0, frame = 0
+ 158              		@ frame_needed = 1, uses_anonymous_args = 0
+ 159              		@ link register save eliminated.
+ 160 0000 80B4     		push	{r7}
+ 161 0002 00AF     		add	r7, sp, #0
+ 162 0004 034B     		ldr	r3, .L14
+ 163 0006 4AF6AA22 		movw	r2, #43690
+ 164 000a 1A60     		str	r2, [r3]
+ 165 000c 00BF     		nop
+ 166 000e BD46     		mov	sp, r7
+ 167              		@ sp needed
+ 168 0010 80BC     		pop	{r7}
+ 169 0012 7047     		bx	lr
+ 170              	.L15:
+ 171              		.align	2
+ 172              	.L14:
+ 173 0014 00300040 		.word	1073754112
+ 175              		.section	.text.IWDG_Enable,"ax",%progbits
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 4
+
+
+ 176              		.align	1
+ 177              		.global	IWDG_Enable
+ 178              		.syntax unified
+ 179              		.thumb
+ 180              		.thumb_func
+ 182              	IWDG_Enable:
+ 183              		@ args = 0, pretend = 0, frame = 0
+ 184              		@ frame_needed = 1, uses_anonymous_args = 0
+ 185              		@ link register save eliminated.
+ 186 0000 80B4     		push	{r7}
+ 187 0002 00AF     		add	r7, sp, #0
+ 188 0004 034B     		ldr	r3, .L17
+ 189 0006 4CF6CC42 		movw	r2, #52428
+ 190 000a 1A60     		str	r2, [r3]
+ 191 000c 00BF     		nop
+ 192 000e BD46     		mov	sp, r7
+ 193              		@ sp needed
+ 194 0010 80BC     		pop	{r7}
+ 195 0012 7047     		bx	lr
+ 196              	.L18:
+ 197              		.align	2
+ 198              	.L17:
+ 199 0014 00300040 		.word	1073754112
+ 201              		.section	.text.IWDG_GetFlagStatus,"ax",%progbits
+ 202              		.align	1
+ 203              		.global	IWDG_GetFlagStatus
+ 204              		.syntax unified
+ 205              		.thumb
+ 206              		.thumb_func
+ 208              	IWDG_GetFlagStatus:
+ 209              		@ args = 0, pretend = 0, frame = 16
+ 210              		@ frame_needed = 1, uses_anonymous_args = 0
+ 211 0000 80B5     		push	{r7, lr}
+ 212 0002 84B0     		sub	sp, sp, #16
+ 213 0004 00AF     		add	r7, sp, #0
+ 214 0006 0346     		mov	r3, r0
+ 215 0008 FB80     		strh	r3, [r7, #6]	@ movhi
+ 216 000a 0023     		movs	r3, #0
+ 217 000c FB73     		strb	r3, [r7, #15]
+ 218 000e FB88     		ldrh	r3, [r7, #6]
+ 219 0010 012B     		cmp	r3, #1
+ 220 0012 06D0     		beq	.L20
+ 221 0014 FB88     		ldrh	r3, [r7, #6]
+ 222 0016 022B     		cmp	r3, #2
+ 223 0018 03D0     		beq	.L20
+ 224 001a A421     		movs	r1, #164
+ 225 001c 0948     		ldr	r0, .L24
+ 226 001e FFF7FEFF 		bl	assert_failed
+ 227              	.L20:
+ 228 0022 094B     		ldr	r3, .L24+4
+ 229 0024 DA68     		ldr	r2, [r3, #12]
+ 230 0026 FB88     		ldrh	r3, [r7, #6]
+ 231 0028 1340     		ands	r3, r3, r2
+ 232 002a 002B     		cmp	r3, #0
+ 233 002c 02D0     		beq	.L21
+ 234 002e 0123     		movs	r3, #1
+ 235 0030 FB73     		strb	r3, [r7, #15]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 5
+
+
+ 236 0032 01E0     		b	.L22
+ 237              	.L21:
+ 238 0034 0023     		movs	r3, #0
+ 239 0036 FB73     		strb	r3, [r7, #15]
+ 240              	.L22:
+ 241 0038 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 242 003a 1846     		mov	r0, r3
+ 243 003c 1037     		adds	r7, r7, #16
+ 244 003e BD46     		mov	sp, r7
+ 245              		@ sp needed
+ 246 0040 80BD     		pop	{r7, pc}
+ 247              	.L25:
+ 248 0042 00BF     		.align	2
+ 249              	.L24:
+ 250 0044 00000000 		.word	.LC0
+ 251 0048 00300040 		.word	1073754112
+ 253              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s 			page 6
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_iwdg.c
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:20     .text.IWDG_WriteAccessCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:26     .text.IWDG_WriteAccessCmd:00000000 IWDG_WriteAccessCmd
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:56     .text.IWDG_WriteAccessCmd:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:60     .text.IWDG_SetPrescaler:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:66     .text.IWDG_SetPrescaler:00000000 IWDG_SetPrescaler
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:110    .text.IWDG_SetPrescaler:0000004c $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:114    .text.IWDG_SetReload:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:120    .text.IWDG_SetReload:00000000 IWDG_SetReload
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:146    .text.IWDG_SetReload:00000028 $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:150    .text.IWDG_ReloadCounter:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:156    .text.IWDG_ReloadCounter:00000000 IWDG_ReloadCounter
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:173    .text.IWDG_ReloadCounter:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:176    .text.IWDG_Enable:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:182    .text.IWDG_Enable:00000000 IWDG_Enable
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:199    .text.IWDG_Enable:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:202    .text.IWDG_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:208    .text.IWDG_GetFlagStatus:00000000 IWDG_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccDMkKDg.s:250    .text.IWDG_GetFlagStatus:00000044 $d
+
+UNDEFINED SYMBOLS
+assert_failed

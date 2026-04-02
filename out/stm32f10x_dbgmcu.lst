@@ -1,0 +1,167 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_dbgmcu.c"
+  14              		.text
+  15              		.section	.text.DBGMCU_GetREVID,"ax",%progbits
+  16              		.align	1
+  17              		.global	DBGMCU_GetREVID
+  18              		.syntax unified
+  19              		.thumb
+  20              		.thumb_func
+  22              	DBGMCU_GetREVID:
+  23              		@ args = 0, pretend = 0, frame = 0
+  24              		@ frame_needed = 1, uses_anonymous_args = 0
+  25              		@ link register save eliminated.
+  26 0000 80B4     		push	{r7}
+  27 0002 00AF     		add	r7, sp, #0
+  28 0004 034B     		ldr	r3, .L3
+  29 0006 1B68     		ldr	r3, [r3]
+  30 0008 1B0C     		lsrs	r3, r3, #16
+  31 000a 1846     		mov	r0, r3
+  32 000c BD46     		mov	sp, r7
+  33              		@ sp needed
+  34 000e 80BC     		pop	{r7}
+  35 0010 7047     		bx	lr
+  36              	.L4:
+  37 0012 00BF     		.align	2
+  38              	.L3:
+  39 0014 002004E0 		.word	-536600576
+  41              		.section	.text.DBGMCU_GetDEVID,"ax",%progbits
+  42              		.align	1
+  43              		.global	DBGMCU_GetDEVID
+  44              		.syntax unified
+  45              		.thumb
+  46              		.thumb_func
+  48              	DBGMCU_GetDEVID:
+  49              		@ args = 0, pretend = 0, frame = 0
+  50              		@ frame_needed = 1, uses_anonymous_args = 0
+  51              		@ link register save eliminated.
+  52 0000 80B4     		push	{r7}
+  53 0002 00AF     		add	r7, sp, #0
+  54 0004 034B     		ldr	r3, .L7
+  55 0006 1B68     		ldr	r3, [r3]
+  56 0008 C3F30B03 		ubfx	r3, r3, #0, #12
+  57 000c 1846     		mov	r0, r3
+  58 000e BD46     		mov	sp, r7
+  59              		@ sp needed
+  60 0010 80BC     		pop	{r7}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s 			page 2
+
+
+  61 0012 7047     		bx	lr
+  62              	.L8:
+  63              		.align	2
+  64              	.L7:
+  65 0014 002004E0 		.word	-536600576
+  67              		.section	.rodata
+  68              		.align	2
+  69              	.LC0:
+  70 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_dbgmcu.c"
+  70      6572732F 
+  70      53544D33 
+  70      32463178 
+  70      785F4841 
+  71 0033 00       		.ascii	"\000"
+  72              		.section	.text.DBGMCU_Config,"ax",%progbits
+  73              		.align	1
+  74              		.global	DBGMCU_Config
+  75              		.syntax unified
+  76              		.thumb
+  77              		.thumb_func
+  79              	DBGMCU_Config:
+  80              		@ args = 0, pretend = 0, frame = 8
+  81              		@ frame_needed = 1, uses_anonymous_args = 0
+  82 0000 80B5     		push	{r7, lr}
+  83 0002 82B0     		sub	sp, sp, #8
+  84 0004 00AF     		add	r7, sp, #0
+  85 0006 7860     		str	r0, [r7, #4]
+  86 0008 0B46     		mov	r3, r1
+  87 000a FB70     		strb	r3, [r7, #3]
+  88 000c 7A68     		ldr	r2, [r7, #4]
+  89 000e 154B     		ldr	r3, .L16
+  90 0010 1340     		ands	r3, r3, r2
+  91 0012 002B     		cmp	r3, #0
+  92 0014 02D1     		bne	.L10
+  93 0016 7B68     		ldr	r3, [r7, #4]
+  94 0018 002B     		cmp	r3, #0
+  95 001a 03D1     		bne	.L11
+  96              	.L10:
+  97 001c 8821     		movs	r1, #136
+  98 001e 1248     		ldr	r0, .L16+4
+  99 0020 FFF7FEFF 		bl	assert_failed
+ 100              	.L11:
+ 101 0024 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 102 0026 002B     		cmp	r3, #0
+ 103 0028 06D0     		beq	.L12
+ 104 002a FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 105 002c 012B     		cmp	r3, #1
+ 106 002e 03D0     		beq	.L12
+ 107 0030 8921     		movs	r1, #137
+ 108 0032 0D48     		ldr	r0, .L16+4
+ 109 0034 FFF7FEFF 		bl	assert_failed
+ 110              	.L12:
+ 111 0038 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 112 003a 002B     		cmp	r3, #0
+ 113 003c 06D0     		beq	.L13
+ 114 003e 0B4B     		ldr	r3, .L16+8
+ 115 0040 5A68     		ldr	r2, [r3, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s 			page 3
+
+
+ 116 0042 0A49     		ldr	r1, .L16+8
+ 117 0044 7B68     		ldr	r3, [r7, #4]
+ 118 0046 1343     		orrs	r3, r3, r2
+ 119 0048 4B60     		str	r3, [r1, #4]
+ 120 004a 06E0     		b	.L15
+ 121              	.L13:
+ 122 004c 074B     		ldr	r3, .L16+8
+ 123 004e 5A68     		ldr	r2, [r3, #4]
+ 124 0050 7B68     		ldr	r3, [r7, #4]
+ 125 0052 DB43     		mvns	r3, r3
+ 126 0054 0549     		ldr	r1, .L16+8
+ 127 0056 1340     		ands	r3, r3, r2
+ 128 0058 4B60     		str	r3, [r1, #4]
+ 129              	.L15:
+ 130 005a 00BF     		nop
+ 131 005c 0837     		adds	r7, r7, #8
+ 132 005e BD46     		mov	sp, r7
+ 133              		@ sp needed
+ 134 0060 80BD     		pop	{r7, pc}
+ 135              	.L17:
+ 136 0062 00BF     		.align	2
+ 137              	.L16:
+ 138 0064 F8000080 		.word	-2147483400
+ 139 0068 00000000 		.word	.LC0
+ 140 006c 002004E0 		.word	-536600576
+ 142              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s 			page 4
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_dbgmcu.c
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:16     .text.DBGMCU_GetREVID:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:22     .text.DBGMCU_GetREVID:00000000 DBGMCU_GetREVID
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:39     .text.DBGMCU_GetREVID:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:42     .text.DBGMCU_GetDEVID:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:48     .text.DBGMCU_GetDEVID:00000000 DBGMCU_GetDEVID
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:65     .text.DBGMCU_GetDEVID:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:68     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:73     .text.DBGMCU_Config:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:79     .text.DBGMCU_Config:00000000 DBGMCU_Config
+C:\Users\aibai\AppData\Local\Temp\ccIX3Boz.s:138    .text.DBGMCU_Config:00000064 $d
+
+UNDEFINED SYMBOLS
+assert_failed

@@ -1,0 +1,3072 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_usart.c"
+  14              		.text
+  15              		.section	.rodata
+  16              		.align	2
+  17              	.LC0:
+  18 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_usart.c\000"
+  18      6572732F 
+  18      53544D33 
+  18      32463178 
+  18      785F4841 
+  19              		.section	.text.USART_DeInit,"ax",%progbits
+  20              		.align	1
+  21              		.global	USART_DeInit
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	USART_DeInit:
+  27              		@ args = 0, pretend = 0, frame = 8
+  28              		@ frame_needed = 1, uses_anonymous_args = 0
+  29 0000 80B5     		push	{r7, lr}
+  30 0002 82B0     		sub	sp, sp, #8
+  31 0004 00AF     		add	r7, sp, #0
+  32 0006 7860     		str	r0, [r7, #4]
+  33 0008 7B68     		ldr	r3, [r7, #4]
+  34 000a 324A     		ldr	r2, .L9
+  35 000c 9342     		cmp	r3, r2
+  36 000e 13D0     		beq	.L2
+  37 0010 7B68     		ldr	r3, [r7, #4]
+  38 0012 314A     		ldr	r2, .L9+4
+  39 0014 9342     		cmp	r3, r2
+  40 0016 0FD0     		beq	.L2
+  41 0018 7B68     		ldr	r3, [r7, #4]
+  42 001a 304A     		ldr	r2, .L9+8
+  43 001c 9342     		cmp	r3, r2
+  44 001e 0BD0     		beq	.L2
+  45 0020 7B68     		ldr	r3, [r7, #4]
+  46 0022 2F4A     		ldr	r2, .L9+12
+  47 0024 9342     		cmp	r3, r2
+  48 0026 07D0     		beq	.L2
+  49 0028 7B68     		ldr	r3, [r7, #4]
+  50 002a 2E4A     		ldr	r2, .L9+16
+  51 002c 9342     		cmp	r3, r2
+  52 002e 03D0     		beq	.L2
+  53 0030 8421     		movs	r1, #132
+  54 0032 2D48     		ldr	r0, .L9+20
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 2
+
+
+  55 0034 FFF7FEFF 		bl	assert_failed
+  56              	.L2:
+  57 0038 7B68     		ldr	r3, [r7, #4]
+  58 003a 264A     		ldr	r2, .L9
+  59 003c 9342     		cmp	r3, r2
+  60 003e 0AD1     		bne	.L3
+  61 0040 0121     		movs	r1, #1
+  62 0042 4FF48040 		mov	r0, #16384
+  63 0046 FFF7FEFF 		bl	RCC_APB2PeriphResetCmd
+  64 004a 0021     		movs	r1, #0
+  65 004c 4FF48040 		mov	r0, #16384
+  66 0050 FFF7FEFF 		bl	RCC_APB2PeriphResetCmd
+  67 0054 3AE0     		b	.L8
+  68              	.L3:
+  69 0056 7B68     		ldr	r3, [r7, #4]
+  70 0058 1F4A     		ldr	r2, .L9+4
+  71 005a 9342     		cmp	r3, r2
+  72 005c 0AD1     		bne	.L5
+  73 005e 0121     		movs	r1, #1
+  74 0060 4FF40030 		mov	r0, #131072
+  75 0064 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  76 0068 0021     		movs	r1, #0
+  77 006a 4FF40030 		mov	r0, #131072
+  78 006e FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  79 0072 2BE0     		b	.L8
+  80              	.L5:
+  81 0074 7B68     		ldr	r3, [r7, #4]
+  82 0076 194A     		ldr	r2, .L9+8
+  83 0078 9342     		cmp	r3, r2
+  84 007a 0AD1     		bne	.L6
+  85 007c 0121     		movs	r1, #1
+  86 007e 4FF48020 		mov	r0, #262144
+  87 0082 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  88 0086 0021     		movs	r1, #0
+  89 0088 4FF48020 		mov	r0, #262144
+  90 008c FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+  91 0090 1CE0     		b	.L8
+  92              	.L6:
+  93 0092 7B68     		ldr	r3, [r7, #4]
+  94 0094 124A     		ldr	r2, .L9+12
+  95 0096 9342     		cmp	r3, r2
+  96 0098 0AD1     		bne	.L7
+  97 009a 0121     		movs	r1, #1
+  98 009c 4FF40020 		mov	r0, #524288
+  99 00a0 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+ 100 00a4 0021     		movs	r1, #0
+ 101 00a6 4FF40020 		mov	r0, #524288
+ 102 00aa FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+ 103 00ae 0DE0     		b	.L8
+ 104              	.L7:
+ 105 00b0 7B68     		ldr	r3, [r7, #4]
+ 106 00b2 0C4A     		ldr	r2, .L9+16
+ 107 00b4 9342     		cmp	r3, r2
+ 108 00b6 09D1     		bne	.L8
+ 109 00b8 0121     		movs	r1, #1
+ 110 00ba 4FF48010 		mov	r0, #1048576
+ 111 00be FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 3
+
+
+ 112 00c2 0021     		movs	r1, #0
+ 113 00c4 4FF48010 		mov	r0, #1048576
+ 114 00c8 FFF7FEFF 		bl	RCC_APB1PeriphResetCmd
+ 115              	.L8:
+ 116 00cc 00BF     		nop
+ 117 00ce 0837     		adds	r7, r7, #8
+ 118 00d0 BD46     		mov	sp, r7
+ 119              		@ sp needed
+ 120 00d2 80BD     		pop	{r7, pc}
+ 121              	.L10:
+ 122              		.align	2
+ 123              	.L9:
+ 124 00d4 00380140 		.word	1073821696
+ 125 00d8 00440040 		.word	1073759232
+ 126 00dc 00480040 		.word	1073760256
+ 127 00e0 004C0040 		.word	1073761280
+ 128 00e4 00500040 		.word	1073762304
+ 129 00e8 00000000 		.word	.LC0
+ 131              		.section	.text.USART_Init,"ax",%progbits
+ 132              		.align	1
+ 133              		.global	USART_Init
+ 134              		.syntax unified
+ 135              		.thumb
+ 136              		.thumb_func
+ 138              	USART_Init:
+ 139              		@ args = 0, pretend = 0, frame = 48
+ 140              		@ frame_needed = 1, uses_anonymous_args = 0
+ 141 0000 80B5     		push	{r7, lr}
+ 142 0002 8CB0     		sub	sp, sp, #48
+ 143 0004 00AF     		add	r7, sp, #0
+ 144 0006 7860     		str	r0, [r7, #4]
+ 145 0008 3960     		str	r1, [r7]
+ 146 000a 0023     		movs	r3, #0
+ 147 000c FB62     		str	r3, [r7, #44]
+ 148 000e 0023     		movs	r3, #0
+ 149 0010 BB62     		str	r3, [r7, #40]
+ 150 0012 0023     		movs	r3, #0
+ 151 0014 7B62     		str	r3, [r7, #36]
+ 152 0016 0023     		movs	r3, #0
+ 153 0018 3B62     		str	r3, [r7, #32]
+ 154 001a 0023     		movs	r3, #0
+ 155 001c FB61     		str	r3, [r7, #28]
+ 156 001e 7B68     		ldr	r3, [r7, #4]
+ 157 0020 934A     		ldr	r2, .L28
+ 158 0022 9342     		cmp	r3, r2
+ 159 0024 13D0     		beq	.L12
+ 160 0026 7B68     		ldr	r3, [r7, #4]
+ 161 0028 924A     		ldr	r2, .L28+4
+ 162 002a 9342     		cmp	r3, r2
+ 163 002c 0FD0     		beq	.L12
+ 164 002e 7B68     		ldr	r3, [r7, #4]
+ 165 0030 914A     		ldr	r2, .L28+8
+ 166 0032 9342     		cmp	r3, r2
+ 167 0034 0BD0     		beq	.L12
+ 168 0036 7B68     		ldr	r3, [r7, #4]
+ 169 0038 904A     		ldr	r2, .L28+12
+ 170 003a 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 4
+
+
+ 171 003c 07D0     		beq	.L12
+ 172 003e 7B68     		ldr	r3, [r7, #4]
+ 173 0040 8F4A     		ldr	r2, .L28+16
+ 174 0042 9342     		cmp	r3, r2
+ 175 0044 03D0     		beq	.L12
+ 176 0046 B721     		movs	r1, #183
+ 177 0048 8E48     		ldr	r0, .L28+20
+ 178 004a FFF7FEFF 		bl	assert_failed
+ 179              	.L12:
+ 180 004e 3B68     		ldr	r3, [r7]
+ 181 0050 1B68     		ldr	r3, [r3]
+ 182 0052 002B     		cmp	r3, #0
+ 183 0054 04D0     		beq	.L13
+ 184 0056 3B68     		ldr	r3, [r7]
+ 185 0058 1B68     		ldr	r3, [r3]
+ 186 005a 8B4A     		ldr	r2, .L28+24
+ 187 005c 9342     		cmp	r3, r2
+ 188 005e 03D9     		bls	.L14
+ 189              	.L13:
+ 190 0060 B821     		movs	r1, #184
+ 191 0062 8848     		ldr	r0, .L28+20
+ 192 0064 FFF7FEFF 		bl	assert_failed
+ 193              	.L14:
+ 194 0068 3B68     		ldr	r3, [r7]
+ 195 006a 9B88     		ldrh	r3, [r3, #4]
+ 196 006c 002B     		cmp	r3, #0
+ 197 006e 08D0     		beq	.L15
+ 198 0070 3B68     		ldr	r3, [r7]
+ 199 0072 9B88     		ldrh	r3, [r3, #4]
+ 200 0074 B3F5805F 		cmp	r3, #4096
+ 201 0078 03D0     		beq	.L15
+ 202 007a B921     		movs	r1, #185
+ 203 007c 8148     		ldr	r0, .L28+20
+ 204 007e FFF7FEFF 		bl	assert_failed
+ 205              	.L15:
+ 206 0082 3B68     		ldr	r3, [r7]
+ 207 0084 DB88     		ldrh	r3, [r3, #6]
+ 208 0086 002B     		cmp	r3, #0
+ 209 0088 12D0     		beq	.L16
+ 210 008a 3B68     		ldr	r3, [r7]
+ 211 008c DB88     		ldrh	r3, [r3, #6]
+ 212 008e B3F5805F 		cmp	r3, #4096
+ 213 0092 0DD0     		beq	.L16
+ 214 0094 3B68     		ldr	r3, [r7]
+ 215 0096 DB88     		ldrh	r3, [r3, #6]
+ 216 0098 B3F5005F 		cmp	r3, #8192
+ 217 009c 08D0     		beq	.L16
+ 218 009e 3B68     		ldr	r3, [r7]
+ 219 00a0 DB88     		ldrh	r3, [r3, #6]
+ 220 00a2 B3F5405F 		cmp	r3, #12288
+ 221 00a6 03D0     		beq	.L16
+ 222 00a8 BA21     		movs	r1, #186
+ 223 00aa 7648     		ldr	r0, .L28+20
+ 224 00ac FFF7FEFF 		bl	assert_failed
+ 225              	.L16:
+ 226 00b0 3B68     		ldr	r3, [r7]
+ 227 00b2 1B89     		ldrh	r3, [r3, #8]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 5
+
+
+ 228 00b4 002B     		cmp	r3, #0
+ 229 00b6 0DD0     		beq	.L17
+ 230 00b8 3B68     		ldr	r3, [r7]
+ 231 00ba 1B89     		ldrh	r3, [r3, #8]
+ 232 00bc B3F5806F 		cmp	r3, #1024
+ 233 00c0 08D0     		beq	.L17
+ 234 00c2 3B68     		ldr	r3, [r7]
+ 235 00c4 1B89     		ldrh	r3, [r3, #8]
+ 236 00c6 B3F5C06F 		cmp	r3, #1536
+ 237 00ca 03D0     		beq	.L17
+ 238 00cc BB21     		movs	r1, #187
+ 239 00ce 6D48     		ldr	r0, .L28+20
+ 240 00d0 FFF7FEFF 		bl	assert_failed
+ 241              	.L17:
+ 242 00d4 3B68     		ldr	r3, [r7]
+ 243 00d6 5B89     		ldrh	r3, [r3, #10]
+ 244 00d8 1A46     		mov	r2, r3
+ 245 00da 4FF6F373 		movw	r3, #65523
+ 246 00de 1340     		ands	r3, r3, r2
+ 247 00e0 002B     		cmp	r3, #0
+ 248 00e2 03D1     		bne	.L18
+ 249 00e4 3B68     		ldr	r3, [r7]
+ 250 00e6 5B89     		ldrh	r3, [r3, #10]
+ 251 00e8 002B     		cmp	r3, #0
+ 252 00ea 03D1     		bne	.L19
+ 253              	.L18:
+ 254 00ec BC21     		movs	r1, #188
+ 255 00ee 6548     		ldr	r0, .L28+20
+ 256 00f0 FFF7FEFF 		bl	assert_failed
+ 257              	.L19:
+ 258 00f4 3B68     		ldr	r3, [r7]
+ 259 00f6 9B89     		ldrh	r3, [r3, #12]
+ 260 00f8 002B     		cmp	r3, #0
+ 261 00fa 12D0     		beq	.L20
+ 262 00fc 3B68     		ldr	r3, [r7]
+ 263 00fe 9B89     		ldrh	r3, [r3, #12]
+ 264 0100 B3F5807F 		cmp	r3, #256
+ 265 0104 0DD0     		beq	.L20
+ 266 0106 3B68     		ldr	r3, [r7]
+ 267 0108 9B89     		ldrh	r3, [r3, #12]
+ 268 010a B3F5007F 		cmp	r3, #512
+ 269 010e 08D0     		beq	.L20
+ 270 0110 3B68     		ldr	r3, [r7]
+ 271 0112 9B89     		ldrh	r3, [r3, #12]
+ 272 0114 B3F5407F 		cmp	r3, #768
+ 273 0118 03D0     		beq	.L20
+ 274 011a BD21     		movs	r1, #189
+ 275 011c 5948     		ldr	r0, .L28+20
+ 276 011e FFF7FEFF 		bl	assert_failed
+ 277              	.L20:
+ 278 0122 3B68     		ldr	r3, [r7]
+ 279 0124 9B89     		ldrh	r3, [r3, #12]
+ 280 0126 002B     		cmp	r3, #0
+ 281 0128 0FD0     		beq	.L21
+ 282 012a 7B68     		ldr	r3, [r7, #4]
+ 283 012c 504A     		ldr	r2, .L28
+ 284 012e 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 6
+
+
+ 285 0130 0BD0     		beq	.L21
+ 286 0132 7B68     		ldr	r3, [r7, #4]
+ 287 0134 4F4A     		ldr	r2, .L28+4
+ 288 0136 9342     		cmp	r3, r2
+ 289 0138 07D0     		beq	.L21
+ 290 013a 7B68     		ldr	r3, [r7, #4]
+ 291 013c 4E4A     		ldr	r2, .L28+8
+ 292 013e 9342     		cmp	r3, r2
+ 293 0140 03D0     		beq	.L21
+ 294 0142 C121     		movs	r1, #193
+ 295 0144 4F48     		ldr	r0, .L28+20
+ 296 0146 FFF7FEFF 		bl	assert_failed
+ 297              	.L21:
+ 298 014a 7B68     		ldr	r3, [r7, #4]
+ 299 014c FB61     		str	r3, [r7, #28]
+ 300 014e 7B68     		ldr	r3, [r7, #4]
+ 301 0150 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 302 0152 9BB2     		uxth	r3, r3
+ 303 0154 FB62     		str	r3, [r7, #44]
+ 304 0156 FA6A     		ldr	r2, [r7, #44]
+ 305 0158 4CF6FF73 		movw	r3, #53247
+ 306 015c 1340     		ands	r3, r3, r2
+ 307 015e FB62     		str	r3, [r7, #44]
+ 308 0160 3B68     		ldr	r3, [r7]
+ 309 0162 DB88     		ldrh	r3, [r3, #6]
+ 310 0164 1A46     		mov	r2, r3
+ 311 0166 FB6A     		ldr	r3, [r7, #44]
+ 312 0168 1343     		orrs	r3, r3, r2
+ 313 016a FB62     		str	r3, [r7, #44]
+ 314 016c FB6A     		ldr	r3, [r7, #44]
+ 315 016e 9AB2     		uxth	r2, r3
+ 316 0170 7B68     		ldr	r3, [r7, #4]
+ 317 0172 1A82     		strh	r2, [r3, #16]	@ movhi
+ 318 0174 7B68     		ldr	r3, [r7, #4]
+ 319 0176 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 320 0178 9BB2     		uxth	r3, r3
+ 321 017a FB62     		str	r3, [r7, #44]
+ 322 017c FA6A     		ldr	r2, [r7, #44]
+ 323 017e 4EF6F313 		movw	r3, #59891
+ 324 0182 1340     		ands	r3, r3, r2
+ 325 0184 FB62     		str	r3, [r7, #44]
+ 326 0186 3B68     		ldr	r3, [r7]
+ 327 0188 9A88     		ldrh	r2, [r3, #4]
+ 328 018a 3B68     		ldr	r3, [r7]
+ 329 018c 1B89     		ldrh	r3, [r3, #8]
+ 330 018e 1343     		orrs	r3, r3, r2
+ 331 0190 9AB2     		uxth	r2, r3
+ 332 0192 3B68     		ldr	r3, [r7]
+ 333 0194 5B89     		ldrh	r3, [r3, #10]
+ 334 0196 1343     		orrs	r3, r3, r2
+ 335 0198 9BB2     		uxth	r3, r3
+ 336 019a 1A46     		mov	r2, r3
+ 337 019c FB6A     		ldr	r3, [r7, #44]
+ 338 019e 1343     		orrs	r3, r3, r2
+ 339 01a0 FB62     		str	r3, [r7, #44]
+ 340 01a2 FB6A     		ldr	r3, [r7, #44]
+ 341 01a4 9AB2     		uxth	r2, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 7
+
+
+ 342 01a6 7B68     		ldr	r3, [r7, #4]
+ 343 01a8 9A81     		strh	r2, [r3, #12]	@ movhi
+ 344 01aa 7B68     		ldr	r3, [r7, #4]
+ 345 01ac 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 346 01ae 9BB2     		uxth	r3, r3
+ 347 01b0 FB62     		str	r3, [r7, #44]
+ 348 01b2 FA6A     		ldr	r2, [r7, #44]
+ 349 01b4 4FF6FF43 		movw	r3, #64767
+ 350 01b8 1340     		ands	r3, r3, r2
+ 351 01ba FB62     		str	r3, [r7, #44]
+ 352 01bc 3B68     		ldr	r3, [r7]
+ 353 01be 9B89     		ldrh	r3, [r3, #12]
+ 354 01c0 1A46     		mov	r2, r3
+ 355 01c2 FB6A     		ldr	r3, [r7, #44]
+ 356 01c4 1343     		orrs	r3, r3, r2
+ 357 01c6 FB62     		str	r3, [r7, #44]
+ 358 01c8 FB6A     		ldr	r3, [r7, #44]
+ 359 01ca 9AB2     		uxth	r2, r3
+ 360 01cc 7B68     		ldr	r3, [r7, #4]
+ 361 01ce 9A82     		strh	r2, [r3, #20]	@ movhi
+ 362 01d0 07F10803 		add	r3, r7, #8
+ 363 01d4 1846     		mov	r0, r3
+ 364 01d6 FFF7FEFF 		bl	RCC_GetClocksFreq
+ 365 01da FB69     		ldr	r3, [r7, #28]
+ 366 01dc 244A     		ldr	r2, .L28
+ 367 01de 9342     		cmp	r3, r2
+ 368 01e0 02D1     		bne	.L22
+ 369 01e2 7B69     		ldr	r3, [r7, #20]
+ 370 01e4 BB62     		str	r3, [r7, #40]
+ 371 01e6 01E0     		b	.L23
+ 372              	.L22:
+ 373 01e8 3B69     		ldr	r3, [r7, #16]
+ 374 01ea BB62     		str	r3, [r7, #40]
+ 375              	.L23:
+ 376 01ec 7B68     		ldr	r3, [r7, #4]
+ 377 01ee 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 378 01f0 9BB2     		uxth	r3, r3
+ 379 01f2 1BB2     		sxth	r3, r3
+ 380 01f4 002B     		cmp	r3, #0
+ 381 01f6 0CDA     		bge	.L24
+ 382 01f8 BA6A     		ldr	r2, [r7, #40]
+ 383 01fa 1346     		mov	r3, r2
+ 384 01fc 9B00     		lsls	r3, r3, #2
+ 385 01fe 1344     		add	r3, r3, r2
+ 386 0200 9A00     		lsls	r2, r3, #2
+ 387 0202 1A44     		add	r2, r2, r3
+ 388 0204 3B68     		ldr	r3, [r7]
+ 389 0206 1B68     		ldr	r3, [r3]
+ 390 0208 5B00     		lsls	r3, r3, #1
+ 391 020a B2FBF3F3 		udiv	r3, r2, r3
+ 392 020e 7B62     		str	r3, [r7, #36]
+ 393 0210 0BE0     		b	.L25
+ 394              	.L24:
+ 395 0212 BA6A     		ldr	r2, [r7, #40]
+ 396 0214 1346     		mov	r3, r2
+ 397 0216 9B00     		lsls	r3, r3, #2
+ 398 0218 1344     		add	r3, r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 8
+
+
+ 399 021a 9A00     		lsls	r2, r3, #2
+ 400 021c 1A44     		add	r2, r2, r3
+ 401 021e 3B68     		ldr	r3, [r7]
+ 402 0220 1B68     		ldr	r3, [r3]
+ 403 0222 9B00     		lsls	r3, r3, #2
+ 404 0224 B2FBF3F3 		udiv	r3, r2, r3
+ 405 0228 7B62     		str	r3, [r7, #36]
+ 406              	.L25:
+ 407 022a 7B6A     		ldr	r3, [r7, #36]
+ 408 022c 174A     		ldr	r2, .L28+28
+ 409 022e A2FB0323 		umull	r2, r3, r2, r3
+ 410 0232 5B09     		lsrs	r3, r3, #5
+ 411 0234 1B01     		lsls	r3, r3, #4
+ 412 0236 FB62     		str	r3, [r7, #44]
+ 413 0238 FB6A     		ldr	r3, [r7, #44]
+ 414 023a 1B09     		lsrs	r3, r3, #4
+ 415 023c 6422     		movs	r2, #100
+ 416 023e 02FB03F3 		mul	r3, r2, r3
+ 417 0242 7A6A     		ldr	r2, [r7, #36]
+ 418 0244 D31A     		subs	r3, r2, r3
+ 419 0246 3B62     		str	r3, [r7, #32]
+ 420 0248 7B68     		ldr	r3, [r7, #4]
+ 421 024a 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 422 024c 9BB2     		uxth	r3, r3
+ 423 024e 1BB2     		sxth	r3, r3
+ 424 0250 002B     		cmp	r3, #0
+ 425 0252 1DDA     		bge	.L26
+ 426 0254 3B6A     		ldr	r3, [r7, #32]
+ 427 0256 DB00     		lsls	r3, r3, #3
+ 428 0258 3233     		adds	r3, r3, #50
+ 429 025a 0C4A     		ldr	r2, .L28+28
+ 430 025c A2FB0323 		umull	r2, r3, r2, r3
+ 431 0260 5B09     		lsrs	r3, r3, #5
+ 432 0262 03F00703 		and	r3, r3, #7
+ 433 0266 FA6A     		ldr	r2, [r7, #44]
+ 434 0268 1343     		orrs	r3, r3, r2
+ 435 026a FB62     		str	r3, [r7, #44]
+ 436 026c 1CE0     		b	.L27
+ 437              	.L29:
+ 438 026e 00BF     		.align	2
+ 439              	.L28:
+ 440 0270 00380140 		.word	1073821696
+ 441 0274 00440040 		.word	1073759232
+ 442 0278 00480040 		.word	1073760256
+ 443 027c 004C0040 		.word	1073761280
+ 444 0280 00500040 		.word	1073762304
+ 445 0284 00000000 		.word	.LC0
+ 446 0288 20AA4400 		.word	4500000
+ 447 028c 1F85EB51 		.word	1374389535
+ 448              	.L26:
+ 449 0290 3B6A     		ldr	r3, [r7, #32]
+ 450 0292 1B01     		lsls	r3, r3, #4
+ 451 0294 3233     		adds	r3, r3, #50
+ 452 0296 084A     		ldr	r2, .L30
+ 453 0298 A2FB0323 		umull	r2, r3, r2, r3
+ 454 029c 5B09     		lsrs	r3, r3, #5
+ 455 029e 03F00F03 		and	r3, r3, #15
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 9
+
+
+ 456 02a2 FA6A     		ldr	r2, [r7, #44]
+ 457 02a4 1343     		orrs	r3, r3, r2
+ 458 02a6 FB62     		str	r3, [r7, #44]
+ 459              	.L27:
+ 460 02a8 FB6A     		ldr	r3, [r7, #44]
+ 461 02aa 9AB2     		uxth	r2, r3
+ 462 02ac 7B68     		ldr	r3, [r7, #4]
+ 463 02ae 1A81     		strh	r2, [r3, #8]	@ movhi
+ 464 02b0 00BF     		nop
+ 465 02b2 3037     		adds	r7, r7, #48
+ 466 02b4 BD46     		mov	sp, r7
+ 467              		@ sp needed
+ 468 02b6 80BD     		pop	{r7, pc}
+ 469              	.L31:
+ 470              		.align	2
+ 471              	.L30:
+ 472 02b8 1F85EB51 		.word	1374389535
+ 474              		.section	.text.USART_StructInit,"ax",%progbits
+ 475              		.align	1
+ 476              		.global	USART_StructInit
+ 477              		.syntax unified
+ 478              		.thumb
+ 479              		.thumb_func
+ 481              	USART_StructInit:
+ 482              		@ args = 0, pretend = 0, frame = 8
+ 483              		@ frame_needed = 1, uses_anonymous_args = 0
+ 484              		@ link register save eliminated.
+ 485 0000 80B4     		push	{r7}
+ 486 0002 83B0     		sub	sp, sp, #12
+ 487 0004 00AF     		add	r7, sp, #0
+ 488 0006 7860     		str	r0, [r7, #4]
+ 489 0008 7B68     		ldr	r3, [r7, #4]
+ 490 000a 4FF41652 		mov	r2, #9600
+ 491 000e 1A60     		str	r2, [r3]
+ 492 0010 7B68     		ldr	r3, [r7, #4]
+ 493 0012 0022     		movs	r2, #0
+ 494 0014 9A80     		strh	r2, [r3, #4]	@ movhi
+ 495 0016 7B68     		ldr	r3, [r7, #4]
+ 496 0018 0022     		movs	r2, #0
+ 497 001a DA80     		strh	r2, [r3, #6]	@ movhi
+ 498 001c 7B68     		ldr	r3, [r7, #4]
+ 499 001e 0022     		movs	r2, #0
+ 500 0020 1A81     		strh	r2, [r3, #8]	@ movhi
+ 501 0022 7B68     		ldr	r3, [r7, #4]
+ 502 0024 0C22     		movs	r2, #12
+ 503 0026 5A81     		strh	r2, [r3, #10]	@ movhi
+ 504 0028 7B68     		ldr	r3, [r7, #4]
+ 505 002a 0022     		movs	r2, #0
+ 506 002c 9A81     		strh	r2, [r3, #12]	@ movhi
+ 507 002e 00BF     		nop
+ 508 0030 0C37     		adds	r7, r7, #12
+ 509 0032 BD46     		mov	sp, r7
+ 510              		@ sp needed
+ 511 0034 80BC     		pop	{r7}
+ 512 0036 7047     		bx	lr
+ 514              		.section	.text.USART_ClockInit,"ax",%progbits
+ 515              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 10
+
+
+ 516              		.global	USART_ClockInit
+ 517              		.syntax unified
+ 518              		.thumb
+ 519              		.thumb_func
+ 521              	USART_ClockInit:
+ 522              		@ args = 0, pretend = 0, frame = 16
+ 523              		@ frame_needed = 1, uses_anonymous_args = 0
+ 524 0000 80B5     		push	{r7, lr}
+ 525 0002 84B0     		sub	sp, sp, #16
+ 526 0004 00AF     		add	r7, sp, #0
+ 527 0006 7860     		str	r0, [r7, #4]
+ 528 0008 3960     		str	r1, [r7]
+ 529 000a 0023     		movs	r3, #0
+ 530 000c FB60     		str	r3, [r7, #12]
+ 531 000e 7B68     		ldr	r3, [r7, #4]
+ 532 0010 354A     		ldr	r2, .L39
+ 533 0012 9342     		cmp	r3, r2
+ 534 0014 0CD0     		beq	.L34
+ 535 0016 7B68     		ldr	r3, [r7, #4]
+ 536 0018 344A     		ldr	r2, .L39+4
+ 537 001a 9342     		cmp	r3, r2
+ 538 001c 08D0     		beq	.L34
+ 539 001e 7B68     		ldr	r3, [r7, #4]
+ 540 0020 334A     		ldr	r2, .L39+8
+ 541 0022 9342     		cmp	r3, r2
+ 542 0024 04D0     		beq	.L34
+ 543 0026 40F23111 		movw	r1, #305
+ 544 002a 3248     		ldr	r0, .L39+12
+ 545 002c FFF7FEFF 		bl	assert_failed
+ 546              	.L34:
+ 547 0030 3B68     		ldr	r3, [r7]
+ 548 0032 1B88     		ldrh	r3, [r3]
+ 549 0034 002B     		cmp	r3, #0
+ 550 0036 09D0     		beq	.L35
+ 551 0038 3B68     		ldr	r3, [r7]
+ 552 003a 1B88     		ldrh	r3, [r3]
+ 553 003c B3F5006F 		cmp	r3, #2048
+ 554 0040 04D0     		beq	.L35
+ 555 0042 4FF49971 		mov	r1, #306
+ 556 0046 2B48     		ldr	r0, .L39+12
+ 557 0048 FFF7FEFF 		bl	assert_failed
+ 558              	.L35:
+ 559 004c 3B68     		ldr	r3, [r7]
+ 560 004e 5B88     		ldrh	r3, [r3, #2]
+ 561 0050 002B     		cmp	r3, #0
+ 562 0052 09D0     		beq	.L36
+ 563 0054 3B68     		ldr	r3, [r7]
+ 564 0056 5B88     		ldrh	r3, [r3, #2]
+ 565 0058 B3F5806F 		cmp	r3, #1024
+ 566 005c 04D0     		beq	.L36
+ 567 005e 40F23311 		movw	r1, #307
+ 568 0062 2448     		ldr	r0, .L39+12
+ 569 0064 FFF7FEFF 		bl	assert_failed
+ 570              	.L36:
+ 571 0068 3B68     		ldr	r3, [r7]
+ 572 006a 9B88     		ldrh	r3, [r3, #4]
+ 573 006c 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 11
+
+
+ 574 006e 09D0     		beq	.L37
+ 575 0070 3B68     		ldr	r3, [r7]
+ 576 0072 9B88     		ldrh	r3, [r3, #4]
+ 577 0074 B3F5007F 		cmp	r3, #512
+ 578 0078 04D0     		beq	.L37
+ 579 007a 4FF49A71 		mov	r1, #308
+ 580 007e 1D48     		ldr	r0, .L39+12
+ 581 0080 FFF7FEFF 		bl	assert_failed
+ 582              	.L37:
+ 583 0084 3B68     		ldr	r3, [r7]
+ 584 0086 DB88     		ldrh	r3, [r3, #6]
+ 585 0088 002B     		cmp	r3, #0
+ 586 008a 09D0     		beq	.L38
+ 587 008c 3B68     		ldr	r3, [r7]
+ 588 008e DB88     		ldrh	r3, [r3, #6]
+ 589 0090 B3F5807F 		cmp	r3, #256
+ 590 0094 04D0     		beq	.L38
+ 591 0096 40F23511 		movw	r1, #309
+ 592 009a 1648     		ldr	r0, .L39+12
+ 593 009c FFF7FEFF 		bl	assert_failed
+ 594              	.L38:
+ 595 00a0 7B68     		ldr	r3, [r7, #4]
+ 596 00a2 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 597 00a4 9BB2     		uxth	r3, r3
+ 598 00a6 FB60     		str	r3, [r7, #12]
+ 599 00a8 FA68     		ldr	r2, [r7, #12]
+ 600 00aa 4FF2FF03 		movw	r3, #61695
+ 601 00ae 1340     		ands	r3, r3, r2
+ 602 00b0 FB60     		str	r3, [r7, #12]
+ 603 00b2 3B68     		ldr	r3, [r7]
+ 604 00b4 1A88     		ldrh	r2, [r3]
+ 605 00b6 3B68     		ldr	r3, [r7]
+ 606 00b8 5B88     		ldrh	r3, [r3, #2]
+ 607 00ba 1343     		orrs	r3, r3, r2
+ 608 00bc 9AB2     		uxth	r2, r3
+ 609 00be 3B68     		ldr	r3, [r7]
+ 610 00c0 9B88     		ldrh	r3, [r3, #4]
+ 611 00c2 1343     		orrs	r3, r3, r2
+ 612 00c4 9AB2     		uxth	r2, r3
+ 613 00c6 3B68     		ldr	r3, [r7]
+ 614 00c8 DB88     		ldrh	r3, [r3, #6]
+ 615 00ca 1343     		orrs	r3, r3, r2
+ 616 00cc 9BB2     		uxth	r3, r3
+ 617 00ce 1A46     		mov	r2, r3
+ 618 00d0 FB68     		ldr	r3, [r7, #12]
+ 619 00d2 1343     		orrs	r3, r3, r2
+ 620 00d4 FB60     		str	r3, [r7, #12]
+ 621 00d6 FB68     		ldr	r3, [r7, #12]
+ 622 00d8 9AB2     		uxth	r2, r3
+ 623 00da 7B68     		ldr	r3, [r7, #4]
+ 624 00dc 1A82     		strh	r2, [r3, #16]	@ movhi
+ 625 00de 00BF     		nop
+ 626 00e0 1037     		adds	r7, r7, #16
+ 627 00e2 BD46     		mov	sp, r7
+ 628              		@ sp needed
+ 629 00e4 80BD     		pop	{r7, pc}
+ 630              	.L40:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 12
+
+
+ 631 00e6 00BF     		.align	2
+ 632              	.L39:
+ 633 00e8 00380140 		.word	1073821696
+ 634 00ec 00440040 		.word	1073759232
+ 635 00f0 00480040 		.word	1073760256
+ 636 00f4 00000000 		.word	.LC0
+ 638              		.section	.text.USART_ClockStructInit,"ax",%progbits
+ 639              		.align	1
+ 640              		.global	USART_ClockStructInit
+ 641              		.syntax unified
+ 642              		.thumb
+ 643              		.thumb_func
+ 645              	USART_ClockStructInit:
+ 646              		@ args = 0, pretend = 0, frame = 8
+ 647              		@ frame_needed = 1, uses_anonymous_args = 0
+ 648              		@ link register save eliminated.
+ 649 0000 80B4     		push	{r7}
+ 650 0002 83B0     		sub	sp, sp, #12
+ 651 0004 00AF     		add	r7, sp, #0
+ 652 0006 7860     		str	r0, [r7, #4]
+ 653 0008 7B68     		ldr	r3, [r7, #4]
+ 654 000a 0022     		movs	r2, #0
+ 655 000c 1A80     		strh	r2, [r3]	@ movhi
+ 656 000e 7B68     		ldr	r3, [r7, #4]
+ 657 0010 0022     		movs	r2, #0
+ 658 0012 5A80     		strh	r2, [r3, #2]	@ movhi
+ 659 0014 7B68     		ldr	r3, [r7, #4]
+ 660 0016 0022     		movs	r2, #0
+ 661 0018 9A80     		strh	r2, [r3, #4]	@ movhi
+ 662 001a 7B68     		ldr	r3, [r7, #4]
+ 663 001c 0022     		movs	r2, #0
+ 664 001e DA80     		strh	r2, [r3, #6]	@ movhi
+ 665 0020 00BF     		nop
+ 666 0022 0C37     		adds	r7, r7, #12
+ 667 0024 BD46     		mov	sp, r7
+ 668              		@ sp needed
+ 669 0026 80BC     		pop	{r7}
+ 670 0028 7047     		bx	lr
+ 672              		.section	.text.USART_Cmd,"ax",%progbits
+ 673              		.align	1
+ 674              		.global	USART_Cmd
+ 675              		.syntax unified
+ 676              		.thumb
+ 677              		.thumb_func
+ 679              	USART_Cmd:
+ 680              		@ args = 0, pretend = 0, frame = 8
+ 681              		@ frame_needed = 1, uses_anonymous_args = 0
+ 682 0000 80B5     		push	{r7, lr}
+ 683 0002 82B0     		sub	sp, sp, #8
+ 684 0004 00AF     		add	r7, sp, #0
+ 685 0006 7860     		str	r0, [r7, #4]
+ 686 0008 0B46     		mov	r3, r1
+ 687 000a FB70     		strb	r3, [r7, #3]
+ 688 000c 7B68     		ldr	r3, [r7, #4]
+ 689 000e 1D4A     		ldr	r2, .L48
+ 690 0010 9342     		cmp	r3, r2
+ 691 0012 14D0     		beq	.L43
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 13
+
+
+ 692 0014 7B68     		ldr	r3, [r7, #4]
+ 693 0016 1C4A     		ldr	r2, .L48+4
+ 694 0018 9342     		cmp	r3, r2
+ 695 001a 10D0     		beq	.L43
+ 696 001c 7B68     		ldr	r3, [r7, #4]
+ 697 001e 1B4A     		ldr	r2, .L48+8
+ 698 0020 9342     		cmp	r3, r2
+ 699 0022 0CD0     		beq	.L43
+ 700 0024 7B68     		ldr	r3, [r7, #4]
+ 701 0026 1A4A     		ldr	r2, .L48+12
+ 702 0028 9342     		cmp	r3, r2
+ 703 002a 08D0     		beq	.L43
+ 704 002c 7B68     		ldr	r3, [r7, #4]
+ 705 002e 194A     		ldr	r2, .L48+16
+ 706 0030 9342     		cmp	r3, r2
+ 707 0032 04D0     		beq	.L43
+ 708 0034 40F26111 		movw	r1, #353
+ 709 0038 1748     		ldr	r0, .L48+20
+ 710 003a FFF7FEFF 		bl	assert_failed
+ 711              	.L43:
+ 712 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 713 0040 002B     		cmp	r3, #0
+ 714 0042 07D0     		beq	.L44
+ 715 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 716 0046 012B     		cmp	r3, #1
+ 717 0048 04D0     		beq	.L44
+ 718 004a 4FF4B171 		mov	r1, #354
+ 719 004e 1248     		ldr	r0, .L48+20
+ 720 0050 FFF7FEFF 		bl	assert_failed
+ 721              	.L44:
+ 722 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 723 0056 002B     		cmp	r3, #0
+ 724 0058 08D0     		beq	.L45
+ 725 005a 7B68     		ldr	r3, [r7, #4]
+ 726 005c 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 727 005e 9BB2     		uxth	r3, r3
+ 728 0060 43F40053 		orr	r3, r3, #8192
+ 729 0064 9AB2     		uxth	r2, r3
+ 730 0066 7B68     		ldr	r3, [r7, #4]
+ 731 0068 9A81     		strh	r2, [r3, #12]	@ movhi
+ 732 006a 07E0     		b	.L47
+ 733              	.L45:
+ 734 006c 7B68     		ldr	r3, [r7, #4]
+ 735 006e 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 736 0070 9BB2     		uxth	r3, r3
+ 737 0072 23F40053 		bic	r3, r3, #8192
+ 738 0076 9AB2     		uxth	r2, r3
+ 739 0078 7B68     		ldr	r3, [r7, #4]
+ 740 007a 9A81     		strh	r2, [r3, #12]	@ movhi
+ 741              	.L47:
+ 742 007c 00BF     		nop
+ 743 007e 0837     		adds	r7, r7, #8
+ 744 0080 BD46     		mov	sp, r7
+ 745              		@ sp needed
+ 746 0082 80BD     		pop	{r7, pc}
+ 747              	.L49:
+ 748              		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 14
+
+
+ 749              	.L48:
+ 750 0084 00380140 		.word	1073821696
+ 751 0088 00440040 		.word	1073759232
+ 752 008c 00480040 		.word	1073760256
+ 753 0090 004C0040 		.word	1073761280
+ 754 0094 00500040 		.word	1073762304
+ 755 0098 00000000 		.word	.LC0
+ 757              		.section	.text.USART_ITConfig,"ax",%progbits
+ 758              		.align	1
+ 759              		.global	USART_ITConfig
+ 760              		.syntax unified
+ 761              		.thumb
+ 762              		.thumb_func
+ 764              	USART_ITConfig:
+ 765              		@ args = 0, pretend = 0, frame = 24
+ 766              		@ frame_needed = 1, uses_anonymous_args = 0
+ 767 0000 80B5     		push	{r7, lr}
+ 768 0002 86B0     		sub	sp, sp, #24
+ 769 0004 00AF     		add	r7, sp, #0
+ 770 0006 7860     		str	r0, [r7, #4]
+ 771 0008 0B46     		mov	r3, r1
+ 772 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 773 000c 1346     		mov	r3, r2
+ 774 000e 7B70     		strb	r3, [r7, #1]
+ 775 0010 0023     		movs	r3, #0
+ 776 0012 3B61     		str	r3, [r7, #16]
+ 777 0014 0023     		movs	r3, #0
+ 778 0016 FB60     		str	r3, [r7, #12]
+ 779 0018 0023     		movs	r3, #0
+ 780 001a BB60     		str	r3, [r7, #8]
+ 781 001c 0023     		movs	r3, #0
+ 782 001e 7B61     		str	r3, [r7, #20]
+ 783 0020 7B68     		ldr	r3, [r7, #4]
+ 784 0022 4C4A     		ldr	r2, .L61
+ 785 0024 9342     		cmp	r3, r2
+ 786 0026 14D0     		beq	.L51
+ 787 0028 7B68     		ldr	r3, [r7, #4]
+ 788 002a 4B4A     		ldr	r2, .L61+4
+ 789 002c 9342     		cmp	r3, r2
+ 790 002e 10D0     		beq	.L51
+ 791 0030 7B68     		ldr	r3, [r7, #4]
+ 792 0032 4A4A     		ldr	r2, .L61+8
+ 793 0034 9342     		cmp	r3, r2
+ 794 0036 0CD0     		beq	.L51
+ 795 0038 7B68     		ldr	r3, [r7, #4]
+ 796 003a 494A     		ldr	r2, .L61+12
+ 797 003c 9342     		cmp	r3, r2
+ 798 003e 08D0     		beq	.L51
+ 799 0040 7B68     		ldr	r3, [r7, #4]
+ 800 0042 484A     		ldr	r2, .L61+16
+ 801 0044 9342     		cmp	r3, r2
+ 802 0046 04D0     		beq	.L51
+ 803 0048 4FF4C471 		mov	r1, #392
+ 804 004c 4648     		ldr	r0, .L61+20
+ 805 004e FFF7FEFF 		bl	assert_failed
+ 806              	.L51:
+ 807 0052 7B88     		ldrh	r3, [r7, #2]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 15
+
+
+ 808 0054 282B     		cmp	r3, #40
+ 809 0056 25D0     		beq	.L52
+ 810 0058 7B88     		ldrh	r3, [r7, #2]
+ 811 005a 40F22772 		movw	r2, #1831
+ 812 005e 9342     		cmp	r3, r2
+ 813 0060 20D0     		beq	.L52
+ 814 0062 7B88     		ldrh	r3, [r7, #2]
+ 815 0064 40F22662 		movw	r2, #1574
+ 816 0068 9342     		cmp	r3, r2
+ 817 006a 1BD0     		beq	.L52
+ 818 006c 7B88     		ldrh	r3, [r7, #2]
+ 819 006e 40F22552 		movw	r2, #1317
+ 820 0072 9342     		cmp	r3, r2
+ 821 0074 16D0     		beq	.L52
+ 822 0076 7B88     		ldrh	r3, [r7, #2]
+ 823 0078 40F22442 		movw	r2, #1060
+ 824 007c 9342     		cmp	r3, r2
+ 825 007e 11D0     		beq	.L52
+ 826 0080 7B88     		ldrh	r3, [r7, #2]
+ 827 0082 40F64602 		movw	r2, #2118
+ 828 0086 9342     		cmp	r3, r2
+ 829 0088 0CD0     		beq	.L52
+ 830 008a 7B88     		ldrh	r3, [r7, #2]
+ 831 008c 40F66A12 		movw	r2, #2410
+ 832 0090 9342     		cmp	r3, r2
+ 833 0092 07D0     		beq	.L52
+ 834 0094 7B88     		ldrh	r3, [r7, #2]
+ 835 0096 602B     		cmp	r3, #96
+ 836 0098 04D0     		beq	.L52
+ 837 009a 40F28911 		movw	r1, #393
+ 838 009e 3248     		ldr	r0, .L61+20
+ 839 00a0 FFF7FEFF 		bl	assert_failed
+ 840              	.L52:
+ 841 00a4 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 842 00a6 002B     		cmp	r3, #0
+ 843 00a8 07D0     		beq	.L53
+ 844 00aa 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 845 00ac 012B     		cmp	r3, #1
+ 846 00ae 04D0     		beq	.L53
+ 847 00b0 4FF4C571 		mov	r1, #394
+ 848 00b4 2C48     		ldr	r0, .L61+20
+ 849 00b6 FFF7FEFF 		bl	assert_failed
+ 850              	.L53:
+ 851 00ba 7B88     		ldrh	r3, [r7, #2]
+ 852 00bc 40F66A12 		movw	r2, #2410
+ 853 00c0 9342     		cmp	r3, r2
+ 854 00c2 10D1     		bne	.L54
+ 855 00c4 7B68     		ldr	r3, [r7, #4]
+ 856 00c6 234A     		ldr	r2, .L61
+ 857 00c8 9342     		cmp	r3, r2
+ 858 00ca 0CD0     		beq	.L54
+ 859 00cc 7B68     		ldr	r3, [r7, #4]
+ 860 00ce 224A     		ldr	r2, .L61+4
+ 861 00d0 9342     		cmp	r3, r2
+ 862 00d2 08D0     		beq	.L54
+ 863 00d4 7B68     		ldr	r3, [r7, #4]
+ 864 00d6 214A     		ldr	r2, .L61+8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 16
+
+
+ 865 00d8 9342     		cmp	r3, r2
+ 866 00da 04D0     		beq	.L54
+ 867 00dc 4FF4C771 		mov	r1, #398
+ 868 00e0 2148     		ldr	r0, .L61+20
+ 869 00e2 FFF7FEFF 		bl	assert_failed
+ 870              	.L54:
+ 871 00e6 7B68     		ldr	r3, [r7, #4]
+ 872 00e8 7B61     		str	r3, [r7, #20]
+ 873 00ea 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 874 00ec DBB2     		uxtb	r3, r3
+ 875 00ee 5B09     		lsrs	r3, r3, #5
+ 876 00f0 DBB2     		uxtb	r3, r3
+ 877 00f2 3B61     		str	r3, [r7, #16]
+ 878 00f4 7B88     		ldrh	r3, [r7, #2]
+ 879 00f6 03F01F03 		and	r3, r3, #31
+ 880 00fa FB60     		str	r3, [r7, #12]
+ 881 00fc 0122     		movs	r2, #1
+ 882 00fe FB68     		ldr	r3, [r7, #12]
+ 883 0100 02FA03F3 		lsl	r3, r2, r3
+ 884 0104 BB60     		str	r3, [r7, #8]
+ 885 0106 3B69     		ldr	r3, [r7, #16]
+ 886 0108 012B     		cmp	r3, #1
+ 887 010a 03D1     		bne	.L55
+ 888 010c 7B69     		ldr	r3, [r7, #20]
+ 889 010e 0C33     		adds	r3, r3, #12
+ 890 0110 7B61     		str	r3, [r7, #20]
+ 891 0112 09E0     		b	.L56
+ 892              	.L55:
+ 893 0114 3B69     		ldr	r3, [r7, #16]
+ 894 0116 022B     		cmp	r3, #2
+ 895 0118 03D1     		bne	.L57
+ 896 011a 7B69     		ldr	r3, [r7, #20]
+ 897 011c 1033     		adds	r3, r3, #16
+ 898 011e 7B61     		str	r3, [r7, #20]
+ 899 0120 02E0     		b	.L56
+ 900              	.L57:
+ 901 0122 7B69     		ldr	r3, [r7, #20]
+ 902 0124 1433     		adds	r3, r3, #20
+ 903 0126 7B61     		str	r3, [r7, #20]
+ 904              	.L56:
+ 905 0128 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 906 012a 002B     		cmp	r3, #0
+ 907 012c 06D0     		beq	.L58
+ 908 012e 7B69     		ldr	r3, [r7, #20]
+ 909 0130 1968     		ldr	r1, [r3]
+ 910 0132 7B69     		ldr	r3, [r7, #20]
+ 911 0134 BA68     		ldr	r2, [r7, #8]
+ 912 0136 0A43     		orrs	r2, r2, r1
+ 913 0138 1A60     		str	r2, [r3]
+ 914 013a 06E0     		b	.L60
+ 915              	.L58:
+ 916 013c 7B69     		ldr	r3, [r7, #20]
+ 917 013e 1968     		ldr	r1, [r3]
+ 918 0140 BB68     		ldr	r3, [r7, #8]
+ 919 0142 DA43     		mvns	r2, r3
+ 920 0144 7B69     		ldr	r3, [r7, #20]
+ 921 0146 0A40     		ands	r2, r2, r1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 17
+
+
+ 922 0148 1A60     		str	r2, [r3]
+ 923              	.L60:
+ 924 014a 00BF     		nop
+ 925 014c 1837     		adds	r7, r7, #24
+ 926 014e BD46     		mov	sp, r7
+ 927              		@ sp needed
+ 928 0150 80BD     		pop	{r7, pc}
+ 929              	.L62:
+ 930 0152 00BF     		.align	2
+ 931              	.L61:
+ 932 0154 00380140 		.word	1073821696
+ 933 0158 00440040 		.word	1073759232
+ 934 015c 00480040 		.word	1073760256
+ 935 0160 004C0040 		.word	1073761280
+ 936 0164 00500040 		.word	1073762304
+ 937 0168 00000000 		.word	.LC0
+ 939              		.section	.text.USART_DMACmd,"ax",%progbits
+ 940              		.align	1
+ 941              		.global	USART_DMACmd
+ 942              		.syntax unified
+ 943              		.thumb
+ 944              		.thumb_func
+ 946              	USART_DMACmd:
+ 947              		@ args = 0, pretend = 0, frame = 8
+ 948              		@ frame_needed = 1, uses_anonymous_args = 0
+ 949 0000 80B5     		push	{r7, lr}
+ 950 0002 82B0     		sub	sp, sp, #8
+ 951 0004 00AF     		add	r7, sp, #0
+ 952 0006 7860     		str	r0, [r7, #4]
+ 953 0008 0B46     		mov	r3, r1
+ 954 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 955 000c 1346     		mov	r3, r2
+ 956 000e 7B70     		strb	r3, [r7, #1]
+ 957 0010 7B68     		ldr	r3, [r7, #4]
+ 958 0012 254A     		ldr	r2, .L71
+ 959 0014 9342     		cmp	r3, r2
+ 960 0016 14D0     		beq	.L64
+ 961 0018 7B68     		ldr	r3, [r7, #4]
+ 962 001a 244A     		ldr	r2, .L71+4
+ 963 001c 9342     		cmp	r3, r2
+ 964 001e 10D0     		beq	.L64
+ 965 0020 7B68     		ldr	r3, [r7, #4]
+ 966 0022 234A     		ldr	r2, .L71+8
+ 967 0024 9342     		cmp	r3, r2
+ 968 0026 0CD0     		beq	.L64
+ 969 0028 7B68     		ldr	r3, [r7, #4]
+ 970 002a 224A     		ldr	r2, .L71+12
+ 971 002c 9342     		cmp	r3, r2
+ 972 002e 08D0     		beq	.L64
+ 973 0030 7B68     		ldr	r3, [r7, #4]
+ 974 0032 214A     		ldr	r2, .L71+16
+ 975 0034 9342     		cmp	r3, r2
+ 976 0036 04D0     		beq	.L64
+ 977 0038 4FF4E171 		mov	r1, #450
+ 978 003c 1F48     		ldr	r0, .L71+20
+ 979 003e FFF7FEFF 		bl	assert_failed
+ 980              	.L64:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 18
+
+
+ 981 0042 7A88     		ldrh	r2, [r7, #2]
+ 982 0044 4FF63F73 		movw	r3, #65343
+ 983 0048 1340     		ands	r3, r3, r2
+ 984 004a 002B     		cmp	r3, #0
+ 985 004c 02D1     		bne	.L65
+ 986 004e 7B88     		ldrh	r3, [r7, #2]
+ 987 0050 002B     		cmp	r3, #0
+ 988 0052 04D1     		bne	.L66
+ 989              	.L65:
+ 990 0054 40F2C311 		movw	r1, #451
+ 991 0058 1848     		ldr	r0, .L71+20
+ 992 005a FFF7FEFF 		bl	assert_failed
+ 993              	.L66:
+ 994 005e 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 995 0060 002B     		cmp	r3, #0
+ 996 0062 07D0     		beq	.L67
+ 997 0064 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 998 0066 012B     		cmp	r3, #1
+ 999 0068 04D0     		beq	.L67
+ 1000 006a 4FF4E271 		mov	r1, #452
+ 1001 006e 1348     		ldr	r0, .L71+20
+ 1002 0070 FFF7FEFF 		bl	assert_failed
+ 1003              	.L67:
+ 1004 0074 7B78     		ldrb	r3, [r7, #1]	@ zero_extendqisi2
+ 1005 0076 002B     		cmp	r3, #0
+ 1006 0078 08D0     		beq	.L68
+ 1007 007a 7B68     		ldr	r3, [r7, #4]
+ 1008 007c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1009 007e 9AB2     		uxth	r2, r3
+ 1010 0080 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1011 0082 1343     		orrs	r3, r3, r2
+ 1012 0084 9AB2     		uxth	r2, r3
+ 1013 0086 7B68     		ldr	r3, [r7, #4]
+ 1014 0088 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1015 008a 09E0     		b	.L70
+ 1016              	.L68:
+ 1017 008c 7B68     		ldr	r3, [r7, #4]
+ 1018 008e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1019 0090 9AB2     		uxth	r2, r3
+ 1020 0092 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1021 0094 DB43     		mvns	r3, r3
+ 1022 0096 9BB2     		uxth	r3, r3
+ 1023 0098 1340     		ands	r3, r3, r2
+ 1024 009a 9AB2     		uxth	r2, r3
+ 1025 009c 7B68     		ldr	r3, [r7, #4]
+ 1026 009e 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1027              	.L70:
+ 1028 00a0 00BF     		nop
+ 1029 00a2 0837     		adds	r7, r7, #8
+ 1030 00a4 BD46     		mov	sp, r7
+ 1031              		@ sp needed
+ 1032 00a6 80BD     		pop	{r7, pc}
+ 1033              	.L72:
+ 1034              		.align	2
+ 1035              	.L71:
+ 1036 00a8 00380140 		.word	1073821696
+ 1037 00ac 00440040 		.word	1073759232
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 19
+
+
+ 1038 00b0 00480040 		.word	1073760256
+ 1039 00b4 004C0040 		.word	1073761280
+ 1040 00b8 00500040 		.word	1073762304
+ 1041 00bc 00000000 		.word	.LC0
+ 1043              		.section	.text.USART_SetAddress,"ax",%progbits
+ 1044              		.align	1
+ 1045              		.global	USART_SetAddress
+ 1046              		.syntax unified
+ 1047              		.thumb
+ 1048              		.thumb_func
+ 1050              	USART_SetAddress:
+ 1051              		@ args = 0, pretend = 0, frame = 8
+ 1052              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1053 0000 80B5     		push	{r7, lr}
+ 1054 0002 82B0     		sub	sp, sp, #8
+ 1055 0004 00AF     		add	r7, sp, #0
+ 1056 0006 7860     		str	r0, [r7, #4]
+ 1057 0008 0B46     		mov	r3, r1
+ 1058 000a FB70     		strb	r3, [r7, #3]
+ 1059 000c 7B68     		ldr	r3, [r7, #4]
+ 1060 000e 1A4A     		ldr	r2, .L76
+ 1061 0010 9342     		cmp	r3, r2
+ 1062 0012 14D0     		beq	.L74
+ 1063 0014 7B68     		ldr	r3, [r7, #4]
+ 1064 0016 194A     		ldr	r2, .L76+4
+ 1065 0018 9342     		cmp	r3, r2
+ 1066 001a 10D0     		beq	.L74
+ 1067 001c 7B68     		ldr	r3, [r7, #4]
+ 1068 001e 184A     		ldr	r2, .L76+8
+ 1069 0020 9342     		cmp	r3, r2
+ 1070 0022 0CD0     		beq	.L74
+ 1071 0024 7B68     		ldr	r3, [r7, #4]
+ 1072 0026 174A     		ldr	r2, .L76+12
+ 1073 0028 9342     		cmp	r3, r2
+ 1074 002a 08D0     		beq	.L74
+ 1075 002c 7B68     		ldr	r3, [r7, #4]
+ 1076 002e 164A     		ldr	r2, .L76+16
+ 1077 0030 9342     		cmp	r3, r2
+ 1078 0032 04D0     		beq	.L74
+ 1079 0034 4FF4EF71 		mov	r1, #478
+ 1080 0038 1448     		ldr	r0, .L76+20
+ 1081 003a FFF7FEFF 		bl	assert_failed
+ 1082              	.L74:
+ 1083 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1084 0040 0F2B     		cmp	r3, #15
+ 1085 0042 04D9     		bls	.L75
+ 1086 0044 40F2DF11 		movw	r1, #479
+ 1087 0048 1048     		ldr	r0, .L76+20
+ 1088 004a FFF7FEFF 		bl	assert_failed
+ 1089              	.L75:
+ 1090 004e 7B68     		ldr	r3, [r7, #4]
+ 1091 0050 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1092 0052 9BB2     		uxth	r3, r3
+ 1093 0054 23F00F03 		bic	r3, r3, #15
+ 1094 0058 9AB2     		uxth	r2, r3
+ 1095 005a 7B68     		ldr	r3, [r7, #4]
+ 1096 005c 1A82     		strh	r2, [r3, #16]	@ movhi
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 20
+
+
+ 1097 005e 7B68     		ldr	r3, [r7, #4]
+ 1098 0060 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1099 0062 9AB2     		uxth	r2, r3
+ 1100 0064 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1101 0066 9BB2     		uxth	r3, r3
+ 1102 0068 1343     		orrs	r3, r3, r2
+ 1103 006a 9AB2     		uxth	r2, r3
+ 1104 006c 7B68     		ldr	r3, [r7, #4]
+ 1105 006e 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1106 0070 00BF     		nop
+ 1107 0072 0837     		adds	r7, r7, #8
+ 1108 0074 BD46     		mov	sp, r7
+ 1109              		@ sp needed
+ 1110 0076 80BD     		pop	{r7, pc}
+ 1111              	.L77:
+ 1112              		.align	2
+ 1113              	.L76:
+ 1114 0078 00380140 		.word	1073821696
+ 1115 007c 00440040 		.word	1073759232
+ 1116 0080 00480040 		.word	1073760256
+ 1117 0084 004C0040 		.word	1073761280
+ 1118 0088 00500040 		.word	1073762304
+ 1119 008c 00000000 		.word	.LC0
+ 1121              		.section	.text.USART_WakeUpConfig,"ax",%progbits
+ 1122              		.align	1
+ 1123              		.global	USART_WakeUpConfig
+ 1124              		.syntax unified
+ 1125              		.thumb
+ 1126              		.thumb_func
+ 1128              	USART_WakeUpConfig:
+ 1129              		@ args = 0, pretend = 0, frame = 8
+ 1130              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1131 0000 80B5     		push	{r7, lr}
+ 1132 0002 82B0     		sub	sp, sp, #8
+ 1133 0004 00AF     		add	r7, sp, #0
+ 1134 0006 7860     		str	r0, [r7, #4]
+ 1135 0008 0B46     		mov	r3, r1
+ 1136 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1137 000c 7B68     		ldr	r3, [r7, #4]
+ 1138 000e 1C4A     		ldr	r2, .L81
+ 1139 0010 9342     		cmp	r3, r2
+ 1140 0012 14D0     		beq	.L79
+ 1141 0014 7B68     		ldr	r3, [r7, #4]
+ 1142 0016 1B4A     		ldr	r2, .L81+4
+ 1143 0018 9342     		cmp	r3, r2
+ 1144 001a 10D0     		beq	.L79
+ 1145 001c 7B68     		ldr	r3, [r7, #4]
+ 1146 001e 1A4A     		ldr	r2, .L81+8
+ 1147 0020 9342     		cmp	r3, r2
+ 1148 0022 0CD0     		beq	.L79
+ 1149 0024 7B68     		ldr	r3, [r7, #4]
+ 1150 0026 194A     		ldr	r2, .L81+12
+ 1151 0028 9342     		cmp	r3, r2
+ 1152 002a 08D0     		beq	.L79
+ 1153 002c 7B68     		ldr	r3, [r7, #4]
+ 1154 002e 184A     		ldr	r2, .L81+16
+ 1155 0030 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 21
+
+
+ 1156 0032 04D0     		beq	.L79
+ 1157 0034 40F2F511 		movw	r1, #501
+ 1158 0038 1648     		ldr	r0, .L81+20
+ 1159 003a FFF7FEFF 		bl	assert_failed
+ 1160              	.L79:
+ 1161 003e 7B88     		ldrh	r3, [r7, #2]
+ 1162 0040 002B     		cmp	r3, #0
+ 1163 0042 08D0     		beq	.L80
+ 1164 0044 7B88     		ldrh	r3, [r7, #2]
+ 1165 0046 B3F5006F 		cmp	r3, #2048
+ 1166 004a 04D0     		beq	.L80
+ 1167 004c 4FF4FB71 		mov	r1, #502
+ 1168 0050 1048     		ldr	r0, .L81+20
+ 1169 0052 FFF7FEFF 		bl	assert_failed
+ 1170              	.L80:
+ 1171 0056 7B68     		ldr	r3, [r7, #4]
+ 1172 0058 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 1173 005a 9BB2     		uxth	r3, r3
+ 1174 005c 23F40063 		bic	r3, r3, #2048
+ 1175 0060 9AB2     		uxth	r2, r3
+ 1176 0062 7B68     		ldr	r3, [r7, #4]
+ 1177 0064 9A81     		strh	r2, [r3, #12]	@ movhi
+ 1178 0066 7B68     		ldr	r3, [r7, #4]
+ 1179 0068 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 1180 006a 9AB2     		uxth	r2, r3
+ 1181 006c 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1182 006e 1343     		orrs	r3, r3, r2
+ 1183 0070 9AB2     		uxth	r2, r3
+ 1184 0072 7B68     		ldr	r3, [r7, #4]
+ 1185 0074 9A81     		strh	r2, [r3, #12]	@ movhi
+ 1186 0076 00BF     		nop
+ 1187 0078 0837     		adds	r7, r7, #8
+ 1188 007a BD46     		mov	sp, r7
+ 1189              		@ sp needed
+ 1190 007c 80BD     		pop	{r7, pc}
+ 1191              	.L82:
+ 1192 007e 00BF     		.align	2
+ 1193              	.L81:
+ 1194 0080 00380140 		.word	1073821696
+ 1195 0084 00440040 		.word	1073759232
+ 1196 0088 00480040 		.word	1073760256
+ 1197 008c 004C0040 		.word	1073761280
+ 1198 0090 00500040 		.word	1073762304
+ 1199 0094 00000000 		.word	.LC0
+ 1201              		.section	.text.USART_ReceiverWakeUpCmd,"ax",%progbits
+ 1202              		.align	1
+ 1203              		.global	USART_ReceiverWakeUpCmd
+ 1204              		.syntax unified
+ 1205              		.thumb
+ 1206              		.thumb_func
+ 1208              	USART_ReceiverWakeUpCmd:
+ 1209              		@ args = 0, pretend = 0, frame = 8
+ 1210              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1211 0000 80B5     		push	{r7, lr}
+ 1212 0002 82B0     		sub	sp, sp, #8
+ 1213 0004 00AF     		add	r7, sp, #0
+ 1214 0006 7860     		str	r0, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 22
+
+
+ 1215 0008 0B46     		mov	r3, r1
+ 1216 000a FB70     		strb	r3, [r7, #3]
+ 1217 000c 7B68     		ldr	r3, [r7, #4]
+ 1218 000e 1D4A     		ldr	r2, .L89
+ 1219 0010 9342     		cmp	r3, r2
+ 1220 0012 14D0     		beq	.L84
+ 1221 0014 7B68     		ldr	r3, [r7, #4]
+ 1222 0016 1C4A     		ldr	r2, .L89+4
+ 1223 0018 9342     		cmp	r3, r2
+ 1224 001a 10D0     		beq	.L84
+ 1225 001c 7B68     		ldr	r3, [r7, #4]
+ 1226 001e 1B4A     		ldr	r2, .L89+8
+ 1227 0020 9342     		cmp	r3, r2
+ 1228 0022 0CD0     		beq	.L84
+ 1229 0024 7B68     		ldr	r3, [r7, #4]
+ 1230 0026 1A4A     		ldr	r2, .L89+12
+ 1231 0028 9342     		cmp	r3, r2
+ 1232 002a 08D0     		beq	.L84
+ 1233 002c 7B68     		ldr	r3, [r7, #4]
+ 1234 002e 194A     		ldr	r2, .L89+16
+ 1235 0030 9342     		cmp	r3, r2
+ 1236 0032 04D0     		beq	.L84
+ 1237 0034 4FF40271 		mov	r1, #520
+ 1238 0038 1748     		ldr	r0, .L89+20
+ 1239 003a FFF7FEFF 		bl	assert_failed
+ 1240              	.L84:
+ 1241 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1242 0040 002B     		cmp	r3, #0
+ 1243 0042 07D0     		beq	.L85
+ 1244 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1245 0046 012B     		cmp	r3, #1
+ 1246 0048 04D0     		beq	.L85
+ 1247 004a 40F20921 		movw	r1, #521
+ 1248 004e 1248     		ldr	r0, .L89+20
+ 1249 0050 FFF7FEFF 		bl	assert_failed
+ 1250              	.L85:
+ 1251 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1252 0056 002B     		cmp	r3, #0
+ 1253 0058 08D0     		beq	.L86
+ 1254 005a 7B68     		ldr	r3, [r7, #4]
+ 1255 005c 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 1256 005e 9BB2     		uxth	r3, r3
+ 1257 0060 43F00203 		orr	r3, r3, #2
+ 1258 0064 9AB2     		uxth	r2, r3
+ 1259 0066 7B68     		ldr	r3, [r7, #4]
+ 1260 0068 9A81     		strh	r2, [r3, #12]	@ movhi
+ 1261 006a 07E0     		b	.L88
+ 1262              	.L86:
+ 1263 006c 7B68     		ldr	r3, [r7, #4]
+ 1264 006e 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 1265 0070 9BB2     		uxth	r3, r3
+ 1266 0072 23F00203 		bic	r3, r3, #2
+ 1267 0076 9AB2     		uxth	r2, r3
+ 1268 0078 7B68     		ldr	r3, [r7, #4]
+ 1269 007a 9A81     		strh	r2, [r3, #12]	@ movhi
+ 1270              	.L88:
+ 1271 007c 00BF     		nop
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 23
+
+
+ 1272 007e 0837     		adds	r7, r7, #8
+ 1273 0080 BD46     		mov	sp, r7
+ 1274              		@ sp needed
+ 1275 0082 80BD     		pop	{r7, pc}
+ 1276              	.L90:
+ 1277              		.align	2
+ 1278              	.L89:
+ 1279 0084 00380140 		.word	1073821696
+ 1280 0088 00440040 		.word	1073759232
+ 1281 008c 00480040 		.word	1073760256
+ 1282 0090 004C0040 		.word	1073761280
+ 1283 0094 00500040 		.word	1073762304
+ 1284 0098 00000000 		.word	.LC0
+ 1286              		.section	.text.USART_LINBreakDetectLengthConfig,"ax",%progbits
+ 1287              		.align	1
+ 1288              		.global	USART_LINBreakDetectLengthConfig
+ 1289              		.syntax unified
+ 1290              		.thumb
+ 1291              		.thumb_func
+ 1293              	USART_LINBreakDetectLengthConfig:
+ 1294              		@ args = 0, pretend = 0, frame = 8
+ 1295              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1296 0000 80B5     		push	{r7, lr}
+ 1297 0002 82B0     		sub	sp, sp, #8
+ 1298 0004 00AF     		add	r7, sp, #0
+ 1299 0006 7860     		str	r0, [r7, #4]
+ 1300 0008 0B46     		mov	r3, r1
+ 1301 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1302 000c 7B68     		ldr	r3, [r7, #4]
+ 1303 000e 1B4A     		ldr	r2, .L94
+ 1304 0010 9342     		cmp	r3, r2
+ 1305 0012 14D0     		beq	.L92
+ 1306 0014 7B68     		ldr	r3, [r7, #4]
+ 1307 0016 1A4A     		ldr	r2, .L94+4
+ 1308 0018 9342     		cmp	r3, r2
+ 1309 001a 10D0     		beq	.L92
+ 1310 001c 7B68     		ldr	r3, [r7, #4]
+ 1311 001e 194A     		ldr	r2, .L94+8
+ 1312 0020 9342     		cmp	r3, r2
+ 1313 0022 0CD0     		beq	.L92
+ 1314 0024 7B68     		ldr	r3, [r7, #4]
+ 1315 0026 184A     		ldr	r2, .L94+12
+ 1316 0028 9342     		cmp	r3, r2
+ 1317 002a 08D0     		beq	.L92
+ 1318 002c 7B68     		ldr	r3, [r7, #4]
+ 1319 002e 174A     		ldr	r2, .L94+16
+ 1320 0030 9342     		cmp	r3, r2
+ 1321 0032 04D0     		beq	.L92
+ 1322 0034 40F22521 		movw	r1, #549
+ 1323 0038 1548     		ldr	r0, .L94+20
+ 1324 003a FFF7FEFF 		bl	assert_failed
+ 1325              	.L92:
+ 1326 003e 7B88     		ldrh	r3, [r7, #2]
+ 1327 0040 002B     		cmp	r3, #0
+ 1328 0042 07D0     		beq	.L93
+ 1329 0044 7B88     		ldrh	r3, [r7, #2]
+ 1330 0046 202B     		cmp	r3, #32
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 24
+
+
+ 1331 0048 04D0     		beq	.L93
+ 1332 004a 40F22621 		movw	r1, #550
+ 1333 004e 1048     		ldr	r0, .L94+20
+ 1334 0050 FFF7FEFF 		bl	assert_failed
+ 1335              	.L93:
+ 1336 0054 7B68     		ldr	r3, [r7, #4]
+ 1337 0056 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1338 0058 9BB2     		uxth	r3, r3
+ 1339 005a 23F02003 		bic	r3, r3, #32
+ 1340 005e 9AB2     		uxth	r2, r3
+ 1341 0060 7B68     		ldr	r3, [r7, #4]
+ 1342 0062 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1343 0064 7B68     		ldr	r3, [r7, #4]
+ 1344 0066 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1345 0068 9AB2     		uxth	r2, r3
+ 1346 006a 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1347 006c 1343     		orrs	r3, r3, r2
+ 1348 006e 9AB2     		uxth	r2, r3
+ 1349 0070 7B68     		ldr	r3, [r7, #4]
+ 1350 0072 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1351 0074 00BF     		nop
+ 1352 0076 0837     		adds	r7, r7, #8
+ 1353 0078 BD46     		mov	sp, r7
+ 1354              		@ sp needed
+ 1355 007a 80BD     		pop	{r7, pc}
+ 1356              	.L95:
+ 1357              		.align	2
+ 1358              	.L94:
+ 1359 007c 00380140 		.word	1073821696
+ 1360 0080 00440040 		.word	1073759232
+ 1361 0084 00480040 		.word	1073760256
+ 1362 0088 004C0040 		.word	1073761280
+ 1363 008c 00500040 		.word	1073762304
+ 1364 0090 00000000 		.word	.LC0
+ 1366              		.section	.text.USART_LINCmd,"ax",%progbits
+ 1367              		.align	1
+ 1368              		.global	USART_LINCmd
+ 1369              		.syntax unified
+ 1370              		.thumb
+ 1371              		.thumb_func
+ 1373              	USART_LINCmd:
+ 1374              		@ args = 0, pretend = 0, frame = 8
+ 1375              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1376 0000 80B5     		push	{r7, lr}
+ 1377 0002 82B0     		sub	sp, sp, #8
+ 1378 0004 00AF     		add	r7, sp, #0
+ 1379 0006 7860     		str	r0, [r7, #4]
+ 1380 0008 0B46     		mov	r3, r1
+ 1381 000a FB70     		strb	r3, [r7, #3]
+ 1382 000c 7B68     		ldr	r3, [r7, #4]
+ 1383 000e 1D4A     		ldr	r2, .L102
+ 1384 0010 9342     		cmp	r3, r2
+ 1385 0012 14D0     		beq	.L97
+ 1386 0014 7B68     		ldr	r3, [r7, #4]
+ 1387 0016 1C4A     		ldr	r2, .L102+4
+ 1388 0018 9342     		cmp	r3, r2
+ 1389 001a 10D0     		beq	.L97
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 25
+
+
+ 1390 001c 7B68     		ldr	r3, [r7, #4]
+ 1391 001e 1B4A     		ldr	r2, .L102+8
+ 1392 0020 9342     		cmp	r3, r2
+ 1393 0022 0CD0     		beq	.L97
+ 1394 0024 7B68     		ldr	r3, [r7, #4]
+ 1395 0026 1A4A     		ldr	r2, .L102+12
+ 1396 0028 9342     		cmp	r3, r2
+ 1397 002a 08D0     		beq	.L97
+ 1398 002c 7B68     		ldr	r3, [r7, #4]
+ 1399 002e 194A     		ldr	r2, .L102+16
+ 1400 0030 9342     		cmp	r3, r2
+ 1401 0032 04D0     		beq	.L97
+ 1402 0034 4FF40E71 		mov	r1, #568
+ 1403 0038 1748     		ldr	r0, .L102+20
+ 1404 003a FFF7FEFF 		bl	assert_failed
+ 1405              	.L97:
+ 1406 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1407 0040 002B     		cmp	r3, #0
+ 1408 0042 07D0     		beq	.L98
+ 1409 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1410 0046 012B     		cmp	r3, #1
+ 1411 0048 04D0     		beq	.L98
+ 1412 004a 40F23921 		movw	r1, #569
+ 1413 004e 1248     		ldr	r0, .L102+20
+ 1414 0050 FFF7FEFF 		bl	assert_failed
+ 1415              	.L98:
+ 1416 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1417 0056 002B     		cmp	r3, #0
+ 1418 0058 08D0     		beq	.L99
+ 1419 005a 7B68     		ldr	r3, [r7, #4]
+ 1420 005c 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1421 005e 9BB2     		uxth	r3, r3
+ 1422 0060 43F48043 		orr	r3, r3, #16384
+ 1423 0064 9AB2     		uxth	r2, r3
+ 1424 0066 7B68     		ldr	r3, [r7, #4]
+ 1425 0068 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1426 006a 07E0     		b	.L101
+ 1427              	.L99:
+ 1428 006c 7B68     		ldr	r3, [r7, #4]
+ 1429 006e 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 1430 0070 9BB2     		uxth	r3, r3
+ 1431 0072 23F48043 		bic	r3, r3, #16384
+ 1432 0076 9AB2     		uxth	r2, r3
+ 1433 0078 7B68     		ldr	r3, [r7, #4]
+ 1434 007a 1A82     		strh	r2, [r3, #16]	@ movhi
+ 1435              	.L101:
+ 1436 007c 00BF     		nop
+ 1437 007e 0837     		adds	r7, r7, #8
+ 1438 0080 BD46     		mov	sp, r7
+ 1439              		@ sp needed
+ 1440 0082 80BD     		pop	{r7, pc}
+ 1441              	.L103:
+ 1442              		.align	2
+ 1443              	.L102:
+ 1444 0084 00380140 		.word	1073821696
+ 1445 0088 00440040 		.word	1073759232
+ 1446 008c 00480040 		.word	1073760256
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 26
+
+
+ 1447 0090 004C0040 		.word	1073761280
+ 1448 0094 00500040 		.word	1073762304
+ 1449 0098 00000000 		.word	.LC0
+ 1451              		.section	.text.USART_SendData,"ax",%progbits
+ 1452              		.align	1
+ 1453              		.global	USART_SendData
+ 1454              		.syntax unified
+ 1455              		.thumb
+ 1456              		.thumb_func
+ 1458              	USART_SendData:
+ 1459              		@ args = 0, pretend = 0, frame = 8
+ 1460              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1461 0000 80B5     		push	{r7, lr}
+ 1462 0002 82B0     		sub	sp, sp, #8
+ 1463 0004 00AF     		add	r7, sp, #0
+ 1464 0006 7860     		str	r0, [r7, #4]
+ 1465 0008 0B46     		mov	r3, r1
+ 1466 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1467 000c 7B68     		ldr	r3, [r7, #4]
+ 1468 000e 154A     		ldr	r2, .L107
+ 1469 0010 9342     		cmp	r3, r2
+ 1470 0012 14D0     		beq	.L105
+ 1471 0014 7B68     		ldr	r3, [r7, #4]
+ 1472 0016 144A     		ldr	r2, .L107+4
+ 1473 0018 9342     		cmp	r3, r2
+ 1474 001a 10D0     		beq	.L105
+ 1475 001c 7B68     		ldr	r3, [r7, #4]
+ 1476 001e 134A     		ldr	r2, .L107+8
+ 1477 0020 9342     		cmp	r3, r2
+ 1478 0022 0CD0     		beq	.L105
+ 1479 0024 7B68     		ldr	r3, [r7, #4]
+ 1480 0026 124A     		ldr	r2, .L107+12
+ 1481 0028 9342     		cmp	r3, r2
+ 1482 002a 08D0     		beq	.L105
+ 1483 002c 7B68     		ldr	r3, [r7, #4]
+ 1484 002e 114A     		ldr	r2, .L107+16
+ 1485 0030 9342     		cmp	r3, r2
+ 1486 0032 04D0     		beq	.L105
+ 1487 0034 40F25221 		movw	r1, #594
+ 1488 0038 0F48     		ldr	r0, .L107+20
+ 1489 003a FFF7FEFF 		bl	assert_failed
+ 1490              	.L105:
+ 1491 003e 7B88     		ldrh	r3, [r7, #2]
+ 1492 0040 B3F5007F 		cmp	r3, #512
+ 1493 0044 04D3     		bcc	.L106
+ 1494 0046 40F25321 		movw	r1, #595
+ 1495 004a 0B48     		ldr	r0, .L107+20
+ 1496 004c FFF7FEFF 		bl	assert_failed
+ 1497              	.L106:
+ 1498 0050 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 1499 0052 C3F30803 		ubfx	r3, r3, #0, #9
+ 1500 0056 9AB2     		uxth	r2, r3
+ 1501 0058 7B68     		ldr	r3, [r7, #4]
+ 1502 005a 9A80     		strh	r2, [r3, #4]	@ movhi
+ 1503 005c 00BF     		nop
+ 1504 005e 0837     		adds	r7, r7, #8
+ 1505 0060 BD46     		mov	sp, r7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 27
+
+
+ 1506              		@ sp needed
+ 1507 0062 80BD     		pop	{r7, pc}
+ 1508              	.L108:
+ 1509              		.align	2
+ 1510              	.L107:
+ 1511 0064 00380140 		.word	1073821696
+ 1512 0068 00440040 		.word	1073759232
+ 1513 006c 00480040 		.word	1073760256
+ 1514 0070 004C0040 		.word	1073761280
+ 1515 0074 00500040 		.word	1073762304
+ 1516 0078 00000000 		.word	.LC0
+ 1518              		.section	.text.USART_ReceiveData,"ax",%progbits
+ 1519              		.align	1
+ 1520              		.global	USART_ReceiveData
+ 1521              		.syntax unified
+ 1522              		.thumb
+ 1523              		.thumb_func
+ 1525              	USART_ReceiveData:
+ 1526              		@ args = 0, pretend = 0, frame = 8
+ 1527              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1528 0000 80B5     		push	{r7, lr}
+ 1529 0002 82B0     		sub	sp, sp, #8
+ 1530 0004 00AF     		add	r7, sp, #0
+ 1531 0006 7860     		str	r0, [r7, #4]
+ 1532 0008 7B68     		ldr	r3, [r7, #4]
+ 1533 000a 114A     		ldr	r2, .L112
+ 1534 000c 9342     		cmp	r3, r2
+ 1535 000e 14D0     		beq	.L110
+ 1536 0010 7B68     		ldr	r3, [r7, #4]
+ 1537 0012 104A     		ldr	r2, .L112+4
+ 1538 0014 9342     		cmp	r3, r2
+ 1539 0016 10D0     		beq	.L110
+ 1540 0018 7B68     		ldr	r3, [r7, #4]
+ 1541 001a 0F4A     		ldr	r2, .L112+8
+ 1542 001c 9342     		cmp	r3, r2
+ 1543 001e 0CD0     		beq	.L110
+ 1544 0020 7B68     		ldr	r3, [r7, #4]
+ 1545 0022 0E4A     		ldr	r2, .L112+12
+ 1546 0024 9342     		cmp	r3, r2
+ 1547 0026 08D0     		beq	.L110
+ 1548 0028 7B68     		ldr	r3, [r7, #4]
+ 1549 002a 0D4A     		ldr	r2, .L112+16
+ 1550 002c 9342     		cmp	r3, r2
+ 1551 002e 04D0     		beq	.L110
+ 1552 0030 40F26321 		movw	r1, #611
+ 1553 0034 0B48     		ldr	r0, .L112+20
+ 1554 0036 FFF7FEFF 		bl	assert_failed
+ 1555              	.L110:
+ 1556 003a 7B68     		ldr	r3, [r7, #4]
+ 1557 003c 9B88     		ldrh	r3, [r3, #4]	@ movhi
+ 1558 003e 9BB2     		uxth	r3, r3
+ 1559 0040 C3F30803 		ubfx	r3, r3, #0, #9
+ 1560 0044 9BB2     		uxth	r3, r3
+ 1561 0046 1846     		mov	r0, r3
+ 1562 0048 0837     		adds	r7, r7, #8
+ 1563 004a BD46     		mov	sp, r7
+ 1564              		@ sp needed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 28
+
+
+ 1565 004c 80BD     		pop	{r7, pc}
+ 1566              	.L113:
+ 1567 004e 00BF     		.align	2
+ 1568              	.L112:
+ 1569 0050 00380140 		.word	1073821696
+ 1570 0054 00440040 		.word	1073759232
+ 1571 0058 00480040 		.word	1073760256
+ 1572 005c 004C0040 		.word	1073761280
+ 1573 0060 00500040 		.word	1073762304
+ 1574 0064 00000000 		.word	.LC0
+ 1576              		.section	.text.USART_SendBreak,"ax",%progbits
+ 1577              		.align	1
+ 1578              		.global	USART_SendBreak
+ 1579              		.syntax unified
+ 1580              		.thumb
+ 1581              		.thumb_func
+ 1583              	USART_SendBreak:
+ 1584              		@ args = 0, pretend = 0, frame = 8
+ 1585              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1586 0000 80B5     		push	{r7, lr}
+ 1587 0002 82B0     		sub	sp, sp, #8
+ 1588 0004 00AF     		add	r7, sp, #0
+ 1589 0006 7860     		str	r0, [r7, #4]
+ 1590 0008 7B68     		ldr	r3, [r7, #4]
+ 1591 000a 124A     		ldr	r2, .L116
+ 1592 000c 9342     		cmp	r3, r2
+ 1593 000e 14D0     		beq	.L115
+ 1594 0010 7B68     		ldr	r3, [r7, #4]
+ 1595 0012 114A     		ldr	r2, .L116+4
+ 1596 0014 9342     		cmp	r3, r2
+ 1597 0016 10D0     		beq	.L115
+ 1598 0018 7B68     		ldr	r3, [r7, #4]
+ 1599 001a 104A     		ldr	r2, .L116+8
+ 1600 001c 9342     		cmp	r3, r2
+ 1601 001e 0CD0     		beq	.L115
+ 1602 0020 7B68     		ldr	r3, [r7, #4]
+ 1603 0022 0F4A     		ldr	r2, .L116+12
+ 1604 0024 9342     		cmp	r3, r2
+ 1605 0026 08D0     		beq	.L115
+ 1606 0028 7B68     		ldr	r3, [r7, #4]
+ 1607 002a 0E4A     		ldr	r2, .L116+16
+ 1608 002c 9342     		cmp	r3, r2
+ 1609 002e 04D0     		beq	.L115
+ 1610 0030 40F27321 		movw	r1, #627
+ 1611 0034 0C48     		ldr	r0, .L116+20
+ 1612 0036 FFF7FEFF 		bl	assert_failed
+ 1613              	.L115:
+ 1614 003a 7B68     		ldr	r3, [r7, #4]
+ 1615 003c 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 1616 003e 9BB2     		uxth	r3, r3
+ 1617 0040 43F00103 		orr	r3, r3, #1
+ 1618 0044 9AB2     		uxth	r2, r3
+ 1619 0046 7B68     		ldr	r3, [r7, #4]
+ 1620 0048 9A81     		strh	r2, [r3, #12]	@ movhi
+ 1621 004a 00BF     		nop
+ 1622 004c 0837     		adds	r7, r7, #8
+ 1623 004e BD46     		mov	sp, r7
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 29
+
+
+ 1624              		@ sp needed
+ 1625 0050 80BD     		pop	{r7, pc}
+ 1626              	.L117:
+ 1627 0052 00BF     		.align	2
+ 1628              	.L116:
+ 1629 0054 00380140 		.word	1073821696
+ 1630 0058 00440040 		.word	1073759232
+ 1631 005c 00480040 		.word	1073760256
+ 1632 0060 004C0040 		.word	1073761280
+ 1633 0064 00500040 		.word	1073762304
+ 1634 0068 00000000 		.word	.LC0
+ 1636              		.section	.text.USART_SetGuardTime,"ax",%progbits
+ 1637              		.align	1
+ 1638              		.global	USART_SetGuardTime
+ 1639              		.syntax unified
+ 1640              		.thumb
+ 1641              		.thumb_func
+ 1643              	USART_SetGuardTime:
+ 1644              		@ args = 0, pretend = 0, frame = 8
+ 1645              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1646 0000 80B5     		push	{r7, lr}
+ 1647 0002 82B0     		sub	sp, sp, #8
+ 1648 0004 00AF     		add	r7, sp, #0
+ 1649 0006 7860     		str	r0, [r7, #4]
+ 1650 0008 0B46     		mov	r3, r1
+ 1651 000a FB70     		strb	r3, [r7, #3]
+ 1652 000c 7B68     		ldr	r3, [r7, #4]
+ 1653 000e 134A     		ldr	r2, .L120
+ 1654 0010 9342     		cmp	r3, r2
+ 1655 0012 0CD0     		beq	.L119
+ 1656 0014 7B68     		ldr	r3, [r7, #4]
+ 1657 0016 124A     		ldr	r2, .L120+4
+ 1658 0018 9342     		cmp	r3, r2
+ 1659 001a 08D0     		beq	.L119
+ 1660 001c 7B68     		ldr	r3, [r7, #4]
+ 1661 001e 114A     		ldr	r2, .L120+8
+ 1662 0020 9342     		cmp	r3, r2
+ 1663 0022 04D0     		beq	.L119
+ 1664 0024 40F28321 		movw	r1, #643
+ 1665 0028 0F48     		ldr	r0, .L120+12
+ 1666 002a FFF7FEFF 		bl	assert_failed
+ 1667              	.L119:
+ 1668 002e 7B68     		ldr	r3, [r7, #4]
+ 1669 0030 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 1670 0032 9BB2     		uxth	r3, r3
+ 1671 0034 DBB2     		uxtb	r3, r3
+ 1672 0036 9AB2     		uxth	r2, r3
+ 1673 0038 7B68     		ldr	r3, [r7, #4]
+ 1674 003a 1A83     		strh	r2, [r3, #24]	@ movhi
+ 1675 003c 7B68     		ldr	r3, [r7, #4]
+ 1676 003e 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 1677 0040 9AB2     		uxth	r2, r3
+ 1678 0042 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1679 0044 9BB2     		uxth	r3, r3
+ 1680 0046 1B02     		lsls	r3, r3, #8
+ 1681 0048 9BB2     		uxth	r3, r3
+ 1682 004a 1343     		orrs	r3, r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 30
+
+
+ 1683 004c 9AB2     		uxth	r2, r3
+ 1684 004e 7B68     		ldr	r3, [r7, #4]
+ 1685 0050 1A83     		strh	r2, [r3, #24]	@ movhi
+ 1686 0052 00BF     		nop
+ 1687 0054 0837     		adds	r7, r7, #8
+ 1688 0056 BD46     		mov	sp, r7
+ 1689              		@ sp needed
+ 1690 0058 80BD     		pop	{r7, pc}
+ 1691              	.L121:
+ 1692 005a 00BF     		.align	2
+ 1693              	.L120:
+ 1694 005c 00380140 		.word	1073821696
+ 1695 0060 00440040 		.word	1073759232
+ 1696 0064 00480040 		.word	1073760256
+ 1697 0068 00000000 		.word	.LC0
+ 1699              		.section	.text.USART_SetPrescaler,"ax",%progbits
+ 1700              		.align	1
+ 1701              		.global	USART_SetPrescaler
+ 1702              		.syntax unified
+ 1703              		.thumb
+ 1704              		.thumb_func
+ 1706              	USART_SetPrescaler:
+ 1707              		@ args = 0, pretend = 0, frame = 8
+ 1708              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1709 0000 80B5     		push	{r7, lr}
+ 1710 0002 82B0     		sub	sp, sp, #8
+ 1711 0004 00AF     		add	r7, sp, #0
+ 1712 0006 7860     		str	r0, [r7, #4]
+ 1713 0008 0B46     		mov	r3, r1
+ 1714 000a FB70     		strb	r3, [r7, #3]
+ 1715 000c 7B68     		ldr	r3, [r7, #4]
+ 1716 000e 164A     		ldr	r2, .L124
+ 1717 0010 9342     		cmp	r3, r2
+ 1718 0012 14D0     		beq	.L123
+ 1719 0014 7B68     		ldr	r3, [r7, #4]
+ 1720 0016 154A     		ldr	r2, .L124+4
+ 1721 0018 9342     		cmp	r3, r2
+ 1722 001a 10D0     		beq	.L123
+ 1723 001c 7B68     		ldr	r3, [r7, #4]
+ 1724 001e 144A     		ldr	r2, .L124+8
+ 1725 0020 9342     		cmp	r3, r2
+ 1726 0022 0CD0     		beq	.L123
+ 1727 0024 7B68     		ldr	r3, [r7, #4]
+ 1728 0026 134A     		ldr	r2, .L124+12
+ 1729 0028 9342     		cmp	r3, r2
+ 1730 002a 08D0     		beq	.L123
+ 1731 002c 7B68     		ldr	r3, [r7, #4]
+ 1732 002e 124A     		ldr	r2, .L124+16
+ 1733 0030 9342     		cmp	r3, r2
+ 1734 0032 04D0     		beq	.L123
+ 1735 0034 40F29721 		movw	r1, #663
+ 1736 0038 1048     		ldr	r0, .L124+20
+ 1737 003a FFF7FEFF 		bl	assert_failed
+ 1738              	.L123:
+ 1739 003e 7B68     		ldr	r3, [r7, #4]
+ 1740 0040 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 1741 0042 9BB2     		uxth	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 31
+
+
+ 1742 0044 23F0FF03 		bic	r3, r3, #255
+ 1743 0048 9AB2     		uxth	r2, r3
+ 1744 004a 7B68     		ldr	r3, [r7, #4]
+ 1745 004c 1A83     		strh	r2, [r3, #24]	@ movhi
+ 1746 004e 7B68     		ldr	r3, [r7, #4]
+ 1747 0050 1B8B     		ldrh	r3, [r3, #24]	@ movhi
+ 1748 0052 9AB2     		uxth	r2, r3
+ 1749 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1750 0056 9BB2     		uxth	r3, r3
+ 1751 0058 1343     		orrs	r3, r3, r2
+ 1752 005a 9AB2     		uxth	r2, r3
+ 1753 005c 7B68     		ldr	r3, [r7, #4]
+ 1754 005e 1A83     		strh	r2, [r3, #24]	@ movhi
+ 1755 0060 00BF     		nop
+ 1756 0062 0837     		adds	r7, r7, #8
+ 1757 0064 BD46     		mov	sp, r7
+ 1758              		@ sp needed
+ 1759 0066 80BD     		pop	{r7, pc}
+ 1760              	.L125:
+ 1761              		.align	2
+ 1762              	.L124:
+ 1763 0068 00380140 		.word	1073821696
+ 1764 006c 00440040 		.word	1073759232
+ 1765 0070 00480040 		.word	1073760256
+ 1766 0074 004C0040 		.word	1073761280
+ 1767 0078 00500040 		.word	1073762304
+ 1768 007c 00000000 		.word	.LC0
+ 1770              		.section	.text.USART_SmartCardCmd,"ax",%progbits
+ 1771              		.align	1
+ 1772              		.global	USART_SmartCardCmd
+ 1773              		.syntax unified
+ 1774              		.thumb
+ 1775              		.thumb_func
+ 1777              	USART_SmartCardCmd:
+ 1778              		@ args = 0, pretend = 0, frame = 8
+ 1779              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1780 0000 80B5     		push	{r7, lr}
+ 1781 0002 82B0     		sub	sp, sp, #8
+ 1782 0004 00AF     		add	r7, sp, #0
+ 1783 0006 7860     		str	r0, [r7, #4]
+ 1784 0008 0B46     		mov	r3, r1
+ 1785 000a FB70     		strb	r3, [r7, #3]
+ 1786 000c 7B68     		ldr	r3, [r7, #4]
+ 1787 000e 194A     		ldr	r2, .L132
+ 1788 0010 9342     		cmp	r3, r2
+ 1789 0012 0CD0     		beq	.L127
+ 1790 0014 7B68     		ldr	r3, [r7, #4]
+ 1791 0016 184A     		ldr	r2, .L132+4
+ 1792 0018 9342     		cmp	r3, r2
+ 1793 001a 08D0     		beq	.L127
+ 1794 001c 7B68     		ldr	r3, [r7, #4]
+ 1795 001e 174A     		ldr	r2, .L132+8
+ 1796 0020 9342     		cmp	r3, r2
+ 1797 0022 04D0     		beq	.L127
+ 1798 0024 40F2AA21 		movw	r1, #682
+ 1799 0028 1548     		ldr	r0, .L132+12
+ 1800 002a FFF7FEFF 		bl	assert_failed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 32
+
+
+ 1801              	.L127:
+ 1802 002e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1803 0030 002B     		cmp	r3, #0
+ 1804 0032 07D0     		beq	.L128
+ 1805 0034 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1806 0036 012B     		cmp	r3, #1
+ 1807 0038 04D0     		beq	.L128
+ 1808 003a 40F2AB21 		movw	r1, #683
+ 1809 003e 1048     		ldr	r0, .L132+12
+ 1810 0040 FFF7FEFF 		bl	assert_failed
+ 1811              	.L128:
+ 1812 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1813 0046 002B     		cmp	r3, #0
+ 1814 0048 08D0     		beq	.L129
+ 1815 004a 7B68     		ldr	r3, [r7, #4]
+ 1816 004c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1817 004e 9BB2     		uxth	r3, r3
+ 1818 0050 43F02003 		orr	r3, r3, #32
+ 1819 0054 9AB2     		uxth	r2, r3
+ 1820 0056 7B68     		ldr	r3, [r7, #4]
+ 1821 0058 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1822 005a 07E0     		b	.L131
+ 1823              	.L129:
+ 1824 005c 7B68     		ldr	r3, [r7, #4]
+ 1825 005e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1826 0060 9BB2     		uxth	r3, r3
+ 1827 0062 23F02003 		bic	r3, r3, #32
+ 1828 0066 9AB2     		uxth	r2, r3
+ 1829 0068 7B68     		ldr	r3, [r7, #4]
+ 1830 006a 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1831              	.L131:
+ 1832 006c 00BF     		nop
+ 1833 006e 0837     		adds	r7, r7, #8
+ 1834 0070 BD46     		mov	sp, r7
+ 1835              		@ sp needed
+ 1836 0072 80BD     		pop	{r7, pc}
+ 1837              	.L133:
+ 1838              		.align	2
+ 1839              	.L132:
+ 1840 0074 00380140 		.word	1073821696
+ 1841 0078 00440040 		.word	1073759232
+ 1842 007c 00480040 		.word	1073760256
+ 1843 0080 00000000 		.word	.LC0
+ 1845              		.section	.text.USART_SmartCardNACKCmd,"ax",%progbits
+ 1846              		.align	1
+ 1847              		.global	USART_SmartCardNACKCmd
+ 1848              		.syntax unified
+ 1849              		.thumb
+ 1850              		.thumb_func
+ 1852              	USART_SmartCardNACKCmd:
+ 1853              		@ args = 0, pretend = 0, frame = 8
+ 1854              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1855 0000 80B5     		push	{r7, lr}
+ 1856 0002 82B0     		sub	sp, sp, #8
+ 1857 0004 00AF     		add	r7, sp, #0
+ 1858 0006 7860     		str	r0, [r7, #4]
+ 1859 0008 0B46     		mov	r3, r1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 33
+
+
+ 1860 000a FB70     		strb	r3, [r7, #3]
+ 1861 000c 7B68     		ldr	r3, [r7, #4]
+ 1862 000e 194A     		ldr	r2, .L140
+ 1863 0010 9342     		cmp	r3, r2
+ 1864 0012 0CD0     		beq	.L135
+ 1865 0014 7B68     		ldr	r3, [r7, #4]
+ 1866 0016 184A     		ldr	r2, .L140+4
+ 1867 0018 9342     		cmp	r3, r2
+ 1868 001a 08D0     		beq	.L135
+ 1869 001c 7B68     		ldr	r3, [r7, #4]
+ 1870 001e 174A     		ldr	r2, .L140+8
+ 1871 0020 9342     		cmp	r3, r2
+ 1872 0022 04D0     		beq	.L135
+ 1873 0024 40F2C321 		movw	r1, #707
+ 1874 0028 1548     		ldr	r0, .L140+12
+ 1875 002a FFF7FEFF 		bl	assert_failed
+ 1876              	.L135:
+ 1877 002e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1878 0030 002B     		cmp	r3, #0
+ 1879 0032 07D0     		beq	.L136
+ 1880 0034 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1881 0036 012B     		cmp	r3, #1
+ 1882 0038 04D0     		beq	.L136
+ 1883 003a 4FF43171 		mov	r1, #708
+ 1884 003e 1048     		ldr	r0, .L140+12
+ 1885 0040 FFF7FEFF 		bl	assert_failed
+ 1886              	.L136:
+ 1887 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1888 0046 002B     		cmp	r3, #0
+ 1889 0048 08D0     		beq	.L137
+ 1890 004a 7B68     		ldr	r3, [r7, #4]
+ 1891 004c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1892 004e 9BB2     		uxth	r3, r3
+ 1893 0050 43F01003 		orr	r3, r3, #16
+ 1894 0054 9AB2     		uxth	r2, r3
+ 1895 0056 7B68     		ldr	r3, [r7, #4]
+ 1896 0058 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1897 005a 07E0     		b	.L139
+ 1898              	.L137:
+ 1899 005c 7B68     		ldr	r3, [r7, #4]
+ 1900 005e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1901 0060 9BB2     		uxth	r3, r3
+ 1902 0062 23F01003 		bic	r3, r3, #16
+ 1903 0066 9AB2     		uxth	r2, r3
+ 1904 0068 7B68     		ldr	r3, [r7, #4]
+ 1905 006a 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1906              	.L139:
+ 1907 006c 00BF     		nop
+ 1908 006e 0837     		adds	r7, r7, #8
+ 1909 0070 BD46     		mov	sp, r7
+ 1910              		@ sp needed
+ 1911 0072 80BD     		pop	{r7, pc}
+ 1912              	.L141:
+ 1913              		.align	2
+ 1914              	.L140:
+ 1915 0074 00380140 		.word	1073821696
+ 1916 0078 00440040 		.word	1073759232
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 34
+
+
+ 1917 007c 00480040 		.word	1073760256
+ 1918 0080 00000000 		.word	.LC0
+ 1920              		.section	.text.USART_HalfDuplexCmd,"ax",%progbits
+ 1921              		.align	1
+ 1922              		.global	USART_HalfDuplexCmd
+ 1923              		.syntax unified
+ 1924              		.thumb
+ 1925              		.thumb_func
+ 1927              	USART_HalfDuplexCmd:
+ 1928              		@ args = 0, pretend = 0, frame = 8
+ 1929              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1930 0000 80B5     		push	{r7, lr}
+ 1931 0002 82B0     		sub	sp, sp, #8
+ 1932 0004 00AF     		add	r7, sp, #0
+ 1933 0006 7860     		str	r0, [r7, #4]
+ 1934 0008 0B46     		mov	r3, r1
+ 1935 000a FB70     		strb	r3, [r7, #3]
+ 1936 000c 7B68     		ldr	r3, [r7, #4]
+ 1937 000e 1D4A     		ldr	r2, .L148
+ 1938 0010 9342     		cmp	r3, r2
+ 1939 0012 14D0     		beq	.L143
+ 1940 0014 7B68     		ldr	r3, [r7, #4]
+ 1941 0016 1C4A     		ldr	r2, .L148+4
+ 1942 0018 9342     		cmp	r3, r2
+ 1943 001a 10D0     		beq	.L143
+ 1944 001c 7B68     		ldr	r3, [r7, #4]
+ 1945 001e 1B4A     		ldr	r2, .L148+8
+ 1946 0020 9342     		cmp	r3, r2
+ 1947 0022 0CD0     		beq	.L143
+ 1948 0024 7B68     		ldr	r3, [r7, #4]
+ 1949 0026 1A4A     		ldr	r2, .L148+12
+ 1950 0028 9342     		cmp	r3, r2
+ 1951 002a 08D0     		beq	.L143
+ 1952 002c 7B68     		ldr	r3, [r7, #4]
+ 1953 002e 194A     		ldr	r2, .L148+16
+ 1954 0030 9342     		cmp	r3, r2
+ 1955 0032 04D0     		beq	.L143
+ 1956 0034 40F2DD21 		movw	r1, #733
+ 1957 0038 1748     		ldr	r0, .L148+20
+ 1958 003a FFF7FEFF 		bl	assert_failed
+ 1959              	.L143:
+ 1960 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1961 0040 002B     		cmp	r3, #0
+ 1962 0042 07D0     		beq	.L144
+ 1963 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1964 0046 012B     		cmp	r3, #1
+ 1965 0048 04D0     		beq	.L144
+ 1966 004a 40F2DE21 		movw	r1, #734
+ 1967 004e 1248     		ldr	r0, .L148+20
+ 1968 0050 FFF7FEFF 		bl	assert_failed
+ 1969              	.L144:
+ 1970 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1971 0056 002B     		cmp	r3, #0
+ 1972 0058 08D0     		beq	.L145
+ 1973 005a 7B68     		ldr	r3, [r7, #4]
+ 1974 005c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1975 005e 9BB2     		uxth	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 35
+
+
+ 1976 0060 43F00803 		orr	r3, r3, #8
+ 1977 0064 9AB2     		uxth	r2, r3
+ 1978 0066 7B68     		ldr	r3, [r7, #4]
+ 1979 0068 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1980 006a 07E0     		b	.L147
+ 1981              	.L145:
+ 1982 006c 7B68     		ldr	r3, [r7, #4]
+ 1983 006e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 1984 0070 9BB2     		uxth	r3, r3
+ 1985 0072 23F00803 		bic	r3, r3, #8
+ 1986 0076 9AB2     		uxth	r2, r3
+ 1987 0078 7B68     		ldr	r3, [r7, #4]
+ 1988 007a 9A82     		strh	r2, [r3, #20]	@ movhi
+ 1989              	.L147:
+ 1990 007c 00BF     		nop
+ 1991 007e 0837     		adds	r7, r7, #8
+ 1992 0080 BD46     		mov	sp, r7
+ 1993              		@ sp needed
+ 1994 0082 80BD     		pop	{r7, pc}
+ 1995              	.L149:
+ 1996              		.align	2
+ 1997              	.L148:
+ 1998 0084 00380140 		.word	1073821696
+ 1999 0088 00440040 		.word	1073759232
+ 2000 008c 00480040 		.word	1073760256
+ 2001 0090 004C0040 		.word	1073761280
+ 2002 0094 00500040 		.word	1073762304
+ 2003 0098 00000000 		.word	.LC0
+ 2005              		.section	.text.USART_OverSampling8Cmd,"ax",%progbits
+ 2006              		.align	1
+ 2007              		.global	USART_OverSampling8Cmd
+ 2008              		.syntax unified
+ 2009              		.thumb
+ 2010              		.thumb_func
+ 2012              	USART_OverSampling8Cmd:
+ 2013              		@ args = 0, pretend = 0, frame = 8
+ 2014              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2015 0000 80B5     		push	{r7, lr}
+ 2016 0002 82B0     		sub	sp, sp, #8
+ 2017 0004 00AF     		add	r7, sp, #0
+ 2018 0006 7860     		str	r0, [r7, #4]
+ 2019 0008 0B46     		mov	r3, r1
+ 2020 000a FB70     		strb	r3, [r7, #3]
+ 2021 000c 7B68     		ldr	r3, [r7, #4]
+ 2022 000e 1E4A     		ldr	r2, .L156
+ 2023 0010 9342     		cmp	r3, r2
+ 2024 0012 14D0     		beq	.L151
+ 2025 0014 7B68     		ldr	r3, [r7, #4]
+ 2026 0016 1D4A     		ldr	r2, .L156+4
+ 2027 0018 9342     		cmp	r3, r2
+ 2028 001a 10D0     		beq	.L151
+ 2029 001c 7B68     		ldr	r3, [r7, #4]
+ 2030 001e 1C4A     		ldr	r2, .L156+8
+ 2031 0020 9342     		cmp	r3, r2
+ 2032 0022 0CD0     		beq	.L151
+ 2033 0024 7B68     		ldr	r3, [r7, #4]
+ 2034 0026 1B4A     		ldr	r2, .L156+12
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 36
+
+
+ 2035 0028 9342     		cmp	r3, r2
+ 2036 002a 08D0     		beq	.L151
+ 2037 002c 7B68     		ldr	r3, [r7, #4]
+ 2038 002e 1A4A     		ldr	r2, .L156+16
+ 2039 0030 9342     		cmp	r3, r2
+ 2040 0032 04D0     		beq	.L151
+ 2041 0034 4FF43F71 		mov	r1, #764
+ 2042 0038 1848     		ldr	r0, .L156+20
+ 2043 003a FFF7FEFF 		bl	assert_failed
+ 2044              	.L151:
+ 2045 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2046 0040 002B     		cmp	r3, #0
+ 2047 0042 07D0     		beq	.L152
+ 2048 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2049 0046 012B     		cmp	r3, #1
+ 2050 0048 04D0     		beq	.L152
+ 2051 004a 40F2FD21 		movw	r1, #765
+ 2052 004e 1348     		ldr	r0, .L156+20
+ 2053 0050 FFF7FEFF 		bl	assert_failed
+ 2054              	.L152:
+ 2055 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2056 0056 002B     		cmp	r3, #0
+ 2057 0058 0AD0     		beq	.L153
+ 2058 005a 7B68     		ldr	r3, [r7, #4]
+ 2059 005c 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 2060 005e 9BB2     		uxth	r3, r3
+ 2061 0060 6FEA4343 		mvn	r3, r3, lsl #17
+ 2062 0064 6FEA5343 		mvn	r3, r3, lsr #17
+ 2063 0068 9AB2     		uxth	r2, r3
+ 2064 006a 7B68     		ldr	r3, [r7, #4]
+ 2065 006c 9A81     		strh	r2, [r3, #12]	@ movhi
+ 2066 006e 07E0     		b	.L155
+ 2067              	.L153:
+ 2068 0070 7B68     		ldr	r3, [r7, #4]
+ 2069 0072 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 2070 0074 9BB2     		uxth	r3, r3
+ 2071 0076 C3F30E03 		ubfx	r3, r3, #0, #15
+ 2072 007a 9AB2     		uxth	r2, r3
+ 2073 007c 7B68     		ldr	r3, [r7, #4]
+ 2074 007e 9A81     		strh	r2, [r3, #12]	@ movhi
+ 2075              	.L155:
+ 2076 0080 00BF     		nop
+ 2077 0082 0837     		adds	r7, r7, #8
+ 2078 0084 BD46     		mov	sp, r7
+ 2079              		@ sp needed
+ 2080 0086 80BD     		pop	{r7, pc}
+ 2081              	.L157:
+ 2082              		.align	2
+ 2083              	.L156:
+ 2084 0088 00380140 		.word	1073821696
+ 2085 008c 00440040 		.word	1073759232
+ 2086 0090 00480040 		.word	1073760256
+ 2087 0094 004C0040 		.word	1073761280
+ 2088 0098 00500040 		.word	1073762304
+ 2089 009c 00000000 		.word	.LC0
+ 2091              		.section	.text.USART_OneBitMethodCmd,"ax",%progbits
+ 2092              		.align	1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 37
+
+
+ 2093              		.global	USART_OneBitMethodCmd
+ 2094              		.syntax unified
+ 2095              		.thumb
+ 2096              		.thumb_func
+ 2098              	USART_OneBitMethodCmd:
+ 2099              		@ args = 0, pretend = 0, frame = 8
+ 2100              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2101 0000 80B5     		push	{r7, lr}
+ 2102 0002 82B0     		sub	sp, sp, #8
+ 2103 0004 00AF     		add	r7, sp, #0
+ 2104 0006 7860     		str	r0, [r7, #4]
+ 2105 0008 0B46     		mov	r3, r1
+ 2106 000a FB70     		strb	r3, [r7, #3]
+ 2107 000c 7B68     		ldr	r3, [r7, #4]
+ 2108 000e 1D4A     		ldr	r2, .L164
+ 2109 0010 9342     		cmp	r3, r2
+ 2110 0012 14D0     		beq	.L159
+ 2111 0014 7B68     		ldr	r3, [r7, #4]
+ 2112 0016 1C4A     		ldr	r2, .L164+4
+ 2113 0018 9342     		cmp	r3, r2
+ 2114 001a 10D0     		beq	.L159
+ 2115 001c 7B68     		ldr	r3, [r7, #4]
+ 2116 001e 1B4A     		ldr	r2, .L164+8
+ 2117 0020 9342     		cmp	r3, r2
+ 2118 0022 0CD0     		beq	.L159
+ 2119 0024 7B68     		ldr	r3, [r7, #4]
+ 2120 0026 1A4A     		ldr	r2, .L164+12
+ 2121 0028 9342     		cmp	r3, r2
+ 2122 002a 08D0     		beq	.L159
+ 2123 002c 7B68     		ldr	r3, [r7, #4]
+ 2124 002e 194A     		ldr	r2, .L164+16
+ 2125 0030 9342     		cmp	r3, r2
+ 2126 0032 04D0     		beq	.L159
+ 2127 0034 40F21731 		movw	r1, #791
+ 2128 0038 1748     		ldr	r0, .L164+20
+ 2129 003a FFF7FEFF 		bl	assert_failed
+ 2130              	.L159:
+ 2131 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2132 0040 002B     		cmp	r3, #0
+ 2133 0042 07D0     		beq	.L160
+ 2134 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2135 0046 012B     		cmp	r3, #1
+ 2136 0048 04D0     		beq	.L160
+ 2137 004a 4FF44671 		mov	r1, #792
+ 2138 004e 1248     		ldr	r0, .L164+20
+ 2139 0050 FFF7FEFF 		bl	assert_failed
+ 2140              	.L160:
+ 2141 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2142 0056 002B     		cmp	r3, #0
+ 2143 0058 08D0     		beq	.L161
+ 2144 005a 7B68     		ldr	r3, [r7, #4]
+ 2145 005c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2146 005e 9BB2     		uxth	r3, r3
+ 2147 0060 43F40063 		orr	r3, r3, #2048
+ 2148 0064 9AB2     		uxth	r2, r3
+ 2149 0066 7B68     		ldr	r3, [r7, #4]
+ 2150 0068 9A82     		strh	r2, [r3, #20]	@ movhi
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 38
+
+
+ 2151 006a 07E0     		b	.L163
+ 2152              	.L161:
+ 2153 006c 7B68     		ldr	r3, [r7, #4]
+ 2154 006e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2155 0070 9BB2     		uxth	r3, r3
+ 2156 0072 23F40063 		bic	r3, r3, #2048
+ 2157 0076 9AB2     		uxth	r2, r3
+ 2158 0078 7B68     		ldr	r3, [r7, #4]
+ 2159 007a 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2160              	.L163:
+ 2161 007c 00BF     		nop
+ 2162 007e 0837     		adds	r7, r7, #8
+ 2163 0080 BD46     		mov	sp, r7
+ 2164              		@ sp needed
+ 2165 0082 80BD     		pop	{r7, pc}
+ 2166              	.L165:
+ 2167              		.align	2
+ 2168              	.L164:
+ 2169 0084 00380140 		.word	1073821696
+ 2170 0088 00440040 		.word	1073759232
+ 2171 008c 00480040 		.word	1073760256
+ 2172 0090 004C0040 		.word	1073761280
+ 2173 0094 00500040 		.word	1073762304
+ 2174 0098 00000000 		.word	.LC0
+ 2176              		.section	.text.USART_IrDAConfig,"ax",%progbits
+ 2177              		.align	1
+ 2178              		.global	USART_IrDAConfig
+ 2179              		.syntax unified
+ 2180              		.thumb
+ 2181              		.thumb_func
+ 2183              	USART_IrDAConfig:
+ 2184              		@ args = 0, pretend = 0, frame = 8
+ 2185              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2186 0000 80B5     		push	{r7, lr}
+ 2187 0002 82B0     		sub	sp, sp, #8
+ 2188 0004 00AF     		add	r7, sp, #0
+ 2189 0006 7860     		str	r0, [r7, #4]
+ 2190 0008 0B46     		mov	r3, r1
+ 2191 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 2192 000c 7B68     		ldr	r3, [r7, #4]
+ 2193 000e 1B4A     		ldr	r2, .L169
+ 2194 0010 9342     		cmp	r3, r2
+ 2195 0012 14D0     		beq	.L167
+ 2196 0014 7B68     		ldr	r3, [r7, #4]
+ 2197 0016 1A4A     		ldr	r2, .L169+4
+ 2198 0018 9342     		cmp	r3, r2
+ 2199 001a 10D0     		beq	.L167
+ 2200 001c 7B68     		ldr	r3, [r7, #4]
+ 2201 001e 194A     		ldr	r2, .L169+8
+ 2202 0020 9342     		cmp	r3, r2
+ 2203 0022 0CD0     		beq	.L167
+ 2204 0024 7B68     		ldr	r3, [r7, #4]
+ 2205 0026 184A     		ldr	r2, .L169+12
+ 2206 0028 9342     		cmp	r3, r2
+ 2207 002a 08D0     		beq	.L167
+ 2208 002c 7B68     		ldr	r3, [r7, #4]
+ 2209 002e 174A     		ldr	r2, .L169+16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 39
+
+
+ 2210 0030 9342     		cmp	r3, r2
+ 2211 0032 04D0     		beq	.L167
+ 2212 0034 4FF44D71 		mov	r1, #820
+ 2213 0038 1548     		ldr	r0, .L169+20
+ 2214 003a FFF7FEFF 		bl	assert_failed
+ 2215              	.L167:
+ 2216 003e 7B88     		ldrh	r3, [r7, #2]
+ 2217 0040 042B     		cmp	r3, #4
+ 2218 0042 07D0     		beq	.L168
+ 2219 0044 7B88     		ldrh	r3, [r7, #2]
+ 2220 0046 002B     		cmp	r3, #0
+ 2221 0048 04D0     		beq	.L168
+ 2222 004a 40F23531 		movw	r1, #821
+ 2223 004e 1048     		ldr	r0, .L169+20
+ 2224 0050 FFF7FEFF 		bl	assert_failed
+ 2225              	.L168:
+ 2226 0054 7B68     		ldr	r3, [r7, #4]
+ 2227 0056 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2228 0058 9BB2     		uxth	r3, r3
+ 2229 005a 23F00403 		bic	r3, r3, #4
+ 2230 005e 9AB2     		uxth	r2, r3
+ 2231 0060 7B68     		ldr	r3, [r7, #4]
+ 2232 0062 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2233 0064 7B68     		ldr	r3, [r7, #4]
+ 2234 0066 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2235 0068 9AB2     		uxth	r2, r3
+ 2236 006a 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 2237 006c 1343     		orrs	r3, r3, r2
+ 2238 006e 9AB2     		uxth	r2, r3
+ 2239 0070 7B68     		ldr	r3, [r7, #4]
+ 2240 0072 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2241 0074 00BF     		nop
+ 2242 0076 0837     		adds	r7, r7, #8
+ 2243 0078 BD46     		mov	sp, r7
+ 2244              		@ sp needed
+ 2245 007a 80BD     		pop	{r7, pc}
+ 2246              	.L170:
+ 2247              		.align	2
+ 2248              	.L169:
+ 2249 007c 00380140 		.word	1073821696
+ 2250 0080 00440040 		.word	1073759232
+ 2251 0084 00480040 		.word	1073760256
+ 2252 0088 004C0040 		.word	1073761280
+ 2253 008c 00500040 		.word	1073762304
+ 2254 0090 00000000 		.word	.LC0
+ 2256              		.section	.text.USART_IrDACmd,"ax",%progbits
+ 2257              		.align	1
+ 2258              		.global	USART_IrDACmd
+ 2259              		.syntax unified
+ 2260              		.thumb
+ 2261              		.thumb_func
+ 2263              	USART_IrDACmd:
+ 2264              		@ args = 0, pretend = 0, frame = 8
+ 2265              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2266 0000 80B5     		push	{r7, lr}
+ 2267 0002 82B0     		sub	sp, sp, #8
+ 2268 0004 00AF     		add	r7, sp, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 40
+
+
+ 2269 0006 7860     		str	r0, [r7, #4]
+ 2270 0008 0B46     		mov	r3, r1
+ 2271 000a FB70     		strb	r3, [r7, #3]
+ 2272 000c 7B68     		ldr	r3, [r7, #4]
+ 2273 000e 1D4A     		ldr	r2, .L177
+ 2274 0010 9342     		cmp	r3, r2
+ 2275 0012 14D0     		beq	.L172
+ 2276 0014 7B68     		ldr	r3, [r7, #4]
+ 2277 0016 1C4A     		ldr	r2, .L177+4
+ 2278 0018 9342     		cmp	r3, r2
+ 2279 001a 10D0     		beq	.L172
+ 2280 001c 7B68     		ldr	r3, [r7, #4]
+ 2281 001e 1B4A     		ldr	r2, .L177+8
+ 2282 0020 9342     		cmp	r3, r2
+ 2283 0022 0CD0     		beq	.L172
+ 2284 0024 7B68     		ldr	r3, [r7, #4]
+ 2285 0026 1A4A     		ldr	r2, .L177+12
+ 2286 0028 9342     		cmp	r3, r2
+ 2287 002a 08D0     		beq	.L172
+ 2288 002c 7B68     		ldr	r3, [r7, #4]
+ 2289 002e 194A     		ldr	r2, .L177+16
+ 2290 0030 9342     		cmp	r3, r2
+ 2291 0032 04D0     		beq	.L172
+ 2292 0034 40F24731 		movw	r1, #839
+ 2293 0038 1748     		ldr	r0, .L177+20
+ 2294 003a FFF7FEFF 		bl	assert_failed
+ 2295              	.L172:
+ 2296 003e FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2297 0040 002B     		cmp	r3, #0
+ 2298 0042 07D0     		beq	.L173
+ 2299 0044 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2300 0046 012B     		cmp	r3, #1
+ 2301 0048 04D0     		beq	.L173
+ 2302 004a 4FF45271 		mov	r1, #840
+ 2303 004e 1248     		ldr	r0, .L177+20
+ 2304 0050 FFF7FEFF 		bl	assert_failed
+ 2305              	.L173:
+ 2306 0054 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 2307 0056 002B     		cmp	r3, #0
+ 2308 0058 08D0     		beq	.L174
+ 2309 005a 7B68     		ldr	r3, [r7, #4]
+ 2310 005c 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2311 005e 9BB2     		uxth	r3, r3
+ 2312 0060 43F00203 		orr	r3, r3, #2
+ 2313 0064 9AB2     		uxth	r2, r3
+ 2314 0066 7B68     		ldr	r3, [r7, #4]
+ 2315 0068 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2316 006a 07E0     		b	.L176
+ 2317              	.L174:
+ 2318 006c 7B68     		ldr	r3, [r7, #4]
+ 2319 006e 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2320 0070 9BB2     		uxth	r3, r3
+ 2321 0072 23F00203 		bic	r3, r3, #2
+ 2322 0076 9AB2     		uxth	r2, r3
+ 2323 0078 7B68     		ldr	r3, [r7, #4]
+ 2324 007a 9A82     		strh	r2, [r3, #20]	@ movhi
+ 2325              	.L176:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 41
+
+
+ 2326 007c 00BF     		nop
+ 2327 007e 0837     		adds	r7, r7, #8
+ 2328 0080 BD46     		mov	sp, r7
+ 2329              		@ sp needed
+ 2330 0082 80BD     		pop	{r7, pc}
+ 2331              	.L178:
+ 2332              		.align	2
+ 2333              	.L177:
+ 2334 0084 00380140 		.word	1073821696
+ 2335 0088 00440040 		.word	1073759232
+ 2336 008c 00480040 		.word	1073760256
+ 2337 0090 004C0040 		.word	1073761280
+ 2338 0094 00500040 		.word	1073762304
+ 2339 0098 00000000 		.word	.LC0
+ 2341              		.section	.text.USART_GetFlagStatus,"ax",%progbits
+ 2342              		.align	1
+ 2343              		.global	USART_GetFlagStatus
+ 2344              		.syntax unified
+ 2345              		.thumb
+ 2346              		.thumb_func
+ 2348              	USART_GetFlagStatus:
+ 2349              		@ args = 0, pretend = 0, frame = 16
+ 2350              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2351 0000 80B5     		push	{r7, lr}
+ 2352 0002 84B0     		sub	sp, sp, #16
+ 2353 0004 00AF     		add	r7, sp, #0
+ 2354 0006 7860     		str	r0, [r7, #4]
+ 2355 0008 0B46     		mov	r3, r1
+ 2356 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 2357 000c 0023     		movs	r3, #0
+ 2358 000e FB73     		strb	r3, [r7, #15]
+ 2359 0010 7B68     		ldr	r3, [r7, #4]
+ 2360 0012 324A     		ldr	r2, .L186
+ 2361 0014 9342     		cmp	r3, r2
+ 2362 0016 14D0     		beq	.L180
+ 2363 0018 7B68     		ldr	r3, [r7, #4]
+ 2364 001a 314A     		ldr	r2, .L186+4
+ 2365 001c 9342     		cmp	r3, r2
+ 2366 001e 10D0     		beq	.L180
+ 2367 0020 7B68     		ldr	r3, [r7, #4]
+ 2368 0022 304A     		ldr	r2, .L186+8
+ 2369 0024 9342     		cmp	r3, r2
+ 2370 0026 0CD0     		beq	.L180
+ 2371 0028 7B68     		ldr	r3, [r7, #4]
+ 2372 002a 2F4A     		ldr	r2, .L186+12
+ 2373 002c 9342     		cmp	r3, r2
+ 2374 002e 08D0     		beq	.L180
+ 2375 0030 7B68     		ldr	r3, [r7, #4]
+ 2376 0032 2E4A     		ldr	r2, .L186+16
+ 2377 0034 9342     		cmp	r3, r2
+ 2378 0036 04D0     		beq	.L180
+ 2379 0038 40F26D31 		movw	r1, #877
+ 2380 003c 2C48     		ldr	r0, .L186+20
+ 2381 003e FFF7FEFF 		bl	assert_failed
+ 2382              	.L180:
+ 2383 0042 7B88     		ldrh	r3, [r7, #2]
+ 2384 0044 012B     		cmp	r3, #1
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 42
+
+
+ 2385 0046 21D0     		beq	.L181
+ 2386 0048 7B88     		ldrh	r3, [r7, #2]
+ 2387 004a 802B     		cmp	r3, #128
+ 2388 004c 1ED0     		beq	.L181
+ 2389 004e 7B88     		ldrh	r3, [r7, #2]
+ 2390 0050 402B     		cmp	r3, #64
+ 2391 0052 1BD0     		beq	.L181
+ 2392 0054 7B88     		ldrh	r3, [r7, #2]
+ 2393 0056 202B     		cmp	r3, #32
+ 2394 0058 18D0     		beq	.L181
+ 2395 005a 7B88     		ldrh	r3, [r7, #2]
+ 2396 005c 102B     		cmp	r3, #16
+ 2397 005e 15D0     		beq	.L181
+ 2398 0060 7B88     		ldrh	r3, [r7, #2]
+ 2399 0062 B3F5807F 		cmp	r3, #256
+ 2400 0066 11D0     		beq	.L181
+ 2401 0068 7B88     		ldrh	r3, [r7, #2]
+ 2402 006a B3F5007F 		cmp	r3, #512
+ 2403 006e 0DD0     		beq	.L181
+ 2404 0070 7B88     		ldrh	r3, [r7, #2]
+ 2405 0072 082B     		cmp	r3, #8
+ 2406 0074 0AD0     		beq	.L181
+ 2407 0076 7B88     		ldrh	r3, [r7, #2]
+ 2408 0078 042B     		cmp	r3, #4
+ 2409 007a 07D0     		beq	.L181
+ 2410 007c 7B88     		ldrh	r3, [r7, #2]
+ 2411 007e 022B     		cmp	r3, #2
+ 2412 0080 04D0     		beq	.L181
+ 2413 0082 40F26E31 		movw	r1, #878
+ 2414 0086 1A48     		ldr	r0, .L186+20
+ 2415 0088 FFF7FEFF 		bl	assert_failed
+ 2416              	.L181:
+ 2417 008c 7B88     		ldrh	r3, [r7, #2]
+ 2418 008e B3F5007F 		cmp	r3, #512
+ 2419 0092 10D1     		bne	.L182
+ 2420 0094 7B68     		ldr	r3, [r7, #4]
+ 2421 0096 114A     		ldr	r2, .L186
+ 2422 0098 9342     		cmp	r3, r2
+ 2423 009a 0CD0     		beq	.L182
+ 2424 009c 7B68     		ldr	r3, [r7, #4]
+ 2425 009e 104A     		ldr	r2, .L186+4
+ 2426 00a0 9342     		cmp	r3, r2
+ 2427 00a2 08D0     		beq	.L182
+ 2428 00a4 7B68     		ldr	r3, [r7, #4]
+ 2429 00a6 0F4A     		ldr	r2, .L186+8
+ 2430 00a8 9342     		cmp	r3, r2
+ 2431 00aa 04D0     		beq	.L182
+ 2432 00ac 40F27231 		movw	r1, #882
+ 2433 00b0 0F48     		ldr	r0, .L186+20
+ 2434 00b2 FFF7FEFF 		bl	assert_failed
+ 2435              	.L182:
+ 2436 00b6 7B68     		ldr	r3, [r7, #4]
+ 2437 00b8 1B88     		ldrh	r3, [r3]	@ movhi
+ 2438 00ba 9AB2     		uxth	r2, r3
+ 2439 00bc 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 2440 00be 1340     		ands	r3, r3, r2
+ 2441 00c0 9BB2     		uxth	r3, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 43
+
+
+ 2442 00c2 002B     		cmp	r3, #0
+ 2443 00c4 02D0     		beq	.L183
+ 2444 00c6 0123     		movs	r3, #1
+ 2445 00c8 FB73     		strb	r3, [r7, #15]
+ 2446 00ca 01E0     		b	.L184
+ 2447              	.L183:
+ 2448 00cc 0023     		movs	r3, #0
+ 2449 00ce FB73     		strb	r3, [r7, #15]
+ 2450              	.L184:
+ 2451 00d0 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 2452 00d2 1846     		mov	r0, r3
+ 2453 00d4 1037     		adds	r7, r7, #16
+ 2454 00d6 BD46     		mov	sp, r7
+ 2455              		@ sp needed
+ 2456 00d8 80BD     		pop	{r7, pc}
+ 2457              	.L187:
+ 2458 00da 00BF     		.align	2
+ 2459              	.L186:
+ 2460 00dc 00380140 		.word	1073821696
+ 2461 00e0 00440040 		.word	1073759232
+ 2462 00e4 00480040 		.word	1073760256
+ 2463 00e8 004C0040 		.word	1073761280
+ 2464 00ec 00500040 		.word	1073762304
+ 2465 00f0 00000000 		.word	.LC0
+ 2467              		.section	.text.USART_ClearFlag,"ax",%progbits
+ 2468              		.align	1
+ 2469              		.global	USART_ClearFlag
+ 2470              		.syntax unified
+ 2471              		.thumb
+ 2472              		.thumb_func
+ 2474              	USART_ClearFlag:
+ 2475              		@ args = 0, pretend = 0, frame = 8
+ 2476              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2477 0000 80B5     		push	{r7, lr}
+ 2478 0002 82B0     		sub	sp, sp, #8
+ 2479 0004 00AF     		add	r7, sp, #0
+ 2480 0006 7860     		str	r0, [r7, #4]
+ 2481 0008 0B46     		mov	r3, r1
+ 2482 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 2483 000c 7B68     		ldr	r3, [r7, #4]
+ 2484 000e 224A     		ldr	r2, .L193
+ 2485 0010 9342     		cmp	r3, r2
+ 2486 0012 14D0     		beq	.L189
+ 2487 0014 7B68     		ldr	r3, [r7, #4]
+ 2488 0016 214A     		ldr	r2, .L193+4
+ 2489 0018 9342     		cmp	r3, r2
+ 2490 001a 10D0     		beq	.L189
+ 2491 001c 7B68     		ldr	r3, [r7, #4]
+ 2492 001e 204A     		ldr	r2, .L193+8
+ 2493 0020 9342     		cmp	r3, r2
+ 2494 0022 0CD0     		beq	.L189
+ 2495 0024 7B68     		ldr	r3, [r7, #4]
+ 2496 0026 1F4A     		ldr	r2, .L193+12
+ 2497 0028 9342     		cmp	r3, r2
+ 2498 002a 08D0     		beq	.L189
+ 2499 002c 7B68     		ldr	r3, [r7, #4]
+ 2500 002e 1E4A     		ldr	r2, .L193+16
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 44
+
+
+ 2501 0030 9342     		cmp	r3, r2
+ 2502 0032 04D0     		beq	.L189
+ 2503 0034 40F29D31 		movw	r1, #925
+ 2504 0038 1C48     		ldr	r0, .L193+20
+ 2505 003a FFF7FEFF 		bl	assert_failed
+ 2506              	.L189:
+ 2507 003e 7A88     		ldrh	r2, [r7, #2]
+ 2508 0040 4FF69F43 		movw	r3, #64671
+ 2509 0044 1340     		ands	r3, r3, r2
+ 2510 0046 002B     		cmp	r3, #0
+ 2511 0048 02D1     		bne	.L190
+ 2512 004a 7B88     		ldrh	r3, [r7, #2]
+ 2513 004c 002B     		cmp	r3, #0
+ 2514 004e 04D1     		bne	.L191
+ 2515              	.L190:
+ 2516 0050 40F29E31 		movw	r1, #926
+ 2517 0054 1548     		ldr	r0, .L193+20
+ 2518 0056 FFF7FEFF 		bl	assert_failed
+ 2519              	.L191:
+ 2520 005a 7B88     		ldrh	r3, [r7, #2]
+ 2521 005c 03F40073 		and	r3, r3, #512
+ 2522 0060 002B     		cmp	r3, #0
+ 2523 0062 10D0     		beq	.L192
+ 2524 0064 7B68     		ldr	r3, [r7, #4]
+ 2525 0066 0C4A     		ldr	r2, .L193
+ 2526 0068 9342     		cmp	r3, r2
+ 2527 006a 0CD0     		beq	.L192
+ 2528 006c 7B68     		ldr	r3, [r7, #4]
+ 2529 006e 0B4A     		ldr	r2, .L193+4
+ 2530 0070 9342     		cmp	r3, r2
+ 2531 0072 08D0     		beq	.L192
+ 2532 0074 7B68     		ldr	r3, [r7, #4]
+ 2533 0076 0A4A     		ldr	r2, .L193+8
+ 2534 0078 9342     		cmp	r3, r2
+ 2535 007a 04D0     		beq	.L192
+ 2536 007c 40F2A231 		movw	r1, #930
+ 2537 0080 0A48     		ldr	r0, .L193+20
+ 2538 0082 FFF7FEFF 		bl	assert_failed
+ 2539              	.L192:
+ 2540 0086 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 2541 0088 DB43     		mvns	r3, r3
+ 2542 008a 9AB2     		uxth	r2, r3
+ 2543 008c 7B68     		ldr	r3, [r7, #4]
+ 2544 008e 1A80     		strh	r2, [r3]	@ movhi
+ 2545 0090 00BF     		nop
+ 2546 0092 0837     		adds	r7, r7, #8
+ 2547 0094 BD46     		mov	sp, r7
+ 2548              		@ sp needed
+ 2549 0096 80BD     		pop	{r7, pc}
+ 2550              	.L194:
+ 2551              		.align	2
+ 2552              	.L193:
+ 2553 0098 00380140 		.word	1073821696
+ 2554 009c 00440040 		.word	1073759232
+ 2555 00a0 00480040 		.word	1073760256
+ 2556 00a4 004C0040 		.word	1073761280
+ 2557 00a8 00500040 		.word	1073762304
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 45
+
+
+ 2558 00ac 00000000 		.word	.LC0
+ 2560              		.section	.text.USART_GetITStatus,"ax",%progbits
+ 2561              		.align	1
+ 2562              		.global	USART_GetITStatus
+ 2563              		.syntax unified
+ 2564              		.thumb
+ 2565              		.thumb_func
+ 2567              	USART_GetITStatus:
+ 2568              		@ args = 0, pretend = 0, frame = 24
+ 2569              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2570 0000 80B5     		push	{r7, lr}
+ 2571 0002 86B0     		sub	sp, sp, #24
+ 2572 0004 00AF     		add	r7, sp, #0
+ 2573 0006 7860     		str	r0, [r7, #4]
+ 2574 0008 0B46     		mov	r3, r1
+ 2575 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 2576 000c 0023     		movs	r3, #0
+ 2577 000e FB60     		str	r3, [r7, #12]
+ 2578 0010 0023     		movs	r3, #0
+ 2579 0012 7B61     		str	r3, [r7, #20]
+ 2580 0014 0023     		movs	r3, #0
+ 2581 0016 BB60     		str	r3, [r7, #8]
+ 2582 0018 0023     		movs	r3, #0
+ 2583 001a FB74     		strb	r3, [r7, #19]
+ 2584 001c 7B68     		ldr	r3, [r7, #4]
+ 2585 001e 5A4A     		ldr	r2, .L205
+ 2586 0020 9342     		cmp	r3, r2
+ 2587 0022 14D0     		beq	.L196
+ 2588 0024 7B68     		ldr	r3, [r7, #4]
+ 2589 0026 594A     		ldr	r2, .L205+4
+ 2590 0028 9342     		cmp	r3, r2
+ 2591 002a 10D0     		beq	.L196
+ 2592 002c 7B68     		ldr	r3, [r7, #4]
+ 2593 002e 584A     		ldr	r2, .L205+8
+ 2594 0030 9342     		cmp	r3, r2
+ 2595 0032 0CD0     		beq	.L196
+ 2596 0034 7B68     		ldr	r3, [r7, #4]
+ 2597 0036 574A     		ldr	r2, .L205+12
+ 2598 0038 9342     		cmp	r3, r2
+ 2599 003a 08D0     		beq	.L196
+ 2600 003c 7B68     		ldr	r3, [r7, #4]
+ 2601 003e 564A     		ldr	r2, .L205+16
+ 2602 0040 9342     		cmp	r3, r2
+ 2603 0042 04D0     		beq	.L196
+ 2604 0044 40F2C131 		movw	r1, #961
+ 2605 0048 5448     		ldr	r0, .L205+20
+ 2606 004a FFF7FEFF 		bl	assert_failed
+ 2607              	.L196:
+ 2608 004e 7B88     		ldrh	r3, [r7, #2]
+ 2609 0050 282B     		cmp	r3, #40
+ 2610 0052 37D0     		beq	.L197
+ 2611 0054 7B88     		ldrh	r3, [r7, #2]
+ 2612 0056 40F22772 		movw	r2, #1831
+ 2613 005a 9342     		cmp	r3, r2
+ 2614 005c 32D0     		beq	.L197
+ 2615 005e 7B88     		ldrh	r3, [r7, #2]
+ 2616 0060 40F22662 		movw	r2, #1574
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 46
+
+
+ 2617 0064 9342     		cmp	r3, r2
+ 2618 0066 2DD0     		beq	.L197
+ 2619 0068 7B88     		ldrh	r3, [r7, #2]
+ 2620 006a 40F22552 		movw	r2, #1317
+ 2621 006e 9342     		cmp	r3, r2
+ 2622 0070 28D0     		beq	.L197
+ 2623 0072 7B88     		ldrh	r3, [r7, #2]
+ 2624 0074 40F22442 		movw	r2, #1060
+ 2625 0078 9342     		cmp	r3, r2
+ 2626 007a 23D0     		beq	.L197
+ 2627 007c 7B88     		ldrh	r3, [r7, #2]
+ 2628 007e 40F64602 		movw	r2, #2118
+ 2629 0082 9342     		cmp	r3, r2
+ 2630 0084 1ED0     		beq	.L197
+ 2631 0086 7B88     		ldrh	r3, [r7, #2]
+ 2632 0088 40F66A12 		movw	r2, #2410
+ 2633 008c 9342     		cmp	r3, r2
+ 2634 008e 19D0     		beq	.L197
+ 2635 0090 7B88     		ldrh	r3, [r7, #2]
+ 2636 0092 B3F5587F 		cmp	r3, #864
+ 2637 0096 15D0     		beq	.L197
+ 2638 0098 7B88     		ldrh	r3, [r7, #2]
+ 2639 009a 40F22532 		movw	r2, #805
+ 2640 009e 9342     		cmp	r3, r2
+ 2641 00a0 10D0     		beq	.L197
+ 2642 00a2 7B88     		ldrh	r3, [r7, #2]
+ 2643 00a4 B3F5587F 		cmp	r3, #864
+ 2644 00a8 0CD0     		beq	.L197
+ 2645 00aa 7B88     		ldrh	r3, [r7, #2]
+ 2646 00ac B3F5187F 		cmp	r3, #608
+ 2647 00b0 08D0     		beq	.L197
+ 2648 00b2 7B88     		ldrh	r3, [r7, #2]
+ 2649 00b4 B3F5B07F 		cmp	r3, #352
+ 2650 00b8 04D0     		beq	.L197
+ 2651 00ba 40F2C231 		movw	r1, #962
+ 2652 00be 3748     		ldr	r0, .L205+20
+ 2653 00c0 FFF7FEFF 		bl	assert_failed
+ 2654              	.L197:
+ 2655 00c4 7B88     		ldrh	r3, [r7, #2]
+ 2656 00c6 40F66A12 		movw	r2, #2410
+ 2657 00ca 9342     		cmp	r3, r2
+ 2658 00cc 10D1     		bne	.L198
+ 2659 00ce 7B68     		ldr	r3, [r7, #4]
+ 2660 00d0 2D4A     		ldr	r2, .L205
+ 2661 00d2 9342     		cmp	r3, r2
+ 2662 00d4 0CD0     		beq	.L198
+ 2663 00d6 7B68     		ldr	r3, [r7, #4]
+ 2664 00d8 2C4A     		ldr	r2, .L205+4
+ 2665 00da 9342     		cmp	r3, r2
+ 2666 00dc 08D0     		beq	.L198
+ 2667 00de 7B68     		ldr	r3, [r7, #4]
+ 2668 00e0 2B4A     		ldr	r2, .L205+8
+ 2669 00e2 9342     		cmp	r3, r2
+ 2670 00e4 04D0     		beq	.L198
+ 2671 00e6 40F2C631 		movw	r1, #966
+ 2672 00ea 2C48     		ldr	r0, .L205+20
+ 2673 00ec FFF7FEFF 		bl	assert_failed
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 47
+
+
+ 2674              	.L198:
+ 2675 00f0 7B88     		ldrh	r3, [r7, #2]	@ movhi
+ 2676 00f2 DBB2     		uxtb	r3, r3
+ 2677 00f4 5B09     		lsrs	r3, r3, #5
+ 2678 00f6 DBB2     		uxtb	r3, r3
+ 2679 00f8 BB60     		str	r3, [r7, #8]
+ 2680 00fa 7B88     		ldrh	r3, [r7, #2]
+ 2681 00fc 03F01F03 		and	r3, r3, #31
+ 2682 0100 7B61     		str	r3, [r7, #20]
+ 2683 0102 0122     		movs	r2, #1
+ 2684 0104 7B69     		ldr	r3, [r7, #20]
+ 2685 0106 02FA03F3 		lsl	r3, r2, r3
+ 2686 010a 7B61     		str	r3, [r7, #20]
+ 2687 010c BB68     		ldr	r3, [r7, #8]
+ 2688 010e 012B     		cmp	r3, #1
+ 2689 0110 07D1     		bne	.L199
+ 2690 0112 7B68     		ldr	r3, [r7, #4]
+ 2691 0114 9B89     		ldrh	r3, [r3, #12]	@ movhi
+ 2692 0116 9BB2     		uxth	r3, r3
+ 2693 0118 1A46     		mov	r2, r3
+ 2694 011a 7B69     		ldr	r3, [r7, #20]
+ 2695 011c 1340     		ands	r3, r3, r2
+ 2696 011e 7B61     		str	r3, [r7, #20]
+ 2697 0120 11E0     		b	.L200
+ 2698              	.L199:
+ 2699 0122 BB68     		ldr	r3, [r7, #8]
+ 2700 0124 022B     		cmp	r3, #2
+ 2701 0126 07D1     		bne	.L201
+ 2702 0128 7B68     		ldr	r3, [r7, #4]
+ 2703 012a 1B8A     		ldrh	r3, [r3, #16]	@ movhi
+ 2704 012c 9BB2     		uxth	r3, r3
+ 2705 012e 1A46     		mov	r2, r3
+ 2706 0130 7B69     		ldr	r3, [r7, #20]
+ 2707 0132 1340     		ands	r3, r3, r2
+ 2708 0134 7B61     		str	r3, [r7, #20]
+ 2709 0136 06E0     		b	.L200
+ 2710              	.L201:
+ 2711 0138 7B68     		ldr	r3, [r7, #4]
+ 2712 013a 9B8A     		ldrh	r3, [r3, #20]	@ movhi
+ 2713 013c 9BB2     		uxth	r3, r3
+ 2714 013e 1A46     		mov	r2, r3
+ 2715 0140 7B69     		ldr	r3, [r7, #20]
+ 2716 0142 1340     		ands	r3, r3, r2
+ 2717 0144 7B61     		str	r3, [r7, #20]
+ 2718              	.L200:
+ 2719 0146 7B88     		ldrh	r3, [r7, #2]
+ 2720 0148 1B0A     		lsrs	r3, r3, #8
+ 2721 014a 9BB2     		uxth	r3, r3
+ 2722 014c FB60     		str	r3, [r7, #12]
+ 2723 014e 0122     		movs	r2, #1
+ 2724 0150 FB68     		ldr	r3, [r7, #12]
+ 2725 0152 02FA03F3 		lsl	r3, r2, r3
+ 2726 0156 FB60     		str	r3, [r7, #12]
+ 2727 0158 7B68     		ldr	r3, [r7, #4]
+ 2728 015a 1B88     		ldrh	r3, [r3]	@ movhi
+ 2729 015c 9BB2     		uxth	r3, r3
+ 2730 015e 1A46     		mov	r2, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 48
+
+
+ 2731 0160 FB68     		ldr	r3, [r7, #12]
+ 2732 0162 1340     		ands	r3, r3, r2
+ 2733 0164 FB60     		str	r3, [r7, #12]
+ 2734 0166 7B69     		ldr	r3, [r7, #20]
+ 2735 0168 002B     		cmp	r3, #0
+ 2736 016a 05D0     		beq	.L202
+ 2737 016c FB68     		ldr	r3, [r7, #12]
+ 2738 016e 002B     		cmp	r3, #0
+ 2739 0170 02D0     		beq	.L202
+ 2740 0172 0123     		movs	r3, #1
+ 2741 0174 FB74     		strb	r3, [r7, #19]
+ 2742 0176 01E0     		b	.L203
+ 2743              	.L202:
+ 2744 0178 0023     		movs	r3, #0
+ 2745 017a FB74     		strb	r3, [r7, #19]
+ 2746              	.L203:
+ 2747 017c FB7C     		ldrb	r3, [r7, #19]	@ zero_extendqisi2
+ 2748 017e 1846     		mov	r0, r3
+ 2749 0180 1837     		adds	r7, r7, #24
+ 2750 0182 BD46     		mov	sp, r7
+ 2751              		@ sp needed
+ 2752 0184 80BD     		pop	{r7, pc}
+ 2753              	.L206:
+ 2754 0186 00BF     		.align	2
+ 2755              	.L205:
+ 2756 0188 00380140 		.word	1073821696
+ 2757 018c 00440040 		.word	1073759232
+ 2758 0190 00480040 		.word	1073760256
+ 2759 0194 004C0040 		.word	1073761280
+ 2760 0198 00500040 		.word	1073762304
+ 2761 019c 00000000 		.word	.LC0
+ 2763              		.section	.text.USART_ClearITPendingBit,"ax",%progbits
+ 2764              		.align	1
+ 2765              		.global	USART_ClearITPendingBit
+ 2766              		.syntax unified
+ 2767              		.thumb
+ 2768              		.thumb_func
+ 2770              	USART_ClearITPendingBit:
+ 2771              		@ args = 0, pretend = 0, frame = 16
+ 2772              		@ frame_needed = 1, uses_anonymous_args = 0
+ 2773 0000 80B5     		push	{r7, lr}
+ 2774 0002 84B0     		sub	sp, sp, #16
+ 2775 0004 00AF     		add	r7, sp, #0
+ 2776 0006 7860     		str	r0, [r7, #4]
+ 2777 0008 0B46     		mov	r3, r1
+ 2778 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 2779 000c 0023     		movs	r3, #0
+ 2780 000e FB81     		strh	r3, [r7, #14]	@ movhi
+ 2781 0010 0023     		movs	r3, #0
+ 2782 0012 BB81     		strh	r3, [r7, #12]	@ movhi
+ 2783 0014 7B68     		ldr	r3, [r7, #4]
+ 2784 0016 2C4A     		ldr	r2, .L211
+ 2785 0018 9342     		cmp	r3, r2
+ 2786 001a 14D0     		beq	.L208
+ 2787 001c 7B68     		ldr	r3, [r7, #4]
+ 2788 001e 2B4A     		ldr	r2, .L211+4
+ 2789 0020 9342     		cmp	r3, r2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 49
+
+
+ 2790 0022 10D0     		beq	.L208
+ 2791 0024 7B68     		ldr	r3, [r7, #4]
+ 2792 0026 2A4A     		ldr	r2, .L211+8
+ 2793 0028 9342     		cmp	r3, r2
+ 2794 002a 0CD0     		beq	.L208
+ 2795 002c 7B68     		ldr	r3, [r7, #4]
+ 2796 002e 294A     		ldr	r2, .L211+12
+ 2797 0030 9342     		cmp	r3, r2
+ 2798 0032 08D0     		beq	.L208
+ 2799 0034 7B68     		ldr	r3, [r7, #4]
+ 2800 0036 284A     		ldr	r2, .L211+16
+ 2801 0038 9342     		cmp	r3, r2
+ 2802 003a 04D0     		beq	.L208
+ 2803 003c 40F20A41 		movw	r1, #1034
+ 2804 0040 2648     		ldr	r0, .L211+20
+ 2805 0042 FFF7FEFF 		bl	assert_failed
+ 2806              	.L208:
+ 2807 0046 7B88     		ldrh	r3, [r7, #2]
+ 2808 0048 40F22662 		movw	r2, #1574
+ 2809 004c 9342     		cmp	r3, r2
+ 2810 004e 13D0     		beq	.L209
+ 2811 0050 7B88     		ldrh	r3, [r7, #2]
+ 2812 0052 40F22552 		movw	r2, #1317
+ 2813 0056 9342     		cmp	r3, r2
+ 2814 0058 0ED0     		beq	.L209
+ 2815 005a 7B88     		ldrh	r3, [r7, #2]
+ 2816 005c 40F64602 		movw	r2, #2118
+ 2817 0060 9342     		cmp	r3, r2
+ 2818 0062 09D0     		beq	.L209
+ 2819 0064 7B88     		ldrh	r3, [r7, #2]
+ 2820 0066 40F66A12 		movw	r2, #2410
+ 2821 006a 9342     		cmp	r3, r2
+ 2822 006c 04D0     		beq	.L209
+ 2823 006e 40F20B41 		movw	r1, #1035
+ 2824 0072 1A48     		ldr	r0, .L211+20
+ 2825 0074 FFF7FEFF 		bl	assert_failed
+ 2826              	.L209:
+ 2827 0078 7B88     		ldrh	r3, [r7, #2]
+ 2828 007a 40F66A12 		movw	r2, #2410
+ 2829 007e 9342     		cmp	r3, r2
+ 2830 0080 10D1     		bne	.L210
+ 2831 0082 7B68     		ldr	r3, [r7, #4]
+ 2832 0084 104A     		ldr	r2, .L211
+ 2833 0086 9342     		cmp	r3, r2
+ 2834 0088 0CD0     		beq	.L210
+ 2835 008a 7B68     		ldr	r3, [r7, #4]
+ 2836 008c 0F4A     		ldr	r2, .L211+4
+ 2837 008e 9342     		cmp	r3, r2
+ 2838 0090 08D0     		beq	.L210
+ 2839 0092 7B68     		ldr	r3, [r7, #4]
+ 2840 0094 0E4A     		ldr	r2, .L211+8
+ 2841 0096 9342     		cmp	r3, r2
+ 2842 0098 04D0     		beq	.L210
+ 2843 009a 40F20F41 		movw	r1, #1039
+ 2844 009e 0F48     		ldr	r0, .L211+20
+ 2845 00a0 FFF7FEFF 		bl	assert_failed
+ 2846              	.L210:
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 50
+
+
+ 2847 00a4 7B88     		ldrh	r3, [r7, #2]
+ 2848 00a6 1B0A     		lsrs	r3, r3, #8
+ 2849 00a8 FB81     		strh	r3, [r7, #14]	@ movhi
+ 2850 00aa FB89     		ldrh	r3, [r7, #14]
+ 2851 00ac 0122     		movs	r2, #1
+ 2852 00ae 02FA03F3 		lsl	r3, r2, r3
+ 2853 00b2 BB81     		strh	r3, [r7, #12]	@ movhi
+ 2854 00b4 BB89     		ldrh	r3, [r7, #12]	@ movhi
+ 2855 00b6 DB43     		mvns	r3, r3
+ 2856 00b8 9AB2     		uxth	r2, r3
+ 2857 00ba 7B68     		ldr	r3, [r7, #4]
+ 2858 00bc 1A80     		strh	r2, [r3]	@ movhi
+ 2859 00be 00BF     		nop
+ 2860 00c0 1037     		adds	r7, r7, #16
+ 2861 00c2 BD46     		mov	sp, r7
+ 2862              		@ sp needed
+ 2863 00c4 80BD     		pop	{r7, pc}
+ 2864              	.L212:
+ 2865 00c6 00BF     		.align	2
+ 2866              	.L211:
+ 2867 00c8 00380140 		.word	1073821696
+ 2868 00cc 00440040 		.word	1073759232
+ 2869 00d0 00480040 		.word	1073760256
+ 2870 00d4 004C0040 		.word	1073761280
+ 2871 00d8 00500040 		.word	1073762304
+ 2872 00dc 00000000 		.word	.LC0
+ 2874              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 51
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_usart.c
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:20     .text.USART_DeInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:26     .text.USART_DeInit:00000000 USART_DeInit
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:124    .text.USART_DeInit:000000d4 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:132    .text.USART_Init:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:138    .text.USART_Init:00000000 USART_Init
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:440    .text.USART_Init:00000270 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:449    .text.USART_Init:00000290 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:472    .text.USART_Init:000002b8 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:475    .text.USART_StructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:481    .text.USART_StructInit:00000000 USART_StructInit
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:515    .text.USART_ClockInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:521    .text.USART_ClockInit:00000000 USART_ClockInit
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:633    .text.USART_ClockInit:000000e8 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:639    .text.USART_ClockStructInit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:645    .text.USART_ClockStructInit:00000000 USART_ClockStructInit
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:673    .text.USART_Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:679    .text.USART_Cmd:00000000 USART_Cmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:750    .text.USART_Cmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:758    .text.USART_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:764    .text.USART_ITConfig:00000000 USART_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:932    .text.USART_ITConfig:00000154 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:940    .text.USART_DMACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:946    .text.USART_DMACmd:00000000 USART_DMACmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1036   .text.USART_DMACmd:000000a8 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1044   .text.USART_SetAddress:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1050   .text.USART_SetAddress:00000000 USART_SetAddress
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1114   .text.USART_SetAddress:00000078 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1122   .text.USART_WakeUpConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1128   .text.USART_WakeUpConfig:00000000 USART_WakeUpConfig
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1194   .text.USART_WakeUpConfig:00000080 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1202   .text.USART_ReceiverWakeUpCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1208   .text.USART_ReceiverWakeUpCmd:00000000 USART_ReceiverWakeUpCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1279   .text.USART_ReceiverWakeUpCmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1287   .text.USART_LINBreakDetectLengthConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1293   .text.USART_LINBreakDetectLengthConfig:00000000 USART_LINBreakDetectLengthConfig
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1359   .text.USART_LINBreakDetectLengthConfig:0000007c $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1367   .text.USART_LINCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1373   .text.USART_LINCmd:00000000 USART_LINCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1444   .text.USART_LINCmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1452   .text.USART_SendData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1458   .text.USART_SendData:00000000 USART_SendData
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1511   .text.USART_SendData:00000064 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1519   .text.USART_ReceiveData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1525   .text.USART_ReceiveData:00000000 USART_ReceiveData
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1569   .text.USART_ReceiveData:00000050 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1577   .text.USART_SendBreak:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1583   .text.USART_SendBreak:00000000 USART_SendBreak
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1629   .text.USART_SendBreak:00000054 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1637   .text.USART_SetGuardTime:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1643   .text.USART_SetGuardTime:00000000 USART_SetGuardTime
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1694   .text.USART_SetGuardTime:0000005c $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1700   .text.USART_SetPrescaler:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1706   .text.USART_SetPrescaler:00000000 USART_SetPrescaler
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1763   .text.USART_SetPrescaler:00000068 $d
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccprhre9.s 			page 52
+
+
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1771   .text.USART_SmartCardCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1777   .text.USART_SmartCardCmd:00000000 USART_SmartCardCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1840   .text.USART_SmartCardCmd:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1846   .text.USART_SmartCardNACKCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1852   .text.USART_SmartCardNACKCmd:00000000 USART_SmartCardNACKCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1915   .text.USART_SmartCardNACKCmd:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1921   .text.USART_HalfDuplexCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1927   .text.USART_HalfDuplexCmd:00000000 USART_HalfDuplexCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:1998   .text.USART_HalfDuplexCmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2006   .text.USART_OverSampling8Cmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2012   .text.USART_OverSampling8Cmd:00000000 USART_OverSampling8Cmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2084   .text.USART_OverSampling8Cmd:00000088 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2092   .text.USART_OneBitMethodCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2098   .text.USART_OneBitMethodCmd:00000000 USART_OneBitMethodCmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2169   .text.USART_OneBitMethodCmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2177   .text.USART_IrDAConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2183   .text.USART_IrDAConfig:00000000 USART_IrDAConfig
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2249   .text.USART_IrDAConfig:0000007c $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2257   .text.USART_IrDACmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2263   .text.USART_IrDACmd:00000000 USART_IrDACmd
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2334   .text.USART_IrDACmd:00000084 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2342   .text.USART_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2348   .text.USART_GetFlagStatus:00000000 USART_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2460   .text.USART_GetFlagStatus:000000dc $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2468   .text.USART_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2474   .text.USART_ClearFlag:00000000 USART_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2553   .text.USART_ClearFlag:00000098 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2561   .text.USART_GetITStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2567   .text.USART_GetITStatus:00000000 USART_GetITStatus
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2756   .text.USART_GetITStatus:00000188 $d
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2764   .text.USART_ClearITPendingBit:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2770   .text.USART_ClearITPendingBit:00000000 USART_ClearITPendingBit
+C:\Users\aibai\AppData\Local\Temp\ccprhre9.s:2867   .text.USART_ClearITPendingBit:000000c8 $d
+
+UNDEFINED SYMBOLS
+assert_failed
+RCC_APB2PeriphResetCmd
+RCC_APB1PeriphResetCmd
+RCC_GetClocksFreq

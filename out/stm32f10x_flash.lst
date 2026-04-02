@@ -1,0 +1,1861 @@
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 1
+
+
+   1              		.cpu cortex-m3
+   2              		.arch armv7-m
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.file	"stm32f10x_flash.c"
+  14              		.text
+  15              		.section	.rodata
+  16              		.align	2
+  17              	.LC0:
+  18 0000 44726976 		.ascii	"Drivers/STM32F1xx_HAL_Driver/Src/stm32f10x_flash.c\000"
+  18      6572732F 
+  18      53544D33 
+  18      32463178 
+  18      785F4841 
+  19              		.section	.text.FLASH_SetLatency,"ax",%progbits
+  20              		.align	1
+  21              		.global	FLASH_SetLatency
+  22              		.syntax unified
+  23              		.thumb
+  24              		.thumb_func
+  26              	FLASH_SetLatency:
+  27              		@ args = 0, pretend = 0, frame = 16
+  28              		@ frame_needed = 1, uses_anonymous_args = 0
+  29 0000 80B5     		push	{r7, lr}
+  30 0002 84B0     		sub	sp, sp, #16
+  31 0004 00AF     		add	r7, sp, #0
+  32 0006 7860     		str	r0, [r7, #4]
+  33 0008 0023     		movs	r3, #0
+  34 000a FB60     		str	r3, [r7, #12]
+  35 000c 7B68     		ldr	r3, [r7, #4]
+  36 000e 002B     		cmp	r3, #0
+  37 0010 09D0     		beq	.L2
+  38 0012 7B68     		ldr	r3, [r7, #4]
+  39 0014 012B     		cmp	r3, #1
+  40 0016 06D0     		beq	.L2
+  41 0018 7B68     		ldr	r3, [r7, #4]
+  42 001a 022B     		cmp	r3, #2
+  43 001c 03D0     		beq	.L2
+  44 001e FD21     		movs	r1, #253
+  45 0020 0A48     		ldr	r0, .L3
+  46 0022 FFF7FEFF 		bl	assert_failed
+  47              	.L2:
+  48 0026 0A4B     		ldr	r3, .L3+4
+  49 0028 1B68     		ldr	r3, [r3]
+  50 002a FB60     		str	r3, [r7, #12]
+  51 002c FB68     		ldr	r3, [r7, #12]
+  52 002e 03F03803 		and	r3, r3, #56
+  53 0032 FB60     		str	r3, [r7, #12]
+  54 0034 FA68     		ldr	r2, [r7, #12]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 2
+
+
+  55 0036 7B68     		ldr	r3, [r7, #4]
+  56 0038 1343     		orrs	r3, r3, r2
+  57 003a FB60     		str	r3, [r7, #12]
+  58 003c 044A     		ldr	r2, .L3+4
+  59 003e FB68     		ldr	r3, [r7, #12]
+  60 0040 1360     		str	r3, [r2]
+  61 0042 00BF     		nop
+  62 0044 1037     		adds	r7, r7, #16
+  63 0046 BD46     		mov	sp, r7
+  64              		@ sp needed
+  65 0048 80BD     		pop	{r7, pc}
+  66              	.L4:
+  67 004a 00BF     		.align	2
+  68              	.L3:
+  69 004c 00000000 		.word	.LC0
+  70 0050 00200240 		.word	1073881088
+  72              		.section	.text.FLASH_HalfCycleAccessCmd,"ax",%progbits
+  73              		.align	1
+  74              		.global	FLASH_HalfCycleAccessCmd
+  75              		.syntax unified
+  76              		.thumb
+  77              		.thumb_func
+  79              	FLASH_HalfCycleAccessCmd:
+  80              		@ args = 0, pretend = 0, frame = 8
+  81              		@ frame_needed = 1, uses_anonymous_args = 0
+  82 0000 80B5     		push	{r7, lr}
+  83 0002 82B0     		sub	sp, sp, #8
+  84 0004 00AF     		add	r7, sp, #0
+  85 0006 7860     		str	r0, [r7, #4]
+  86 0008 7B68     		ldr	r3, [r7, #4]
+  87 000a 082B     		cmp	r3, #8
+  88 000c 07D0     		beq	.L6
+  89 000e 7B68     		ldr	r3, [r7, #4]
+  90 0010 002B     		cmp	r3, #0
+  91 0012 04D0     		beq	.L6
+  92 0014 4FF48B71 		mov	r1, #278
+  93 0018 0948     		ldr	r0, .L7
+  94 001a FFF7FEFF 		bl	assert_failed
+  95              	.L6:
+  96 001e 094B     		ldr	r3, .L7+4
+  97 0020 1B68     		ldr	r3, [r3]
+  98 0022 084A     		ldr	r2, .L7+4
+  99 0024 23F00803 		bic	r3, r3, #8
+ 100 0028 1360     		str	r3, [r2]
+ 101 002a 064B     		ldr	r3, .L7+4
+ 102 002c 1A68     		ldr	r2, [r3]
+ 103 002e 0549     		ldr	r1, .L7+4
+ 104 0030 7B68     		ldr	r3, [r7, #4]
+ 105 0032 1343     		orrs	r3, r3, r2
+ 106 0034 0B60     		str	r3, [r1]
+ 107 0036 00BF     		nop
+ 108 0038 0837     		adds	r7, r7, #8
+ 109 003a BD46     		mov	sp, r7
+ 110              		@ sp needed
+ 111 003c 80BD     		pop	{r7, pc}
+ 112              	.L8:
+ 113 003e 00BF     		.align	2
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 3
+
+
+ 114              	.L7:
+ 115 0040 00000000 		.word	.LC0
+ 116 0044 00200240 		.word	1073881088
+ 118              		.section	.text.FLASH_PrefetchBufferCmd,"ax",%progbits
+ 119              		.align	1
+ 120              		.global	FLASH_PrefetchBufferCmd
+ 121              		.syntax unified
+ 122              		.thumb
+ 123              		.thumb_func
+ 125              	FLASH_PrefetchBufferCmd:
+ 126              		@ args = 0, pretend = 0, frame = 8
+ 127              		@ frame_needed = 1, uses_anonymous_args = 0
+ 128 0000 80B5     		push	{r7, lr}
+ 129 0002 82B0     		sub	sp, sp, #8
+ 130 0004 00AF     		add	r7, sp, #0
+ 131 0006 7860     		str	r0, [r7, #4]
+ 132 0008 7B68     		ldr	r3, [r7, #4]
+ 133 000a 102B     		cmp	r3, #16
+ 134 000c 07D0     		beq	.L10
+ 135 000e 7B68     		ldr	r3, [r7, #4]
+ 136 0010 002B     		cmp	r3, #0
+ 137 0012 04D0     		beq	.L10
+ 138 0014 40F22911 		movw	r1, #297
+ 139 0018 0948     		ldr	r0, .L11
+ 140 001a FFF7FEFF 		bl	assert_failed
+ 141              	.L10:
+ 142 001e 094B     		ldr	r3, .L11+4
+ 143 0020 1B68     		ldr	r3, [r3]
+ 144 0022 084A     		ldr	r2, .L11+4
+ 145 0024 23F01003 		bic	r3, r3, #16
+ 146 0028 1360     		str	r3, [r2]
+ 147 002a 064B     		ldr	r3, .L11+4
+ 148 002c 1A68     		ldr	r2, [r3]
+ 149 002e 0549     		ldr	r1, .L11+4
+ 150 0030 7B68     		ldr	r3, [r7, #4]
+ 151 0032 1343     		orrs	r3, r3, r2
+ 152 0034 0B60     		str	r3, [r1]
+ 153 0036 00BF     		nop
+ 154 0038 0837     		adds	r7, r7, #8
+ 155 003a BD46     		mov	sp, r7
+ 156              		@ sp needed
+ 157 003c 80BD     		pop	{r7, pc}
+ 158              	.L12:
+ 159 003e 00BF     		.align	2
+ 160              	.L11:
+ 161 0040 00000000 		.word	.LC0
+ 162 0044 00200240 		.word	1073881088
+ 164              		.section	.text.FLASH_Unlock,"ax",%progbits
+ 165              		.align	1
+ 166              		.global	FLASH_Unlock
+ 167              		.syntax unified
+ 168              		.thumb
+ 169              		.thumb_func
+ 171              	FLASH_Unlock:
+ 172              		@ args = 0, pretend = 0, frame = 0
+ 173              		@ frame_needed = 1, uses_anonymous_args = 0
+ 174              		@ link register save eliminated.
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 4
+
+
+ 175 0000 80B4     		push	{r7}
+ 176 0002 00AF     		add	r7, sp, #0
+ 177 0004 044B     		ldr	r3, .L14
+ 178 0006 054A     		ldr	r2, .L14+4
+ 179 0008 5A60     		str	r2, [r3, #4]
+ 180 000a 034B     		ldr	r3, .L14
+ 181 000c 044A     		ldr	r2, .L14+8
+ 182 000e 5A60     		str	r2, [r3, #4]
+ 183 0010 00BF     		nop
+ 184 0012 BD46     		mov	sp, r7
+ 185              		@ sp needed
+ 186 0014 80BC     		pop	{r7}
+ 187 0016 7047     		bx	lr
+ 188              	.L15:
+ 189              		.align	2
+ 190              	.L14:
+ 191 0018 00200240 		.word	1073881088
+ 192 001c 23016745 		.word	1164378403
+ 193 0020 AB89EFCD 		.word	-839939669
+ 195              		.section	.text.FLASH_UnlockBank1,"ax",%progbits
+ 196              		.align	1
+ 197              		.global	FLASH_UnlockBank1
+ 198              		.syntax unified
+ 199              		.thumb
+ 200              		.thumb_func
+ 202              	FLASH_UnlockBank1:
+ 203              		@ args = 0, pretend = 0, frame = 0
+ 204              		@ frame_needed = 1, uses_anonymous_args = 0
+ 205              		@ link register save eliminated.
+ 206 0000 80B4     		push	{r7}
+ 207 0002 00AF     		add	r7, sp, #0
+ 208 0004 044B     		ldr	r3, .L17
+ 209 0006 054A     		ldr	r2, .L17+4
+ 210 0008 5A60     		str	r2, [r3, #4]
+ 211 000a 034B     		ldr	r3, .L17
+ 212 000c 044A     		ldr	r2, .L17+8
+ 213 000e 5A60     		str	r2, [r3, #4]
+ 214 0010 00BF     		nop
+ 215 0012 BD46     		mov	sp, r7
+ 216              		@ sp needed
+ 217 0014 80BC     		pop	{r7}
+ 218 0016 7047     		bx	lr
+ 219              	.L18:
+ 220              		.align	2
+ 221              	.L17:
+ 222 0018 00200240 		.word	1073881088
+ 223 001c 23016745 		.word	1164378403
+ 224 0020 AB89EFCD 		.word	-839939669
+ 226              		.section	.text.FLASH_Lock,"ax",%progbits
+ 227              		.align	1
+ 228              		.global	FLASH_Lock
+ 229              		.syntax unified
+ 230              		.thumb
+ 231              		.thumb_func
+ 233              	FLASH_Lock:
+ 234              		@ args = 0, pretend = 0, frame = 0
+ 235              		@ frame_needed = 1, uses_anonymous_args = 0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 5
+
+
+ 236              		@ link register save eliminated.
+ 237 0000 80B4     		push	{r7}
+ 238 0002 00AF     		add	r7, sp, #0
+ 239 0004 044B     		ldr	r3, .L20
+ 240 0006 1B69     		ldr	r3, [r3, #16]
+ 241 0008 034A     		ldr	r2, .L20
+ 242 000a 43F08003 		orr	r3, r3, #128
+ 243 000e 1361     		str	r3, [r2, #16]
+ 244 0010 00BF     		nop
+ 245 0012 BD46     		mov	sp, r7
+ 246              		@ sp needed
+ 247 0014 80BC     		pop	{r7}
+ 248 0016 7047     		bx	lr
+ 249              	.L21:
+ 250              		.align	2
+ 251              	.L20:
+ 252 0018 00200240 		.word	1073881088
+ 254              		.section	.text.FLASH_LockBank1,"ax",%progbits
+ 255              		.align	1
+ 256              		.global	FLASH_LockBank1
+ 257              		.syntax unified
+ 258              		.thumb
+ 259              		.thumb_func
+ 261              	FLASH_LockBank1:
+ 262              		@ args = 0, pretend = 0, frame = 0
+ 263              		@ frame_needed = 1, uses_anonymous_args = 0
+ 264              		@ link register save eliminated.
+ 265 0000 80B4     		push	{r7}
+ 266 0002 00AF     		add	r7, sp, #0
+ 267 0004 044B     		ldr	r3, .L23
+ 268 0006 1B69     		ldr	r3, [r3, #16]
+ 269 0008 034A     		ldr	r2, .L23
+ 270 000a 43F08003 		orr	r3, r3, #128
+ 271 000e 1361     		str	r3, [r2, #16]
+ 272 0010 00BF     		nop
+ 273 0012 BD46     		mov	sp, r7
+ 274              		@ sp needed
+ 275 0014 80BC     		pop	{r7}
+ 276 0016 7047     		bx	lr
+ 277              	.L24:
+ 278              		.align	2
+ 279              	.L23:
+ 280 0018 00200240 		.word	1073881088
+ 282              		.section	.text.FLASH_ErasePage,"ax",%progbits
+ 283              		.align	1
+ 284              		.global	FLASH_ErasePage
+ 285              		.syntax unified
+ 286              		.thumb
+ 287              		.thumb_func
+ 289              	FLASH_ErasePage:
+ 290              		@ args = 0, pretend = 0, frame = 16
+ 291              		@ frame_needed = 1, uses_anonymous_args = 0
+ 292 0000 80B5     		push	{r7, lr}
+ 293 0002 84B0     		sub	sp, sp, #16
+ 294 0004 00AF     		add	r7, sp, #0
+ 295 0006 7860     		str	r0, [r7, #4]
+ 296 0008 0423     		movs	r3, #4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 6
+
+
+ 297 000a FB73     		strb	r3, [r7, #15]
+ 298 000c 7B68     		ldr	r3, [r7, #4]
+ 299 000e B3F1006F 		cmp	r3, #134217728
+ 300 0012 03D3     		bcc	.L26
+ 301 0014 7B68     		ldr	r3, [r7, #4]
+ 302 0016 194A     		ldr	r2, .L30
+ 303 0018 9342     		cmp	r3, r2
+ 304 001a 04D9     		bls	.L27
+ 305              	.L26:
+ 306 001c 40F2A111 		movw	r1, #417
+ 307 0020 1748     		ldr	r0, .L30+4
+ 308 0022 FFF7FEFF 		bl	assert_failed
+ 309              	.L27:
+ 310 0026 4FF43020 		mov	r0, #720896
+ 311 002a FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 312 002e 0346     		mov	r3, r0
+ 313 0030 FB73     		strb	r3, [r7, #15]
+ 314 0032 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 315 0034 042B     		cmp	r3, #4
+ 316 0036 1BD1     		bne	.L28
+ 317 0038 124B     		ldr	r3, .L30+8
+ 318 003a 1B69     		ldr	r3, [r3, #16]
+ 319 003c 114A     		ldr	r2, .L30+8
+ 320 003e 43F00203 		orr	r3, r3, #2
+ 321 0042 1361     		str	r3, [r2, #16]
+ 322 0044 0F4A     		ldr	r2, .L30+8
+ 323 0046 7B68     		ldr	r3, [r7, #4]
+ 324 0048 5361     		str	r3, [r2, #20]
+ 325 004a 0E4B     		ldr	r3, .L30+8
+ 326 004c 1B69     		ldr	r3, [r3, #16]
+ 327 004e 0D4A     		ldr	r2, .L30+8
+ 328 0050 43F04003 		orr	r3, r3, #64
+ 329 0054 1361     		str	r3, [r2, #16]
+ 330 0056 4FF43020 		mov	r0, #720896
+ 331 005a FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 332 005e 0346     		mov	r3, r0
+ 333 0060 FB73     		strb	r3, [r7, #15]
+ 334 0062 084B     		ldr	r3, .L30+8
+ 335 0064 1A69     		ldr	r2, [r3, #16]
+ 336 0066 0749     		ldr	r1, .L30+8
+ 337 0068 41F6FD73 		movw	r3, #8189
+ 338 006c 1340     		ands	r3, r3, r2
+ 339 006e 0B61     		str	r3, [r1, #16]
+ 340              	.L28:
+ 341 0070 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 342 0072 1846     		mov	r0, r3
+ 343 0074 1037     		adds	r7, r7, #16
+ 344 0076 BD46     		mov	sp, r7
+ 345              		@ sp needed
+ 346 0078 80BD     		pop	{r7, pc}
+ 347              	.L31:
+ 348 007a 00BF     		.align	2
+ 349              	.L30:
+ 350 007c FEFF0F08 		.word	135266302
+ 351 0080 00000000 		.word	.LC0
+ 352 0084 00200240 		.word	1073881088
+ 354              		.section	.text.FLASH_EraseAllPages,"ax",%progbits
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 7
+
+
+ 355              		.align	1
+ 356              		.global	FLASH_EraseAllPages
+ 357              		.syntax unified
+ 358              		.thumb
+ 359              		.thumb_func
+ 361              	FLASH_EraseAllPages:
+ 362              		@ args = 0, pretend = 0, frame = 8
+ 363              		@ frame_needed = 1, uses_anonymous_args = 0
+ 364 0000 80B5     		push	{r7, lr}
+ 365 0002 82B0     		sub	sp, sp, #8
+ 366 0004 00AF     		add	r7, sp, #0
+ 367 0006 0423     		movs	r3, #4
+ 368 0008 FB71     		strb	r3, [r7, #7]
+ 369 000a 4FF43020 		mov	r0, #720896
+ 370 000e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 371 0012 0346     		mov	r3, r0
+ 372 0014 FB71     		strb	r3, [r7, #7]
+ 373 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 374 0018 042B     		cmp	r3, #4
+ 375 001a 18D1     		bne	.L33
+ 376 001c 0E4B     		ldr	r3, .L35
+ 377 001e 1B69     		ldr	r3, [r3, #16]
+ 378 0020 0D4A     		ldr	r2, .L35
+ 379 0022 43F00403 		orr	r3, r3, #4
+ 380 0026 1361     		str	r3, [r2, #16]
+ 381 0028 0B4B     		ldr	r3, .L35
+ 382 002a 1B69     		ldr	r3, [r3, #16]
+ 383 002c 0A4A     		ldr	r2, .L35
+ 384 002e 43F04003 		orr	r3, r3, #64
+ 385 0032 1361     		str	r3, [r2, #16]
+ 386 0034 4FF43020 		mov	r0, #720896
+ 387 0038 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 388 003c 0346     		mov	r3, r0
+ 389 003e FB71     		strb	r3, [r7, #7]
+ 390 0040 054B     		ldr	r3, .L35
+ 391 0042 1A69     		ldr	r2, [r3, #16]
+ 392 0044 0449     		ldr	r1, .L35
+ 393 0046 41F6FB73 		movw	r3, #8187
+ 394 004a 1340     		ands	r3, r3, r2
+ 395 004c 0B61     		str	r3, [r1, #16]
+ 396              	.L33:
+ 397 004e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 398 0050 1846     		mov	r0, r3
+ 399 0052 0837     		adds	r7, r7, #8
+ 400 0054 BD46     		mov	sp, r7
+ 401              		@ sp needed
+ 402 0056 80BD     		pop	{r7, pc}
+ 403              	.L36:
+ 404              		.align	2
+ 405              	.L35:
+ 406 0058 00200240 		.word	1073881088
+ 408              		.section	.text.FLASH_EraseAllBank1Pages,"ax",%progbits
+ 409              		.align	1
+ 410              		.global	FLASH_EraseAllBank1Pages
+ 411              		.syntax unified
+ 412              		.thumb
+ 413              		.thumb_func
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 8
+
+
+ 415              	FLASH_EraseAllBank1Pages:
+ 416              		@ args = 0, pretend = 0, frame = 8
+ 417              		@ frame_needed = 1, uses_anonymous_args = 0
+ 418 0000 80B5     		push	{r7, lr}
+ 419 0002 82B0     		sub	sp, sp, #8
+ 420 0004 00AF     		add	r7, sp, #0
+ 421 0006 0423     		movs	r3, #4
+ 422 0008 FB71     		strb	r3, [r7, #7]
+ 423 000a 4FF43020 		mov	r0, #720896
+ 424 000e FFF7FEFF 		bl	FLASH_WaitForLastBank1Operation
+ 425 0012 0346     		mov	r3, r0
+ 426 0014 FB71     		strb	r3, [r7, #7]
+ 427 0016 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 428 0018 042B     		cmp	r3, #4
+ 429 001a 18D1     		bne	.L38
+ 430 001c 0E4B     		ldr	r3, .L40
+ 431 001e 1B69     		ldr	r3, [r3, #16]
+ 432 0020 0D4A     		ldr	r2, .L40
+ 433 0022 43F00403 		orr	r3, r3, #4
+ 434 0026 1361     		str	r3, [r2, #16]
+ 435 0028 0B4B     		ldr	r3, .L40
+ 436 002a 1B69     		ldr	r3, [r3, #16]
+ 437 002c 0A4A     		ldr	r2, .L40
+ 438 002e 43F04003 		orr	r3, r3, #64
+ 439 0032 1361     		str	r3, [r2, #16]
+ 440 0034 4FF43020 		mov	r0, #720896
+ 441 0038 FFF7FEFF 		bl	FLASH_WaitForLastBank1Operation
+ 442 003c 0346     		mov	r3, r0
+ 443 003e FB71     		strb	r3, [r7, #7]
+ 444 0040 054B     		ldr	r3, .L40
+ 445 0042 1A69     		ldr	r2, [r3, #16]
+ 446 0044 0449     		ldr	r1, .L40
+ 447 0046 41F6FB73 		movw	r3, #8187
+ 448 004a 1340     		ands	r3, r3, r2
+ 449 004c 0B61     		str	r3, [r1, #16]
+ 450              	.L38:
+ 451 004e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 452 0050 1846     		mov	r0, r3
+ 453 0052 0837     		adds	r7, r7, #8
+ 454 0054 BD46     		mov	sp, r7
+ 455              		@ sp needed
+ 456 0056 80BD     		pop	{r7, pc}
+ 457              	.L41:
+ 458              		.align	2
+ 459              	.L40:
+ 460 0058 00200240 		.word	1073881088
+ 462              		.section	.text.FLASH_EraseOptionBytes,"ax",%progbits
+ 463              		.align	1
+ 464              		.global	FLASH_EraseOptionBytes
+ 465              		.syntax unified
+ 466              		.thumb
+ 467              		.thumb_func
+ 469              	FLASH_EraseOptionBytes:
+ 470              		@ args = 0, pretend = 0, frame = 8
+ 471              		@ frame_needed = 1, uses_anonymous_args = 0
+ 472 0000 80B5     		push	{r7, lr}
+ 473 0002 82B0     		sub	sp, sp, #8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 9
+
+
+ 474 0004 00AF     		add	r7, sp, #0
+ 475 0006 A523     		movs	r3, #165
+ 476 0008 FB80     		strh	r3, [r7, #6]	@ movhi
+ 477 000a 0423     		movs	r3, #4
+ 478 000c 7B71     		strb	r3, [r7, #5]
+ 479 000e FFF7FEFF 		bl	FLASH_GetReadOutProtectionStatus
+ 480 0012 0346     		mov	r3, r0
+ 481 0014 002B     		cmp	r3, #0
+ 482 0016 01D0     		beq	.L43
+ 483 0018 0023     		movs	r3, #0
+ 484 001a FB80     		strh	r3, [r7, #6]	@ movhi
+ 485              	.L43:
+ 486 001c 4FF43020 		mov	r0, #720896
+ 487 0020 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 488 0024 0346     		mov	r3, r0
+ 489 0026 7B71     		strb	r3, [r7, #5]
+ 490 0028 7B79     		ldrb	r3, [r7, #5]	@ zero_extendqisi2
+ 491 002a 042B     		cmp	r3, #4
+ 492 002c 45D1     		bne	.L44
+ 493 002e 254B     		ldr	r3, .L47
+ 494 0030 254A     		ldr	r2, .L47+4
+ 495 0032 9A60     		str	r2, [r3, #8]
+ 496 0034 234B     		ldr	r3, .L47
+ 497 0036 254A     		ldr	r2, .L47+8
+ 498 0038 9A60     		str	r2, [r3, #8]
+ 499 003a 224B     		ldr	r3, .L47
+ 500 003c 1B69     		ldr	r3, [r3, #16]
+ 501 003e 214A     		ldr	r2, .L47
+ 502 0040 43F02003 		orr	r3, r3, #32
+ 503 0044 1361     		str	r3, [r2, #16]
+ 504 0046 1F4B     		ldr	r3, .L47
+ 505 0048 1B69     		ldr	r3, [r3, #16]
+ 506 004a 1E4A     		ldr	r2, .L47
+ 507 004c 43F04003 		orr	r3, r3, #64
+ 508 0050 1361     		str	r3, [r2, #16]
+ 509 0052 4FF43020 		mov	r0, #720896
+ 510 0056 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 511 005a 0346     		mov	r3, r0
+ 512 005c 7B71     		strb	r3, [r7, #5]
+ 513 005e 7B79     		ldrb	r3, [r7, #5]	@ zero_extendqisi2
+ 514 0060 042B     		cmp	r3, #4
+ 515 0062 20D1     		bne	.L45
+ 516 0064 174B     		ldr	r3, .L47
+ 517 0066 1A69     		ldr	r2, [r3, #16]
+ 518 0068 1649     		ldr	r1, .L47
+ 519 006a 41F6DF73 		movw	r3, #8159
+ 520 006e 1340     		ands	r3, r3, r2
+ 521 0070 0B61     		str	r3, [r1, #16]
+ 522 0072 144B     		ldr	r3, .L47
+ 523 0074 1B69     		ldr	r3, [r3, #16]
+ 524 0076 134A     		ldr	r2, .L47
+ 525 0078 43F01003 		orr	r3, r3, #16
+ 526 007c 1361     		str	r3, [r2, #16]
+ 527 007e 144A     		ldr	r2, .L47+12
+ 528 0080 FB88     		ldrh	r3, [r7, #6]	@ movhi
+ 529 0082 1380     		strh	r3, [r2]	@ movhi
+ 530 0084 4FF40050 		mov	r0, #8192
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 10
+
+
+ 531 0088 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 532 008c 0346     		mov	r3, r0
+ 533 008e 7B71     		strb	r3, [r7, #5]
+ 534 0090 7B79     		ldrb	r3, [r7, #5]	@ zero_extendqisi2
+ 535 0092 052B     		cmp	r3, #5
+ 536 0094 11D0     		beq	.L44
+ 537 0096 0B4B     		ldr	r3, .L47
+ 538 0098 1A69     		ldr	r2, [r3, #16]
+ 539 009a 0A49     		ldr	r1, .L47
+ 540 009c 41F6EF73 		movw	r3, #8175
+ 541 00a0 1340     		ands	r3, r3, r2
+ 542 00a2 0B61     		str	r3, [r1, #16]
+ 543 00a4 09E0     		b	.L44
+ 544              	.L45:
+ 545 00a6 7B79     		ldrb	r3, [r7, #5]	@ zero_extendqisi2
+ 546 00a8 052B     		cmp	r3, #5
+ 547 00aa 06D0     		beq	.L44
+ 548 00ac 054B     		ldr	r3, .L47
+ 549 00ae 1A69     		ldr	r2, [r3, #16]
+ 550 00b0 0449     		ldr	r1, .L47
+ 551 00b2 41F6EF73 		movw	r3, #8175
+ 552 00b6 1340     		ands	r3, r3, r2
+ 553 00b8 0B61     		str	r3, [r1, #16]
+ 554              	.L44:
+ 555 00ba 7B79     		ldrb	r3, [r7, #5]	@ zero_extendqisi2
+ 556 00bc 1846     		mov	r0, r3
+ 557 00be 0837     		adds	r7, r7, #8
+ 558 00c0 BD46     		mov	sp, r7
+ 559              		@ sp needed
+ 560 00c2 80BD     		pop	{r7, pc}
+ 561              	.L48:
+ 562              		.align	2
+ 563              	.L47:
+ 564 00c4 00200240 		.word	1073881088
+ 565 00c8 23016745 		.word	1164378403
+ 566 00cc AB89EFCD 		.word	-839939669
+ 567 00d0 00F8FF1F 		.word	536868864
+ 569              		.section	.text.FLASH_ProgramWord,"ax",%progbits
+ 570              		.align	1
+ 571              		.global	FLASH_ProgramWord
+ 572              		.syntax unified
+ 573              		.thumb
+ 574              		.thumb_func
+ 576              	FLASH_ProgramWord:
+ 577              		@ args = 0, pretend = 0, frame = 16
+ 578              		@ frame_needed = 1, uses_anonymous_args = 0
+ 579 0000 80B5     		push	{r7, lr}
+ 580 0002 84B0     		sub	sp, sp, #16
+ 581 0004 00AF     		add	r7, sp, #0
+ 582 0006 7860     		str	r0, [r7, #4]
+ 583 0008 3960     		str	r1, [r7]
+ 584 000a 0423     		movs	r3, #4
+ 585 000c FB73     		strb	r3, [r7, #15]
+ 586 000e 0023     		movs	r3, #0
+ 587 0010 BB60     		str	r3, [r7, #8]
+ 588 0012 7B68     		ldr	r3, [r7, #4]
+ 589 0014 B3F1006F 		cmp	r3, #134217728
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 11
+
+
+ 590 0018 03D3     		bcc	.L50
+ 591 001a 7B68     		ldr	r3, [r7, #4]
+ 592 001c 224A     		ldr	r2, .L55
+ 593 001e 9342     		cmp	r3, r2
+ 594 0020 04D9     		bls	.L51
+ 595              	.L50:
+ 596 0022 40F2A921 		movw	r1, #681
+ 597 0026 2148     		ldr	r0, .L55+4
+ 598 0028 FFF7FEFF 		bl	assert_failed
+ 599              	.L51:
+ 600 002c 4FF40050 		mov	r0, #8192
+ 601 0030 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 602 0034 0346     		mov	r3, r0
+ 603 0036 FB73     		strb	r3, [r7, #15]
+ 604 0038 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 605 003a 042B     		cmp	r3, #4
+ 606 003c 2FD1     		bne	.L52
+ 607 003e 1C4B     		ldr	r3, .L55+8
+ 608 0040 1B69     		ldr	r3, [r3, #16]
+ 609 0042 1B4A     		ldr	r2, .L55+8
+ 610 0044 43F00103 		orr	r3, r3, #1
+ 611 0048 1361     		str	r3, [r2, #16]
+ 612 004a 7B68     		ldr	r3, [r7, #4]
+ 613 004c 3A68     		ldr	r2, [r7]
+ 614 004e 92B2     		uxth	r2, r2
+ 615 0050 1A80     		strh	r2, [r3]	@ movhi
+ 616 0052 4FF40050 		mov	r0, #8192
+ 617 0056 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 618 005a 0346     		mov	r3, r0
+ 619 005c FB73     		strb	r3, [r7, #15]
+ 620 005e FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 621 0060 042B     		cmp	r3, #4
+ 622 0062 15D1     		bne	.L53
+ 623 0064 7B68     		ldr	r3, [r7, #4]
+ 624 0066 0233     		adds	r3, r3, #2
+ 625 0068 BB60     		str	r3, [r7, #8]
+ 626 006a 3B68     		ldr	r3, [r7]
+ 627 006c 1A0C     		lsrs	r2, r3, #16
+ 628 006e BB68     		ldr	r3, [r7, #8]
+ 629 0070 92B2     		uxth	r2, r2
+ 630 0072 1A80     		strh	r2, [r3]	@ movhi
+ 631 0074 4FF40050 		mov	r0, #8192
+ 632 0078 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 633 007c 0346     		mov	r3, r0
+ 634 007e FB73     		strb	r3, [r7, #15]
+ 635 0080 0B4B     		ldr	r3, .L55+8
+ 636 0082 1A69     		ldr	r2, [r3, #16]
+ 637 0084 0A49     		ldr	r1, .L55+8
+ 638 0086 41F6FE73 		movw	r3, #8190
+ 639 008a 1340     		ands	r3, r3, r2
+ 640 008c 0B61     		str	r3, [r1, #16]
+ 641 008e 06E0     		b	.L52
+ 642              	.L53:
+ 643 0090 074B     		ldr	r3, .L55+8
+ 644 0092 1A69     		ldr	r2, [r3, #16]
+ 645 0094 0649     		ldr	r1, .L55+8
+ 646 0096 41F6FE73 		movw	r3, #8190
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 12
+
+
+ 647 009a 1340     		ands	r3, r3, r2
+ 648 009c 0B61     		str	r3, [r1, #16]
+ 649              	.L52:
+ 650 009e FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 651 00a0 1846     		mov	r0, r3
+ 652 00a2 1037     		adds	r7, r7, #16
+ 653 00a4 BD46     		mov	sp, r7
+ 654              		@ sp needed
+ 655 00a6 80BD     		pop	{r7, pc}
+ 656              	.L56:
+ 657              		.align	2
+ 658              	.L55:
+ 659 00a8 FEFF0F08 		.word	135266302
+ 660 00ac 00000000 		.word	.LC0
+ 661 00b0 00200240 		.word	1073881088
+ 663              		.section	.text.FLASH_ProgramHalfWord,"ax",%progbits
+ 664              		.align	1
+ 665              		.global	FLASH_ProgramHalfWord
+ 666              		.syntax unified
+ 667              		.thumb
+ 668              		.thumb_func
+ 670              	FLASH_ProgramHalfWord:
+ 671              		@ args = 0, pretend = 0, frame = 16
+ 672              		@ frame_needed = 1, uses_anonymous_args = 0
+ 673 0000 80B5     		push	{r7, lr}
+ 674 0002 84B0     		sub	sp, sp, #16
+ 675 0004 00AF     		add	r7, sp, #0
+ 676 0006 7860     		str	r0, [r7, #4]
+ 677 0008 0B46     		mov	r3, r1
+ 678 000a 7B80     		strh	r3, [r7, #2]	@ movhi
+ 679 000c 0423     		movs	r3, #4
+ 680 000e FB73     		strb	r3, [r7, #15]
+ 681 0010 7B68     		ldr	r3, [r7, #4]
+ 682 0012 B3F1006F 		cmp	r3, #134217728
+ 683 0016 03D3     		bcc	.L58
+ 684 0018 7B68     		ldr	r3, [r7, #4]
+ 685 001a 164A     		ldr	r2, .L62
+ 686 001c 9342     		cmp	r3, r2
+ 687 001e 04D9     		bls	.L59
+ 688              	.L58:
+ 689 0020 4FF45671 		mov	r1, #856
+ 690 0024 1448     		ldr	r0, .L62+4
+ 691 0026 FFF7FEFF 		bl	assert_failed
+ 692              	.L59:
+ 693 002a 4FF40050 		mov	r0, #8192
+ 694 002e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 695 0032 0346     		mov	r3, r0
+ 696 0034 FB73     		strb	r3, [r7, #15]
+ 697 0036 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 698 0038 042B     		cmp	r3, #4
+ 699 003a 15D1     		bne	.L60
+ 700 003c 0F4B     		ldr	r3, .L62+8
+ 701 003e 1B69     		ldr	r3, [r3, #16]
+ 702 0040 0E4A     		ldr	r2, .L62+8
+ 703 0042 43F00103 		orr	r3, r3, #1
+ 704 0046 1361     		str	r3, [r2, #16]
+ 705 0048 7B68     		ldr	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 13
+
+
+ 706 004a 7A88     		ldrh	r2, [r7, #2]	@ movhi
+ 707 004c 1A80     		strh	r2, [r3]	@ movhi
+ 708 004e 4FF40050 		mov	r0, #8192
+ 709 0052 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 710 0056 0346     		mov	r3, r0
+ 711 0058 FB73     		strb	r3, [r7, #15]
+ 712 005a 084B     		ldr	r3, .L62+8
+ 713 005c 1A69     		ldr	r2, [r3, #16]
+ 714 005e 0749     		ldr	r1, .L62+8
+ 715 0060 41F6FE73 		movw	r3, #8190
+ 716 0064 1340     		ands	r3, r3, r2
+ 717 0066 0B61     		str	r3, [r1, #16]
+ 718              	.L60:
+ 719 0068 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 720 006a 1846     		mov	r0, r3
+ 721 006c 1037     		adds	r7, r7, #16
+ 722 006e BD46     		mov	sp, r7
+ 723              		@ sp needed
+ 724 0070 80BD     		pop	{r7, pc}
+ 725              	.L63:
+ 726 0072 00BF     		.align	2
+ 727              	.L62:
+ 728 0074 FEFF0F08 		.word	135266302
+ 729 0078 00000000 		.word	.LC0
+ 730 007c 00200240 		.word	1073881088
+ 732              		.section	.text.FLASH_ProgramOptionByteData,"ax",%progbits
+ 733              		.align	1
+ 734              		.global	FLASH_ProgramOptionByteData
+ 735              		.syntax unified
+ 736              		.thumb
+ 737              		.thumb_func
+ 739              	FLASH_ProgramOptionByteData:
+ 740              		@ args = 0, pretend = 0, frame = 16
+ 741              		@ frame_needed = 1, uses_anonymous_args = 0
+ 742 0000 80B5     		push	{r7, lr}
+ 743 0002 84B0     		sub	sp, sp, #16
+ 744 0004 00AF     		add	r7, sp, #0
+ 745 0006 7860     		str	r0, [r7, #4]
+ 746 0008 0B46     		mov	r3, r1
+ 747 000a FB70     		strb	r3, [r7, #3]
+ 748 000c 0423     		movs	r3, #4
+ 749 000e FB73     		strb	r3, [r7, #15]
+ 750 0010 7B68     		ldr	r3, [r7, #4]
+ 751 0012 1D4A     		ldr	r2, .L68
+ 752 0014 9342     		cmp	r3, r2
+ 753 0016 08D0     		beq	.L65
+ 754 0018 7B68     		ldr	r3, [r7, #4]
+ 755 001a 1C4A     		ldr	r2, .L68+4
+ 756 001c 9342     		cmp	r3, r2
+ 757 001e 04D0     		beq	.L65
+ 758 0020 40F29F31 		movw	r1, #927
+ 759 0024 1A48     		ldr	r0, .L68+8
+ 760 0026 FFF7FEFF 		bl	assert_failed
+ 761              	.L65:
+ 762 002a 4FF40050 		mov	r0, #8192
+ 763 002e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 764 0032 0346     		mov	r3, r0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 14
+
+
+ 765 0034 FB73     		strb	r3, [r7, #15]
+ 766 0036 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 767 0038 042B     		cmp	r3, #4
+ 768 003a 1FD1     		bne	.L66
+ 769 003c 154B     		ldr	r3, .L68+12
+ 770 003e 164A     		ldr	r2, .L68+16
+ 771 0040 9A60     		str	r2, [r3, #8]
+ 772 0042 144B     		ldr	r3, .L68+12
+ 773 0044 154A     		ldr	r2, .L68+20
+ 774 0046 9A60     		str	r2, [r3, #8]
+ 775 0048 124B     		ldr	r3, .L68+12
+ 776 004a 1B69     		ldr	r3, [r3, #16]
+ 777 004c 114A     		ldr	r2, .L68+12
+ 778 004e 43F01003 		orr	r3, r3, #16
+ 779 0052 1361     		str	r3, [r2, #16]
+ 780 0054 7B68     		ldr	r3, [r7, #4]
+ 781 0056 FA78     		ldrb	r2, [r7, #3]	@ zero_extendqisi2
+ 782 0058 92B2     		uxth	r2, r2
+ 783 005a 1A80     		strh	r2, [r3]	@ movhi
+ 784 005c 4FF40050 		mov	r0, #8192
+ 785 0060 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 786 0064 0346     		mov	r3, r0
+ 787 0066 FB73     		strb	r3, [r7, #15]
+ 788 0068 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 789 006a 052B     		cmp	r3, #5
+ 790 006c 06D0     		beq	.L66
+ 791 006e 094B     		ldr	r3, .L68+12
+ 792 0070 1A69     		ldr	r2, [r3, #16]
+ 793 0072 0849     		ldr	r1, .L68+12
+ 794 0074 41F6EF73 		movw	r3, #8175
+ 795 0078 1340     		ands	r3, r3, r2
+ 796 007a 0B61     		str	r3, [r1, #16]
+ 797              	.L66:
+ 798 007c FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 799 007e 1846     		mov	r0, r3
+ 800 0080 1037     		adds	r7, r7, #16
+ 801 0082 BD46     		mov	sp, r7
+ 802              		@ sp needed
+ 803 0084 80BD     		pop	{r7, pc}
+ 804              	.L69:
+ 805 0086 00BF     		.align	2
+ 806              	.L68:
+ 807 0088 04F8FF1F 		.word	536868868
+ 808 008c 06F8FF1F 		.word	536868870
+ 809 0090 00000000 		.word	.LC0
+ 810 0094 00200240 		.word	1073881088
+ 811 0098 23016745 		.word	1164378403
+ 812 009c AB89EFCD 		.word	-839939669
+ 814              		.section	.text.FLASH_EnableWriteProtection,"ax",%progbits
+ 815              		.align	1
+ 816              		.global	FLASH_EnableWriteProtection
+ 817              		.syntax unified
+ 818              		.thumb
+ 819              		.thumb_func
+ 821              	FLASH_EnableWriteProtection:
+ 822              		@ args = 0, pretend = 0, frame = 24
+ 823              		@ frame_needed = 1, uses_anonymous_args = 0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 15
+
+
+ 824 0000 80B5     		push	{r7, lr}
+ 825 0002 86B0     		sub	sp, sp, #24
+ 826 0004 00AF     		add	r7, sp, #0
+ 827 0006 7860     		str	r0, [r7, #4]
+ 828 0008 4FF6FF73 		movw	r3, #65535
+ 829 000c BB82     		strh	r3, [r7, #20]	@ movhi
+ 830 000e 4FF6FF73 		movw	r3, #65535
+ 831 0012 7B82     		strh	r3, [r7, #18]	@ movhi
+ 832 0014 4FF6FF73 		movw	r3, #65535
+ 833 0018 3B82     		strh	r3, [r7, #16]	@ movhi
+ 834 001a 4FF6FF73 		movw	r3, #65535
+ 835 001e FB81     		strh	r3, [r7, #14]	@ movhi
+ 836 0020 0423     		movs	r3, #4
+ 837 0022 FB75     		strb	r3, [r7, #23]
+ 838 0024 7B68     		ldr	r3, [r7, #4]
+ 839 0026 002B     		cmp	r3, #0
+ 840 0028 04D1     		bne	.L71
+ 841 002a 4FF47471 		mov	r1, #976
+ 842 002e 3A48     		ldr	r0, .L78
+ 843 0030 FFF7FEFF 		bl	assert_failed
+ 844              	.L71:
+ 845 0034 7B68     		ldr	r3, [r7, #4]
+ 846 0036 DB43     		mvns	r3, r3
+ 847 0038 7B60     		str	r3, [r7, #4]
+ 848 003a 7B68     		ldr	r3, [r7, #4]
+ 849 003c 9BB2     		uxth	r3, r3
+ 850 003e DBB2     		uxtb	r3, r3
+ 851 0040 BB82     		strh	r3, [r7, #20]	@ movhi
+ 852 0042 7B68     		ldr	r3, [r7, #4]
+ 853 0044 1B0A     		lsrs	r3, r3, #8
+ 854 0046 9BB2     		uxth	r3, r3
+ 855 0048 DBB2     		uxtb	r3, r3
+ 856 004a 7B82     		strh	r3, [r7, #18]	@ movhi
+ 857 004c 7B68     		ldr	r3, [r7, #4]
+ 858 004e 1B0C     		lsrs	r3, r3, #16
+ 859 0050 9BB2     		uxth	r3, r3
+ 860 0052 DBB2     		uxtb	r3, r3
+ 861 0054 3B82     		strh	r3, [r7, #16]	@ movhi
+ 862 0056 7B68     		ldr	r3, [r7, #4]
+ 863 0058 1B0E     		lsrs	r3, r3, #24
+ 864 005a FB81     		strh	r3, [r7, #14]	@ movhi
+ 865 005c 4FF40050 		mov	r0, #8192
+ 866 0060 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 867 0064 0346     		mov	r3, r0
+ 868 0066 FB75     		strb	r3, [r7, #23]
+ 869 0068 FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 870 006a 042B     		cmp	r3, #4
+ 871 006c 4ED1     		bne	.L72
+ 872 006e 2B4B     		ldr	r3, .L78+4
+ 873 0070 2B4A     		ldr	r2, .L78+8
+ 874 0072 9A60     		str	r2, [r3, #8]
+ 875 0074 294B     		ldr	r3, .L78+4
+ 876 0076 2B4A     		ldr	r2, .L78+12
+ 877 0078 9A60     		str	r2, [r3, #8]
+ 878 007a 284B     		ldr	r3, .L78+4
+ 879 007c 1B69     		ldr	r3, [r3, #16]
+ 880 007e 274A     		ldr	r2, .L78+4
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 16
+
+
+ 881 0080 43F01003 		orr	r3, r3, #16
+ 882 0084 1361     		str	r3, [r2, #16]
+ 883 0086 BB8A     		ldrh	r3, [r7, #20]
+ 884 0088 FF2B     		cmp	r3, #255
+ 885 008a 08D0     		beq	.L73
+ 886 008c 264A     		ldr	r2, .L78+16
+ 887 008e BB8A     		ldrh	r3, [r7, #20]	@ movhi
+ 888 0090 1381     		strh	r3, [r2, #8]	@ movhi
+ 889 0092 4FF40050 		mov	r0, #8192
+ 890 0096 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 891 009a 0346     		mov	r3, r0
+ 892 009c FB75     		strb	r3, [r7, #23]
+ 893              	.L73:
+ 894 009e FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 895 00a0 042B     		cmp	r3, #4
+ 896 00a2 0BD1     		bne	.L74
+ 897 00a4 7B8A     		ldrh	r3, [r7, #18]
+ 898 00a6 FF2B     		cmp	r3, #255
+ 899 00a8 08D0     		beq	.L74
+ 900 00aa 1F4A     		ldr	r2, .L78+16
+ 901 00ac 7B8A     		ldrh	r3, [r7, #18]	@ movhi
+ 902 00ae 5381     		strh	r3, [r2, #10]	@ movhi
+ 903 00b0 4FF40050 		mov	r0, #8192
+ 904 00b4 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 905 00b8 0346     		mov	r3, r0
+ 906 00ba FB75     		strb	r3, [r7, #23]
+ 907              	.L74:
+ 908 00bc FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 909 00be 042B     		cmp	r3, #4
+ 910 00c0 0BD1     		bne	.L75
+ 911 00c2 3B8A     		ldrh	r3, [r7, #16]
+ 912 00c4 FF2B     		cmp	r3, #255
+ 913 00c6 08D0     		beq	.L75
+ 914 00c8 174A     		ldr	r2, .L78+16
+ 915 00ca 3B8A     		ldrh	r3, [r7, #16]	@ movhi
+ 916 00cc 9381     		strh	r3, [r2, #12]	@ movhi
+ 917 00ce 4FF40050 		mov	r0, #8192
+ 918 00d2 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 919 00d6 0346     		mov	r3, r0
+ 920 00d8 FB75     		strb	r3, [r7, #23]
+ 921              	.L75:
+ 922 00da FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 923 00dc 042B     		cmp	r3, #4
+ 924 00de 0BD1     		bne	.L76
+ 925 00e0 FB89     		ldrh	r3, [r7, #14]
+ 926 00e2 FF2B     		cmp	r3, #255
+ 927 00e4 08D0     		beq	.L76
+ 928 00e6 104A     		ldr	r2, .L78+16
+ 929 00e8 FB89     		ldrh	r3, [r7, #14]	@ movhi
+ 930 00ea D381     		strh	r3, [r2, #14]	@ movhi
+ 931 00ec 4FF40050 		mov	r0, #8192
+ 932 00f0 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 933 00f4 0346     		mov	r3, r0
+ 934 00f6 FB75     		strb	r3, [r7, #23]
+ 935              	.L76:
+ 936 00f8 FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 937 00fa 052B     		cmp	r3, #5
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 17
+
+
+ 938 00fc 06D0     		beq	.L72
+ 939 00fe 074B     		ldr	r3, .L78+4
+ 940 0100 1A69     		ldr	r2, [r3, #16]
+ 941 0102 0649     		ldr	r1, .L78+4
+ 942 0104 41F6EF73 		movw	r3, #8175
+ 943 0108 1340     		ands	r3, r3, r2
+ 944 010a 0B61     		str	r3, [r1, #16]
+ 945              	.L72:
+ 946 010c FB7D     		ldrb	r3, [r7, #23]	@ zero_extendqisi2
+ 947 010e 1846     		mov	r0, r3
+ 948 0110 1837     		adds	r7, r7, #24
+ 949 0112 BD46     		mov	sp, r7
+ 950              		@ sp needed
+ 951 0114 80BD     		pop	{r7, pc}
+ 952              	.L79:
+ 953 0116 00BF     		.align	2
+ 954              	.L78:
+ 955 0118 00000000 		.word	.LC0
+ 956 011c 00200240 		.word	1073881088
+ 957 0120 23016745 		.word	1164378403
+ 958 0124 AB89EFCD 		.word	-839939669
+ 959 0128 00F8FF1F 		.word	536868864
+ 961              		.section	.text.FLASH_ReadOutProtection,"ax",%progbits
+ 962              		.align	1
+ 963              		.global	FLASH_ReadOutProtection
+ 964              		.syntax unified
+ 965              		.thumb
+ 966              		.thumb_func
+ 968              	FLASH_ReadOutProtection:
+ 969              		@ args = 0, pretend = 0, frame = 16
+ 970              		@ frame_needed = 1, uses_anonymous_args = 0
+ 971 0000 80B5     		push	{r7, lr}
+ 972 0002 84B0     		sub	sp, sp, #16
+ 973 0004 00AF     		add	r7, sp, #0
+ 974 0006 0346     		mov	r3, r0
+ 975 0008 FB71     		strb	r3, [r7, #7]
+ 976 000a 0423     		movs	r3, #4
+ 977 000c FB73     		strb	r3, [r7, #15]
+ 978 000e FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 979 0010 002B     		cmp	r3, #0
+ 980 0012 07D0     		beq	.L81
+ 981 0014 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 982 0016 012B     		cmp	r3, #1
+ 983 0018 04D0     		beq	.L81
+ 984 001a 40F21741 		movw	r1, #1047
+ 985 001e 2F48     		ldr	r0, .L87
+ 986 0020 FFF7FEFF 		bl	assert_failed
+ 987              	.L81:
+ 988 0024 4FF43020 		mov	r0, #720896
+ 989 0028 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 990 002c 0346     		mov	r3, r0
+ 991 002e FB73     		strb	r3, [r7, #15]
+ 992 0030 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 993 0032 042B     		cmp	r3, #4
+ 994 0034 4CD1     		bne	.L82
+ 995 0036 2A4B     		ldr	r3, .L87+4
+ 996 0038 2A4A     		ldr	r2, .L87+8
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 18
+
+
+ 997 003a 9A60     		str	r2, [r3, #8]
+ 998 003c 284B     		ldr	r3, .L87+4
+ 999 003e 2A4A     		ldr	r2, .L87+12
+ 1000 0040 9A60     		str	r2, [r3, #8]
+ 1001 0042 274B     		ldr	r3, .L87+4
+ 1002 0044 1B69     		ldr	r3, [r3, #16]
+ 1003 0046 264A     		ldr	r2, .L87+4
+ 1004 0048 43F02003 		orr	r3, r3, #32
+ 1005 004c 1361     		str	r3, [r2, #16]
+ 1006 004e 244B     		ldr	r3, .L87+4
+ 1007 0050 1B69     		ldr	r3, [r3, #16]
+ 1008 0052 234A     		ldr	r2, .L87+4
+ 1009 0054 43F04003 		orr	r3, r3, #64
+ 1010 0058 1361     		str	r3, [r2, #16]
+ 1011 005a 4FF43020 		mov	r0, #720896
+ 1012 005e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1013 0062 0346     		mov	r3, r0
+ 1014 0064 FB73     		strb	r3, [r7, #15]
+ 1015 0066 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1016 0068 042B     		cmp	r3, #4
+ 1017 006a 27D1     		bne	.L83
+ 1018 006c 1C4B     		ldr	r3, .L87+4
+ 1019 006e 1A69     		ldr	r2, [r3, #16]
+ 1020 0070 1B49     		ldr	r1, .L87+4
+ 1021 0072 41F6DF73 		movw	r3, #8159
+ 1022 0076 1340     		ands	r3, r3, r2
+ 1023 0078 0B61     		str	r3, [r1, #16]
+ 1024 007a 194B     		ldr	r3, .L87+4
+ 1025 007c 1B69     		ldr	r3, [r3, #16]
+ 1026 007e 184A     		ldr	r2, .L87+4
+ 1027 0080 43F01003 		orr	r3, r3, #16
+ 1028 0084 1361     		str	r3, [r2, #16]
+ 1029 0086 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1030 0088 002B     		cmp	r3, #0
+ 1031 008a 03D0     		beq	.L84
+ 1032 008c 174B     		ldr	r3, .L87+16
+ 1033 008e 0022     		movs	r2, #0
+ 1034 0090 1A80     		strh	r2, [r3]	@ movhi
+ 1035 0092 02E0     		b	.L85
+ 1036              	.L84:
+ 1037 0094 154B     		ldr	r3, .L87+16
+ 1038 0096 A522     		movs	r2, #165
+ 1039 0098 1A80     		strh	r2, [r3]	@ movhi
+ 1040              	.L85:
+ 1041 009a 4FF43020 		mov	r0, #720896
+ 1042 009e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1043 00a2 0346     		mov	r3, r0
+ 1044 00a4 FB73     		strb	r3, [r7, #15]
+ 1045 00a6 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1046 00a8 052B     		cmp	r3, #5
+ 1047 00aa 11D0     		beq	.L82
+ 1048 00ac 0C4B     		ldr	r3, .L87+4
+ 1049 00ae 1A69     		ldr	r2, [r3, #16]
+ 1050 00b0 0B49     		ldr	r1, .L87+4
+ 1051 00b2 41F6EF73 		movw	r3, #8175
+ 1052 00b6 1340     		ands	r3, r3, r2
+ 1053 00b8 0B61     		str	r3, [r1, #16]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 19
+
+
+ 1054 00ba 09E0     		b	.L82
+ 1055              	.L83:
+ 1056 00bc FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1057 00be 052B     		cmp	r3, #5
+ 1058 00c0 06D0     		beq	.L82
+ 1059 00c2 074B     		ldr	r3, .L87+4
+ 1060 00c4 1A69     		ldr	r2, [r3, #16]
+ 1061 00c6 0649     		ldr	r1, .L87+4
+ 1062 00c8 41F6DF73 		movw	r3, #8159
+ 1063 00cc 1340     		ands	r3, r3, r2
+ 1064 00ce 0B61     		str	r3, [r1, #16]
+ 1065              	.L82:
+ 1066 00d0 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1067 00d2 1846     		mov	r0, r3
+ 1068 00d4 1037     		adds	r7, r7, #16
+ 1069 00d6 BD46     		mov	sp, r7
+ 1070              		@ sp needed
+ 1071 00d8 80BD     		pop	{r7, pc}
+ 1072              	.L88:
+ 1073 00da 00BF     		.align	2
+ 1074              	.L87:
+ 1075 00dc 00000000 		.word	.LC0
+ 1076 00e0 00200240 		.word	1073881088
+ 1077 00e4 23016745 		.word	1164378403
+ 1078 00e8 AB89EFCD 		.word	-839939669
+ 1079 00ec 00F8FF1F 		.word	536868864
+ 1081              		.section	.text.FLASH_UserOptionByteConfig,"ax",%progbits
+ 1082              		.align	1
+ 1083              		.global	FLASH_UserOptionByteConfig
+ 1084              		.syntax unified
+ 1085              		.thumb
+ 1086              		.thumb_func
+ 1088              	FLASH_UserOptionByteConfig:
+ 1089              		@ args = 0, pretend = 0, frame = 16
+ 1090              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1091 0000 80B5     		push	{r7, lr}
+ 1092 0002 84B0     		sub	sp, sp, #16
+ 1093 0004 00AF     		add	r7, sp, #0
+ 1094 0006 0346     		mov	r3, r0
+ 1095 0008 FB80     		strh	r3, [r7, #6]	@ movhi
+ 1096 000a 0B46     		mov	r3, r1	@ movhi
+ 1097 000c BB80     		strh	r3, [r7, #4]	@ movhi
+ 1098 000e 1346     		mov	r3, r2	@ movhi
+ 1099 0010 7B80     		strh	r3, [r7, #2]	@ movhi
+ 1100 0012 0423     		movs	r3, #4
+ 1101 0014 FB73     		strb	r3, [r7, #15]
+ 1102 0016 FB88     		ldrh	r3, [r7, #6]
+ 1103 0018 012B     		cmp	r3, #1
+ 1104 001a 07D0     		beq	.L90
+ 1105 001c FB88     		ldrh	r3, [r7, #6]
+ 1106 001e 002B     		cmp	r3, #0
+ 1107 0020 04D0     		beq	.L90
+ 1108 0022 40F25D41 		movw	r1, #1117
+ 1109 0026 2748     		ldr	r0, .L95
+ 1110 0028 FFF7FEFF 		bl	assert_failed
+ 1111              	.L90:
+ 1112 002c BB88     		ldrh	r3, [r7, #4]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 20
+
+
+ 1113 002e 022B     		cmp	r3, #2
+ 1114 0030 07D0     		beq	.L91
+ 1115 0032 BB88     		ldrh	r3, [r7, #4]
+ 1116 0034 002B     		cmp	r3, #0
+ 1117 0036 04D0     		beq	.L91
+ 1118 0038 40F25E41 		movw	r1, #1118
+ 1119 003c 2148     		ldr	r0, .L95
+ 1120 003e FFF7FEFF 		bl	assert_failed
+ 1121              	.L91:
+ 1122 0042 7B88     		ldrh	r3, [r7, #2]
+ 1123 0044 042B     		cmp	r3, #4
+ 1124 0046 07D0     		beq	.L92
+ 1125 0048 7B88     		ldrh	r3, [r7, #2]
+ 1126 004a 002B     		cmp	r3, #0
+ 1127 004c 04D0     		beq	.L92
+ 1128 004e 40F25F41 		movw	r1, #1119
+ 1129 0052 1C48     		ldr	r0, .L95
+ 1130 0054 FFF7FEFF 		bl	assert_failed
+ 1131              	.L92:
+ 1132 0058 1B4B     		ldr	r3, .L95+4
+ 1133 005a 1C4A     		ldr	r2, .L95+8
+ 1134 005c 9A60     		str	r2, [r3, #8]
+ 1135 005e 1A4B     		ldr	r3, .L95+4
+ 1136 0060 1B4A     		ldr	r2, .L95+12
+ 1137 0062 9A60     		str	r2, [r3, #8]
+ 1138 0064 4FF40050 		mov	r0, #8192
+ 1139 0068 FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1140 006c 0346     		mov	r3, r0
+ 1141 006e FB73     		strb	r3, [r7, #15]
+ 1142 0070 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1143 0072 042B     		cmp	r3, #4
+ 1144 0074 21D1     		bne	.L93
+ 1145 0076 144B     		ldr	r3, .L95+4
+ 1146 0078 1B69     		ldr	r3, [r3, #16]
+ 1147 007a 134A     		ldr	r2, .L95+4
+ 1148 007c 43F01003 		orr	r3, r3, #16
+ 1149 0080 1361     		str	r3, [r2, #16]
+ 1150 0082 7A88     		ldrh	r2, [r7, #2]	@ movhi
+ 1151 0084 BB88     		ldrh	r3, [r7, #4]	@ movhi
+ 1152 0086 1343     		orrs	r3, r3, r2
+ 1153 0088 9AB2     		uxth	r2, r3
+ 1154 008a FB88     		ldrh	r3, [r7, #6]	@ movhi
+ 1155 008c 1343     		orrs	r3, r3, r2
+ 1156 008e 9BB2     		uxth	r3, r3
+ 1157 0090 104A     		ldr	r2, .L95+16
+ 1158 0092 43F0F803 		orr	r3, r3, #248
+ 1159 0096 9BB2     		uxth	r3, r3
+ 1160 0098 5380     		strh	r3, [r2, #2]	@ movhi
+ 1161 009a 4FF40050 		mov	r0, #8192
+ 1162 009e FFF7FEFF 		bl	FLASH_WaitForLastOperation
+ 1163 00a2 0346     		mov	r3, r0
+ 1164 00a4 FB73     		strb	r3, [r7, #15]
+ 1165 00a6 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1166 00a8 052B     		cmp	r3, #5
+ 1167 00aa 06D0     		beq	.L93
+ 1168 00ac 064B     		ldr	r3, .L95+4
+ 1169 00ae 1A69     		ldr	r2, [r3, #16]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 21
+
+
+ 1170 00b0 0549     		ldr	r1, .L95+4
+ 1171 00b2 41F6EF73 		movw	r3, #8175
+ 1172 00b6 1340     		ands	r3, r3, r2
+ 1173 00b8 0B61     		str	r3, [r1, #16]
+ 1174              	.L93:
+ 1175 00ba FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1176 00bc 1846     		mov	r0, r3
+ 1177 00be 1037     		adds	r7, r7, #16
+ 1178 00c0 BD46     		mov	sp, r7
+ 1179              		@ sp needed
+ 1180 00c2 80BD     		pop	{r7, pc}
+ 1181              	.L96:
+ 1182              		.align	2
+ 1183              	.L95:
+ 1184 00c4 00000000 		.word	.LC0
+ 1185 00c8 00200240 		.word	1073881088
+ 1186 00cc 23016745 		.word	1164378403
+ 1187 00d0 AB89EFCD 		.word	-839939669
+ 1188 00d4 00F8FF1F 		.word	536868864
+ 1190              		.section	.text.FLASH_GetUserOptionByte,"ax",%progbits
+ 1191              		.align	1
+ 1192              		.global	FLASH_GetUserOptionByte
+ 1193              		.syntax unified
+ 1194              		.thumb
+ 1195              		.thumb_func
+ 1197              	FLASH_GetUserOptionByte:
+ 1198              		@ args = 0, pretend = 0, frame = 0
+ 1199              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1200              		@ link register save eliminated.
+ 1201 0000 80B4     		push	{r7}
+ 1202 0002 00AF     		add	r7, sp, #0
+ 1203 0004 034B     		ldr	r3, .L99
+ 1204 0006 DB69     		ldr	r3, [r3, #28]
+ 1205 0008 9B08     		lsrs	r3, r3, #2
+ 1206 000a 1846     		mov	r0, r3
+ 1207 000c BD46     		mov	sp, r7
+ 1208              		@ sp needed
+ 1209 000e 80BC     		pop	{r7}
+ 1210 0010 7047     		bx	lr
+ 1211              	.L100:
+ 1212 0012 00BF     		.align	2
+ 1213              	.L99:
+ 1214 0014 00200240 		.word	1073881088
+ 1216              		.section	.text.FLASH_GetWriteProtectionOptionByte,"ax",%progbits
+ 1217              		.align	1
+ 1218              		.global	FLASH_GetWriteProtectionOptionByte
+ 1219              		.syntax unified
+ 1220              		.thumb
+ 1221              		.thumb_func
+ 1223              	FLASH_GetWriteProtectionOptionByte:
+ 1224              		@ args = 0, pretend = 0, frame = 0
+ 1225              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1226              		@ link register save eliminated.
+ 1227 0000 80B4     		push	{r7}
+ 1228 0002 00AF     		add	r7, sp, #0
+ 1229 0004 024B     		ldr	r3, .L103
+ 1230 0006 1B6A     		ldr	r3, [r3, #32]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 22
+
+
+ 1231 0008 1846     		mov	r0, r3
+ 1232 000a BD46     		mov	sp, r7
+ 1233              		@ sp needed
+ 1234 000c 80BC     		pop	{r7}
+ 1235 000e 7047     		bx	lr
+ 1236              	.L104:
+ 1237              		.align	2
+ 1238              	.L103:
+ 1239 0010 00200240 		.word	1073881088
+ 1241              		.section	.text.FLASH_GetReadOutProtectionStatus,"ax",%progbits
+ 1242              		.align	1
+ 1243              		.global	FLASH_GetReadOutProtectionStatus
+ 1244              		.syntax unified
+ 1245              		.thumb
+ 1246              		.thumb_func
+ 1248              	FLASH_GetReadOutProtectionStatus:
+ 1249              		@ args = 0, pretend = 0, frame = 8
+ 1250              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1251              		@ link register save eliminated.
+ 1252 0000 80B4     		push	{r7}
+ 1253 0002 83B0     		sub	sp, sp, #12
+ 1254 0004 00AF     		add	r7, sp, #0
+ 1255 0006 0023     		movs	r3, #0
+ 1256 0008 FB71     		strb	r3, [r7, #7]
+ 1257 000a 084B     		ldr	r3, .L109
+ 1258 000c DB69     		ldr	r3, [r3, #28]
+ 1259 000e 03F00203 		and	r3, r3, #2
+ 1260 0012 002B     		cmp	r3, #0
+ 1261 0014 02D0     		beq	.L106
+ 1262 0016 0123     		movs	r3, #1
+ 1263 0018 FB71     		strb	r3, [r7, #7]
+ 1264 001a 01E0     		b	.L107
+ 1265              	.L106:
+ 1266 001c 0023     		movs	r3, #0
+ 1267 001e FB71     		strb	r3, [r7, #7]
+ 1268              	.L107:
+ 1269 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1270 0022 1846     		mov	r0, r3
+ 1271 0024 0C37     		adds	r7, r7, #12
+ 1272 0026 BD46     		mov	sp, r7
+ 1273              		@ sp needed
+ 1274 0028 80BC     		pop	{r7}
+ 1275 002a 7047     		bx	lr
+ 1276              	.L110:
+ 1277              		.align	2
+ 1278              	.L109:
+ 1279 002c 00200240 		.word	1073881088
+ 1281              		.section	.text.FLASH_GetPrefetchBufferStatus,"ax",%progbits
+ 1282              		.align	1
+ 1283              		.global	FLASH_GetPrefetchBufferStatus
+ 1284              		.syntax unified
+ 1285              		.thumb
+ 1286              		.thumb_func
+ 1288              	FLASH_GetPrefetchBufferStatus:
+ 1289              		@ args = 0, pretend = 0, frame = 8
+ 1290              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1291              		@ link register save eliminated.
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 23
+
+
+ 1292 0000 80B4     		push	{r7}
+ 1293 0002 83B0     		sub	sp, sp, #12
+ 1294 0004 00AF     		add	r7, sp, #0
+ 1295 0006 0023     		movs	r3, #0
+ 1296 0008 FB71     		strb	r3, [r7, #7]
+ 1297 000a 084B     		ldr	r3, .L115
+ 1298 000c 1B68     		ldr	r3, [r3]
+ 1299 000e 03F02003 		and	r3, r3, #32
+ 1300 0012 002B     		cmp	r3, #0
+ 1301 0014 02D0     		beq	.L112
+ 1302 0016 0123     		movs	r3, #1
+ 1303 0018 FB71     		strb	r3, [r7, #7]
+ 1304 001a 01E0     		b	.L113
+ 1305              	.L112:
+ 1306 001c 0023     		movs	r3, #0
+ 1307 001e FB71     		strb	r3, [r7, #7]
+ 1308              	.L113:
+ 1309 0020 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1310 0022 1846     		mov	r0, r3
+ 1311 0024 0C37     		adds	r7, r7, #12
+ 1312 0026 BD46     		mov	sp, r7
+ 1313              		@ sp needed
+ 1314 0028 80BC     		pop	{r7}
+ 1315 002a 7047     		bx	lr
+ 1316              	.L116:
+ 1317              		.align	2
+ 1318              	.L115:
+ 1319 002c 00200240 		.word	1073881088
+ 1321              		.section	.text.FLASH_ITConfig,"ax",%progbits
+ 1322              		.align	1
+ 1323              		.global	FLASH_ITConfig
+ 1324              		.syntax unified
+ 1325              		.thumb
+ 1326              		.thumb_func
+ 1328              	FLASH_ITConfig:
+ 1329              		@ args = 0, pretend = 0, frame = 8
+ 1330              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1331 0000 80B5     		push	{r7, lr}
+ 1332 0002 82B0     		sub	sp, sp, #8
+ 1333 0004 00AF     		add	r7, sp, #0
+ 1334 0006 7860     		str	r0, [r7, #4]
+ 1335 0008 0B46     		mov	r3, r1
+ 1336 000a FB70     		strb	r3, [r7, #3]
+ 1337 000c 7B68     		ldr	r3, [r7, #4]
+ 1338 000e 23F4A053 		bic	r3, r3, #5120
+ 1339 0012 002B     		cmp	r3, #0
+ 1340 0014 02D1     		bne	.L118
+ 1341 0016 7B68     		ldr	r3, [r7, #4]
+ 1342 0018 002B     		cmp	r3, #0
+ 1343 001a 04D1     		bne	.L119
+ 1344              	.L118:
+ 1345 001c 40F22751 		movw	r1, #1319
+ 1346 0020 1148     		ldr	r0, .L124
+ 1347 0022 FFF7FEFF 		bl	assert_failed
+ 1348              	.L119:
+ 1349 0026 FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1350 0028 002B     		cmp	r3, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 24
+
+
+ 1351 002a 07D0     		beq	.L120
+ 1352 002c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1353 002e 012B     		cmp	r3, #1
+ 1354 0030 04D0     		beq	.L120
+ 1355 0032 4FF4A561 		mov	r1, #1320
+ 1356 0036 0C48     		ldr	r0, .L124
+ 1357 0038 FFF7FEFF 		bl	assert_failed
+ 1358              	.L120:
+ 1359 003c FB78     		ldrb	r3, [r7, #3]	@ zero_extendqisi2
+ 1360 003e 002B     		cmp	r3, #0
+ 1361 0040 06D0     		beq	.L121
+ 1362 0042 0A4B     		ldr	r3, .L124+4
+ 1363 0044 1A69     		ldr	r2, [r3, #16]
+ 1364 0046 0949     		ldr	r1, .L124+4
+ 1365 0048 7B68     		ldr	r3, [r7, #4]
+ 1366 004a 1343     		orrs	r3, r3, r2
+ 1367 004c 0B61     		str	r3, [r1, #16]
+ 1368 004e 06E0     		b	.L123
+ 1369              	.L121:
+ 1370 0050 064B     		ldr	r3, .L124+4
+ 1371 0052 1A69     		ldr	r2, [r3, #16]
+ 1372 0054 7B68     		ldr	r3, [r7, #4]
+ 1373 0056 DB43     		mvns	r3, r3
+ 1374 0058 0449     		ldr	r1, .L124+4
+ 1375 005a 1340     		ands	r3, r3, r2
+ 1376 005c 0B61     		str	r3, [r1, #16]
+ 1377              	.L123:
+ 1378 005e 00BF     		nop
+ 1379 0060 0837     		adds	r7, r7, #8
+ 1380 0062 BD46     		mov	sp, r7
+ 1381              		@ sp needed
+ 1382 0064 80BD     		pop	{r7, pc}
+ 1383              	.L125:
+ 1384 0066 00BF     		.align	2
+ 1385              	.L124:
+ 1386 0068 00000000 		.word	.LC0
+ 1387 006c 00200240 		.word	1073881088
+ 1389              		.section	.text.FLASH_GetFlagStatus,"ax",%progbits
+ 1390              		.align	1
+ 1391              		.global	FLASH_GetFlagStatus
+ 1392              		.syntax unified
+ 1393              		.thumb
+ 1394              		.thumb_func
+ 1396              	FLASH_GetFlagStatus:
+ 1397              		@ args = 0, pretend = 0, frame = 16
+ 1398              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1399 0000 80B5     		push	{r7, lr}
+ 1400 0002 84B0     		sub	sp, sp, #16
+ 1401 0004 00AF     		add	r7, sp, #0
+ 1402 0006 7860     		str	r0, [r7, #4]
+ 1403 0008 0023     		movs	r3, #0
+ 1404 000a FB73     		strb	r3, [r7, #15]
+ 1405 000c 7B68     		ldr	r3, [r7, #4]
+ 1406 000e 012B     		cmp	r3, #1
+ 1407 0010 1CD0     		beq	.L127
+ 1408 0012 7B68     		ldr	r3, [r7, #4]
+ 1409 0014 202B     		cmp	r3, #32
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 25
+
+
+ 1410 0016 19D0     		beq	.L127
+ 1411 0018 7B68     		ldr	r3, [r7, #4]
+ 1412 001a 042B     		cmp	r3, #4
+ 1413 001c 16D0     		beq	.L127
+ 1414 001e 7B68     		ldr	r3, [r7, #4]
+ 1415 0020 102B     		cmp	r3, #16
+ 1416 0022 13D0     		beq	.L127
+ 1417 0024 7B68     		ldr	r3, [r7, #4]
+ 1418 0026 012B     		cmp	r3, #1
+ 1419 0028 10D0     		beq	.L127
+ 1420 002a 7B68     		ldr	r3, [r7, #4]
+ 1421 002c 202B     		cmp	r3, #32
+ 1422 002e 0DD0     		beq	.L127
+ 1423 0030 7B68     		ldr	r3, [r7, #4]
+ 1424 0032 042B     		cmp	r3, #4
+ 1425 0034 0AD0     		beq	.L127
+ 1426 0036 7B68     		ldr	r3, [r7, #4]
+ 1427 0038 102B     		cmp	r3, #16
+ 1428 003a 07D0     		beq	.L127
+ 1429 003c 7B68     		ldr	r3, [r7, #4]
+ 1430 003e 012B     		cmp	r3, #1
+ 1431 0040 04D0     		beq	.L127
+ 1432 0042 40F27451 		movw	r1, #1396
+ 1433 0046 1148     		ldr	r0, .L133
+ 1434 0048 FFF7FEFF 		bl	assert_failed
+ 1435              	.L127:
+ 1436 004c 7B68     		ldr	r3, [r7, #4]
+ 1437 004e 012B     		cmp	r3, #1
+ 1438 0050 0BD1     		bne	.L128
+ 1439 0052 0F4B     		ldr	r3, .L133+4
+ 1440 0054 DB69     		ldr	r3, [r3, #28]
+ 1441 0056 03F00103 		and	r3, r3, #1
+ 1442 005a 002B     		cmp	r3, #0
+ 1443 005c 02D0     		beq	.L129
+ 1444 005e 0123     		movs	r3, #1
+ 1445 0060 FB73     		strb	r3, [r7, #15]
+ 1446 0062 0DE0     		b	.L130
+ 1447              	.L129:
+ 1448 0064 0023     		movs	r3, #0
+ 1449 0066 FB73     		strb	r3, [r7, #15]
+ 1450 0068 0AE0     		b	.L130
+ 1451              	.L128:
+ 1452 006a 094B     		ldr	r3, .L133+4
+ 1453 006c DA68     		ldr	r2, [r3, #12]
+ 1454 006e 7B68     		ldr	r3, [r7, #4]
+ 1455 0070 1340     		ands	r3, r3, r2
+ 1456 0072 002B     		cmp	r3, #0
+ 1457 0074 02D0     		beq	.L131
+ 1458 0076 0123     		movs	r3, #1
+ 1459 0078 FB73     		strb	r3, [r7, #15]
+ 1460 007a 01E0     		b	.L130
+ 1461              	.L131:
+ 1462 007c 0023     		movs	r3, #0
+ 1463 007e FB73     		strb	r3, [r7, #15]
+ 1464              	.L130:
+ 1465 0080 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1466 0082 1846     		mov	r0, r3
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 26
+
+
+ 1467 0084 1037     		adds	r7, r7, #16
+ 1468 0086 BD46     		mov	sp, r7
+ 1469              		@ sp needed
+ 1470 0088 80BD     		pop	{r7, pc}
+ 1471              	.L134:
+ 1472 008a 00BF     		.align	2
+ 1473              	.L133:
+ 1474 008c 00000000 		.word	.LC0
+ 1475 0090 00200240 		.word	1073881088
+ 1477              		.section	.text.FLASH_ClearFlag,"ax",%progbits
+ 1478              		.align	1
+ 1479              		.global	FLASH_ClearFlag
+ 1480              		.syntax unified
+ 1481              		.thumb
+ 1482              		.thumb_func
+ 1484              	FLASH_ClearFlag:
+ 1485              		@ args = 0, pretend = 0, frame = 8
+ 1486              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1487 0000 80B5     		push	{r7, lr}
+ 1488 0002 82B0     		sub	sp, sp, #8
+ 1489 0004 00AF     		add	r7, sp, #0
+ 1490 0006 7860     		str	r0, [r7, #4]
+ 1491 0008 7B68     		ldr	r3, [r7, #4]
+ 1492 000a 23F03503 		bic	r3, r3, #53
+ 1493 000e 002B     		cmp	r3, #0
+ 1494 0010 02D1     		bne	.L136
+ 1495 0012 7B68     		ldr	r3, [r7, #4]
+ 1496 0014 002B     		cmp	r3, #0
+ 1497 0016 04D1     		bne	.L137
+ 1498              	.L136:
+ 1499 0018 4FF4B661 		mov	r1, #1456
+ 1500 001c 0448     		ldr	r0, .L138
+ 1501 001e FFF7FEFF 		bl	assert_failed
+ 1502              	.L137:
+ 1503 0022 044A     		ldr	r2, .L138+4
+ 1504 0024 7B68     		ldr	r3, [r7, #4]
+ 1505 0026 D360     		str	r3, [r2, #12]
+ 1506 0028 00BF     		nop
+ 1507 002a 0837     		adds	r7, r7, #8
+ 1508 002c BD46     		mov	sp, r7
+ 1509              		@ sp needed
+ 1510 002e 80BD     		pop	{r7, pc}
+ 1511              	.L139:
+ 1512              		.align	2
+ 1513              	.L138:
+ 1514 0030 00000000 		.word	.LC0
+ 1515 0034 00200240 		.word	1073881088
+ 1517              		.section	.text.FLASH_GetStatus,"ax",%progbits
+ 1518              		.align	1
+ 1519              		.global	FLASH_GetStatus
+ 1520              		.syntax unified
+ 1521              		.thumb
+ 1522              		.thumb_func
+ 1524              	FLASH_GetStatus:
+ 1525              		@ args = 0, pretend = 0, frame = 8
+ 1526              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1527              		@ link register save eliminated.
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 27
+
+
+ 1528 0000 80B4     		push	{r7}
+ 1529 0002 83B0     		sub	sp, sp, #12
+ 1530 0004 00AF     		add	r7, sp, #0
+ 1531 0006 0423     		movs	r3, #4
+ 1532 0008 FB71     		strb	r3, [r7, #7]
+ 1533 000a 114B     		ldr	r3, .L146
+ 1534 000c DB68     		ldr	r3, [r3, #12]
+ 1535 000e 03F00103 		and	r3, r3, #1
+ 1536 0012 012B     		cmp	r3, #1
+ 1537 0014 02D1     		bne	.L141
+ 1538 0016 0123     		movs	r3, #1
+ 1539 0018 FB71     		strb	r3, [r7, #7]
+ 1540 001a 13E0     		b	.L142
+ 1541              	.L141:
+ 1542 001c 0C4B     		ldr	r3, .L146
+ 1543 001e DB68     		ldr	r3, [r3, #12]
+ 1544 0020 03F00403 		and	r3, r3, #4
+ 1545 0024 002B     		cmp	r3, #0
+ 1546 0026 02D0     		beq	.L143
+ 1547 0028 0223     		movs	r3, #2
+ 1548 002a FB71     		strb	r3, [r7, #7]
+ 1549 002c 0AE0     		b	.L142
+ 1550              	.L143:
+ 1551 002e 084B     		ldr	r3, .L146
+ 1552 0030 DB68     		ldr	r3, [r3, #12]
+ 1553 0032 03F01003 		and	r3, r3, #16
+ 1554 0036 002B     		cmp	r3, #0
+ 1555 0038 02D0     		beq	.L144
+ 1556 003a 0323     		movs	r3, #3
+ 1557 003c FB71     		strb	r3, [r7, #7]
+ 1558 003e 01E0     		b	.L142
+ 1559              	.L144:
+ 1560 0040 0423     		movs	r3, #4
+ 1561 0042 FB71     		strb	r3, [r7, #7]
+ 1562              	.L142:
+ 1563 0044 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1564 0046 1846     		mov	r0, r3
+ 1565 0048 0C37     		adds	r7, r7, #12
+ 1566 004a BD46     		mov	sp, r7
+ 1567              		@ sp needed
+ 1568 004c 80BC     		pop	{r7}
+ 1569 004e 7047     		bx	lr
+ 1570              	.L147:
+ 1571              		.align	2
+ 1572              	.L146:
+ 1573 0050 00200240 		.word	1073881088
+ 1575              		.section	.text.FLASH_GetBank1Status,"ax",%progbits
+ 1576              		.align	1
+ 1577              		.global	FLASH_GetBank1Status
+ 1578              		.syntax unified
+ 1579              		.thumb
+ 1580              		.thumb_func
+ 1582              	FLASH_GetBank1Status:
+ 1583              		@ args = 0, pretend = 0, frame = 8
+ 1584              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1585              		@ link register save eliminated.
+ 1586 0000 80B4     		push	{r7}
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 28
+
+
+ 1587 0002 83B0     		sub	sp, sp, #12
+ 1588 0004 00AF     		add	r7, sp, #0
+ 1589 0006 0423     		movs	r3, #4
+ 1590 0008 FB71     		strb	r3, [r7, #7]
+ 1591 000a 114B     		ldr	r3, .L154
+ 1592 000c DB68     		ldr	r3, [r3, #12]
+ 1593 000e 03F00103 		and	r3, r3, #1
+ 1594 0012 012B     		cmp	r3, #1
+ 1595 0014 02D1     		bne	.L149
+ 1596 0016 0123     		movs	r3, #1
+ 1597 0018 FB71     		strb	r3, [r7, #7]
+ 1598 001a 13E0     		b	.L150
+ 1599              	.L149:
+ 1600 001c 0C4B     		ldr	r3, .L154
+ 1601 001e DB68     		ldr	r3, [r3, #12]
+ 1602 0020 03F00403 		and	r3, r3, #4
+ 1603 0024 002B     		cmp	r3, #0
+ 1604 0026 02D0     		beq	.L151
+ 1605 0028 0223     		movs	r3, #2
+ 1606 002a FB71     		strb	r3, [r7, #7]
+ 1607 002c 0AE0     		b	.L150
+ 1608              	.L151:
+ 1609 002e 084B     		ldr	r3, .L154
+ 1610 0030 DB68     		ldr	r3, [r3, #12]
+ 1611 0032 03F01003 		and	r3, r3, #16
+ 1612 0036 002B     		cmp	r3, #0
+ 1613 0038 02D0     		beq	.L152
+ 1614 003a 0323     		movs	r3, #3
+ 1615 003c FB71     		strb	r3, [r7, #7]
+ 1616 003e 01E0     		b	.L150
+ 1617              	.L152:
+ 1618 0040 0423     		movs	r3, #4
+ 1619 0042 FB71     		strb	r3, [r7, #7]
+ 1620              	.L150:
+ 1621 0044 FB79     		ldrb	r3, [r7, #7]	@ zero_extendqisi2
+ 1622 0046 1846     		mov	r0, r3
+ 1623 0048 0C37     		adds	r7, r7, #12
+ 1624 004a BD46     		mov	sp, r7
+ 1625              		@ sp needed
+ 1626 004c 80BC     		pop	{r7}
+ 1627 004e 7047     		bx	lr
+ 1628              	.L155:
+ 1629              		.align	2
+ 1630              	.L154:
+ 1631 0050 00200240 		.word	1073881088
+ 1633              		.section	.text.FLASH_WaitForLastOperation,"ax",%progbits
+ 1634              		.align	1
+ 1635              		.global	FLASH_WaitForLastOperation
+ 1636              		.syntax unified
+ 1637              		.thumb
+ 1638              		.thumb_func
+ 1640              	FLASH_WaitForLastOperation:
+ 1641              		@ args = 0, pretend = 0, frame = 16
+ 1642              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1643 0000 80B5     		push	{r7, lr}
+ 1644 0002 84B0     		sub	sp, sp, #16
+ 1645 0004 00AF     		add	r7, sp, #0
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 29
+
+
+ 1646 0006 7860     		str	r0, [r7, #4]
+ 1647 0008 0423     		movs	r3, #4
+ 1648 000a FB73     		strb	r3, [r7, #15]
+ 1649 000c FFF7FEFF 		bl	FLASH_GetBank1Status
+ 1650 0010 0346     		mov	r3, r0
+ 1651 0012 FB73     		strb	r3, [r7, #15]
+ 1652 0014 06E0     		b	.L157
+ 1653              	.L159:
+ 1654 0016 FFF7FEFF 		bl	FLASH_GetBank1Status
+ 1655 001a 0346     		mov	r3, r0
+ 1656 001c FB73     		strb	r3, [r7, #15]
+ 1657 001e 7B68     		ldr	r3, [r7, #4]
+ 1658 0020 013B     		subs	r3, r3, #1
+ 1659 0022 7B60     		str	r3, [r7, #4]
+ 1660              	.L157:
+ 1661 0024 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1662 0026 012B     		cmp	r3, #1
+ 1663 0028 02D1     		bne	.L158
+ 1664 002a 7B68     		ldr	r3, [r7, #4]
+ 1665 002c 002B     		cmp	r3, #0
+ 1666 002e F2D1     		bne	.L159
+ 1667              	.L158:
+ 1668 0030 7B68     		ldr	r3, [r7, #4]
+ 1669 0032 002B     		cmp	r3, #0
+ 1670 0034 01D1     		bne	.L160
+ 1671 0036 0523     		movs	r3, #5
+ 1672 0038 FB73     		strb	r3, [r7, #15]
+ 1673              	.L160:
+ 1674 003a FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1675 003c 1846     		mov	r0, r3
+ 1676 003e 1037     		adds	r7, r7, #16
+ 1677 0040 BD46     		mov	sp, r7
+ 1678              		@ sp needed
+ 1679 0042 80BD     		pop	{r7, pc}
+ 1681              		.section	.text.FLASH_WaitForLastBank1Operation,"ax",%progbits
+ 1682              		.align	1
+ 1683              		.global	FLASH_WaitForLastBank1Operation
+ 1684              		.syntax unified
+ 1685              		.thumb
+ 1686              		.thumb_func
+ 1688              	FLASH_WaitForLastBank1Operation:
+ 1689              		@ args = 0, pretend = 0, frame = 16
+ 1690              		@ frame_needed = 1, uses_anonymous_args = 0
+ 1691 0000 80B5     		push	{r7, lr}
+ 1692 0002 84B0     		sub	sp, sp, #16
+ 1693 0004 00AF     		add	r7, sp, #0
+ 1694 0006 7860     		str	r0, [r7, #4]
+ 1695 0008 0423     		movs	r3, #4
+ 1696 000a FB73     		strb	r3, [r7, #15]
+ 1697 000c FFF7FEFF 		bl	FLASH_GetBank1Status
+ 1698 0010 0346     		mov	r3, r0
+ 1699 0012 FB73     		strb	r3, [r7, #15]
+ 1700 0014 06E0     		b	.L163
+ 1701              	.L165:
+ 1702 0016 FFF7FEFF 		bl	FLASH_GetBank1Status
+ 1703 001a 0346     		mov	r3, r0
+ 1704 001c FB73     		strb	r3, [r7, #15]
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 30
+
+
+ 1705 001e 7B68     		ldr	r3, [r7, #4]
+ 1706 0020 013B     		subs	r3, r3, #1
+ 1707 0022 7B60     		str	r3, [r7, #4]
+ 1708              	.L163:
+ 1709 0024 FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1710 0026 012B     		cmp	r3, #1
+ 1711 0028 02D1     		bne	.L164
+ 1712 002a 7B68     		ldr	r3, [r7, #4]
+ 1713 002c 002B     		cmp	r3, #0
+ 1714 002e F2D1     		bne	.L165
+ 1715              	.L164:
+ 1716 0030 7B68     		ldr	r3, [r7, #4]
+ 1717 0032 002B     		cmp	r3, #0
+ 1718 0034 01D1     		bne	.L166
+ 1719 0036 0523     		movs	r3, #5
+ 1720 0038 FB73     		strb	r3, [r7, #15]
+ 1721              	.L166:
+ 1722 003a FB7B     		ldrb	r3, [r7, #15]	@ zero_extendqisi2
+ 1723 003c 1846     		mov	r0, r3
+ 1724 003e 1037     		adds	r7, r7, #16
+ 1725 0040 BD46     		mov	sp, r7
+ 1726              		@ sp needed
+ 1727 0042 80BD     		pop	{r7, pc}
+ 1729              		.ident	"GCC: (Arm GNU Toolchain 14.3.Rel1 (Build arm-14.174)) 14.3.1 20250623"
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 31
+
+
+DEFINED SYMBOLS
+                            *ABS*:00000000 stm32f10x_flash.c
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:16     .rodata:00000000 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:20     .text.FLASH_SetLatency:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:26     .text.FLASH_SetLatency:00000000 FLASH_SetLatency
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:69     .text.FLASH_SetLatency:0000004c $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:73     .text.FLASH_HalfCycleAccessCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:79     .text.FLASH_HalfCycleAccessCmd:00000000 FLASH_HalfCycleAccessCmd
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:115    .text.FLASH_HalfCycleAccessCmd:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:119    .text.FLASH_PrefetchBufferCmd:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:125    .text.FLASH_PrefetchBufferCmd:00000000 FLASH_PrefetchBufferCmd
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:161    .text.FLASH_PrefetchBufferCmd:00000040 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:165    .text.FLASH_Unlock:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:171    .text.FLASH_Unlock:00000000 FLASH_Unlock
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:191    .text.FLASH_Unlock:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:196    .text.FLASH_UnlockBank1:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:202    .text.FLASH_UnlockBank1:00000000 FLASH_UnlockBank1
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:222    .text.FLASH_UnlockBank1:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:227    .text.FLASH_Lock:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:233    .text.FLASH_Lock:00000000 FLASH_Lock
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:252    .text.FLASH_Lock:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:255    .text.FLASH_LockBank1:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:261    .text.FLASH_LockBank1:00000000 FLASH_LockBank1
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:280    .text.FLASH_LockBank1:00000018 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:283    .text.FLASH_ErasePage:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:289    .text.FLASH_ErasePage:00000000 FLASH_ErasePage
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1640   .text.FLASH_WaitForLastOperation:00000000 FLASH_WaitForLastOperation
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:350    .text.FLASH_ErasePage:0000007c $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:355    .text.FLASH_EraseAllPages:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:361    .text.FLASH_EraseAllPages:00000000 FLASH_EraseAllPages
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:406    .text.FLASH_EraseAllPages:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:409    .text.FLASH_EraseAllBank1Pages:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:415    .text.FLASH_EraseAllBank1Pages:00000000 FLASH_EraseAllBank1Pages
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1688   .text.FLASH_WaitForLastBank1Operation:00000000 FLASH_WaitForLastBank1Operation
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:460    .text.FLASH_EraseAllBank1Pages:00000058 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:463    .text.FLASH_EraseOptionBytes:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:469    .text.FLASH_EraseOptionBytes:00000000 FLASH_EraseOptionBytes
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1248   .text.FLASH_GetReadOutProtectionStatus:00000000 FLASH_GetReadOutProtectionStatus
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:564    .text.FLASH_EraseOptionBytes:000000c4 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:570    .text.FLASH_ProgramWord:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:576    .text.FLASH_ProgramWord:00000000 FLASH_ProgramWord
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:659    .text.FLASH_ProgramWord:000000a8 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:664    .text.FLASH_ProgramHalfWord:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:670    .text.FLASH_ProgramHalfWord:00000000 FLASH_ProgramHalfWord
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:728    .text.FLASH_ProgramHalfWord:00000074 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:733    .text.FLASH_ProgramOptionByteData:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:739    .text.FLASH_ProgramOptionByteData:00000000 FLASH_ProgramOptionByteData
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:807    .text.FLASH_ProgramOptionByteData:00000088 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:815    .text.FLASH_EnableWriteProtection:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:821    .text.FLASH_EnableWriteProtection:00000000 FLASH_EnableWriteProtection
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:955    .text.FLASH_EnableWriteProtection:00000118 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:962    .text.FLASH_ReadOutProtection:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:968    .text.FLASH_ReadOutProtection:00000000 FLASH_ReadOutProtection
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1075   .text.FLASH_ReadOutProtection:000000dc $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1082   .text.FLASH_UserOptionByteConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1088   .text.FLASH_UserOptionByteConfig:00000000 FLASH_UserOptionByteConfig
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1184   .text.FLASH_UserOptionByteConfig:000000c4 $d
+ARM GAS  C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s 			page 32
+
+
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1191   .text.FLASH_GetUserOptionByte:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1197   .text.FLASH_GetUserOptionByte:00000000 FLASH_GetUserOptionByte
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1214   .text.FLASH_GetUserOptionByte:00000014 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1217   .text.FLASH_GetWriteProtectionOptionByte:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1223   .text.FLASH_GetWriteProtectionOptionByte:00000000 FLASH_GetWriteProtectionOptionByte
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1239   .text.FLASH_GetWriteProtectionOptionByte:00000010 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1242   .text.FLASH_GetReadOutProtectionStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1279   .text.FLASH_GetReadOutProtectionStatus:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1282   .text.FLASH_GetPrefetchBufferStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1288   .text.FLASH_GetPrefetchBufferStatus:00000000 FLASH_GetPrefetchBufferStatus
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1319   .text.FLASH_GetPrefetchBufferStatus:0000002c $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1322   .text.FLASH_ITConfig:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1328   .text.FLASH_ITConfig:00000000 FLASH_ITConfig
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1386   .text.FLASH_ITConfig:00000068 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1390   .text.FLASH_GetFlagStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1396   .text.FLASH_GetFlagStatus:00000000 FLASH_GetFlagStatus
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1474   .text.FLASH_GetFlagStatus:0000008c $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1478   .text.FLASH_ClearFlag:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1484   .text.FLASH_ClearFlag:00000000 FLASH_ClearFlag
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1514   .text.FLASH_ClearFlag:00000030 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1518   .text.FLASH_GetStatus:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1524   .text.FLASH_GetStatus:00000000 FLASH_GetStatus
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1573   .text.FLASH_GetStatus:00000050 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1576   .text.FLASH_GetBank1Status:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1582   .text.FLASH_GetBank1Status:00000000 FLASH_GetBank1Status
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1631   .text.FLASH_GetBank1Status:00000050 $d
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1634   .text.FLASH_WaitForLastOperation:00000000 $t
+C:\Users\aibai\AppData\Local\Temp\ccQZnbEQ.s:1682   .text.FLASH_WaitForLastBank1Operation:00000000 $t
+
+UNDEFINED SYMBOLS
+assert_failed
